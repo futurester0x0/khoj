@@ -1,36 +1,38 @@
 {
-  "generatedAt": "2026-11-28T14:23:07.516Z",
-  "jobCount": 9,
+  "generatedAt": "2026-11-29T14:26:34.478Z",
+  "jobCount": 12,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 125,
-      "relevant": 19,
+      "fetched": 131,
+      "relevant": 17,
       "errors": [
-        "procurement specialist page 1: 429 Too Many Requests",
-        "procurement specialist page 2: 429 Too Many Requests",
-        "purchasing manager page 1: 429 Too Many Requests",
-        "purchasing manager page 2: 429 Too Many Requests",
-        "sourcing specialist page 1: 429 Too Many Requests",
-        "sourcing specialist page 2: 429 Too Many Requests",
-        "logistics manager page 1: 429 Too Many Requests",
-        "logistics manager page 2: 429 Too Many Requests",
-        "logistics coordinator page 1: 429 Too Many Requests",
-        "procurement operations page 2: 429 Too Many Requests",
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests",
-        "vendor management page 2: 429 Too Many Requests",
-        "order management page 1: 429 Too Many Requests",
-        "order management page 2: 429 Too Many Requests",
-        "3pl page 1: 429 Too Many Requests",
-        "3pl page 2: 429 Too Many Requests",
-        "supply chain specialist page 1: 429 Too Many Requests",
-        "supply chain specialist page 2: 429 Too Many Requests"
+        "freight page 1: 429 Too Many Requests",
+        "freight page 2: 429 Too Many Requests",
+        "supply chain manager page 1: 429 Too Many Requests",
+        "warehouse manager page 2: 429 Too Many Requests",
+        "demand planner page 1: 429 Too Many Requests",
+        "demand planner page 2: 429 Too Many Requests",
+        "vendor manager page 1: 429 Too Many Requests",
+        "vendor manager page 2: 429 Too Many Requests",
+        "customs page 1: 429 Too Many Requests",
+        "customs page 2: 429 Too Many Requests",
+        "ecommerce operations page 1: 429 Too Many Requests",
+        "ecommerce operations page 2: 429 Too Many Requests",
+        "supply chain management page 1: 429 Too Many Requests",
+        "supply chain management page 2: 429 Too Many Requests",
+        "logistics management page 1: 429 Too Many Requests",
+        "logistics management page 2: 429 Too Many Requests",
+        "procurement operations page 1: 429 Too Many Requests",
+        "head of supply chain page 2: 429 Too Many Requests",
+        "logistics director page 1: 429 Too Many Requests",
+        "logistics director page 2: 429 Too Many Requests",
+        "procurement director page 1: 429 Too Many Requests",
+        "procurement director page 2: 429 Too Many Requests",
+        "warehouse director page 1: 429 Too Many Requests",
+        "warehouse director page 2: 429 Too Many Requests"
       ]
     },
     {
@@ -38,7 +40,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 1,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -46,11 +48,112 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 1,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du verbindest fundiertes Know-how in ML Engineering, RAG-Architekturen und MLOps, um KI-Lösungen produktionsreif, skalierbar und sicher umzusetzen. Dabei arbeitest Du eng mit technischen Expert:innen, Fachbereichen und Entscheidungsträgern zusammen und trägst maßgeblich dazu bei, innovative KI-Lösungen erfolgreich zu etablieren. Deine Aufgaben: Entwurf und Weiterentwicklung der KI-/ML-Gesamtarchitektur als Enterprise-KI-Plattform mit Schwerpunkt Microsoft Azure Technische Leitung von ML-Pipeline-Projekten, insbesondere in den Bereichen Training,…",
+      "descriptionSnippet": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer…",
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "postedAt": "2026-11-29T12:51:32.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927",
+      "fingerprint": "abfb7afcbd653c4ec0f2edc8fb450eb25921ba7b"
+    },
+    {
+      "id": "remoteok:1138242",
+      "title": "Talent Operations Specialist",
+      "company": "TRM Labs",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. We’re looking for a Senior Recruiting Coordinator to deliver an exceptional candidate and interviewer experience and help lead the day-to-day work of our global coordination team. You’ll own complex interview scheduling, bring deep Ashby expertise, use metrics to improve performance, and mentor fellow coordinators. You’ll also manage the day-to-day work of the AI agents we’re building to support recruiting coordination. Partnering closely with Talent Operations, you’ll improve how our people, systems, and AI agents work together. This is a hands-on role for someone who communicates proactively, brings solutions, and moves with urgency, with opportunities to grow into people management over time. The impact you will have: Own complex interview scheduling across teams and time zones, delivering a responsive,…",
+      "descriptionSnippet": "<h2>Build a Safer World.</h2><p>TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases,…",
+      "tags": [
+        "exec"
+      ],
+      "postedAt": "2026-11-28T03:00:48.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+      "fingerprint": "9c86d07fc5ab81a9afb7a449e543a312264da037"
+    },
+    {
+      "id": "remoteok:1138240",
+      "title": "Logistics Analyst",
+      "company": "Vultr",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10-year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership…",
+      "descriptionSnippet": "<h2>Who We Are</h2><p>Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr…",
+      "tags": [
+        "other"
+      ],
+      "postedAt": "2026-11-28T02:20:38.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+      "fingerprint": "d5dbc4eb51ebea2d4fe2620d28b68b6489e96c54"
+    },
     {
       "id": "remoteok:1138188",
       "title": "Support Operations Lead",
