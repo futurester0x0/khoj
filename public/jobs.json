@@ -1,14 +1,17 @@
 {
-  "generatedAt": "2026-11-30T17:11:58.944Z",
+  "generatedAt": "2026-12-02T00:04:18.149Z",
   "jobCount": 15,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 132,
-      "relevant": 17,
+      "fetched": 156,
+      "relevant": 33,
       "errors": [
+        "transportation page 2: 429 Too Many Requests",
+        "freight page 1: 429 Too Many Requests",
+        "freight page 2: 429 Too Many Requests",
         "supply chain manager page 1: 429 Too Many Requests",
         "supply chain manager page 2: 429 Too Many Requests",
         "supply chain analyst page 1: 429 Too Many Requests",
@@ -25,11 +28,11 @@
         "logistics management page 1: 429 Too Many Requests",
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
-        "head of supply chain page 2: 429 Too Many Requests",
-        "logistics director page 1: 429 Too Many Requests",
-        "logistics director page 2: 429 Too Many Requests",
-        "procurement director page 1: 429 Too Many Requests",
-        "procurement director page 2: 429 Too Many Requests",
+        "procurement operations page 2: 429 Too Many Requests",
+        "trade compliance page 1: 429 Too Many Requests",
+        "trade compliance page 2: 429 Too Many Requests",
+        "transportation coordinator page 1: 429 Too Many Requests",
+        "transportation coordinator page 2: 429 Too Many Requests",
         "warehouse director page 1: 429 Too Many Requests",
         "warehouse director page 2: 429 Too Many Requests"
       ]
@@ -47,112 +50,110 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 3,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-      "title": "Strategischer Produktmanager (m/w/d) Eigenmarken – Produktentwicklung & Sourcing (Remote)",
-      "company": "Updike eCom GmbH",
-      "location": "Berlin",
+      "id": "himalayas:https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global",
+      "title": "Senior Manager - ICT Operations (All Locations, Global, Global)",
+      "company": "GOLD FIELDS",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
+      "employmentType": "Full time",
+      "experience": "Senior",
       "salary": "",
-      "description": "Worum es geht Die Updike eCom GmbH ist seit 10 Jahren einer der führenden Anbieter auf den Online-Marktplätzen Europas. Als inhabergeführtes, finanziell unabhängiges Unternehmen verbinden wir kurze Wege mit eigener Infrastruktur: In Deutschland betreiben wir ein eigenes Lager mit Eigenversand sowie umfangreichen Konfektionierungs- und Verpackungsmöglichkeiten. Wir sind in zwei Geschäftsfeldern tätig: Eigene Marken: Eine unserer Marken steht für Schädlingsbekämpfung und -vorbeugung in Haus und Garten, von Pheromonfallen gegen Lebensmittel- und Kleidermotten über Gelbtafeln bis zum Marderschutz. Mit unseren Produkten gehören wir in Deutschland zu den führenden Anbietern im Online-Handel für Schädlingsschutz im Haushalt. Allein eine unserer Lebensmittelmottenfallen hat auf Amazon.de über 16.000 Kundenbewertungen. E-Commerce-Dienstleistung: Traditionsreiche deutsche Markenhersteller wie RÖSLE und SPORLASTIC vertrauen uns ihren Online-Vertrieb an. Als ihre externe E-Commerce-Abteilung betreuen wir ihre Marken auf den Online-Marktplätzen. Was uns ausmacht Kurze Wege, schnelle Entscheidungen und ein starkes Team, das vollständig remote zusammenarbeitet. Verantwortung verteilen wir nach…",
-      "descriptionSnippet": "<h2>Worum es geht</h2><p>Die Updike eCom GmbH ist seit 10 Jahren einer der führenden Anbieter auf den Online-Marktplätzen Europas. Als inhabergeführtes, finanziell unabhängiges Unternehmen verbinden wir kurze Wege mit eigener…",
+      "description": "Gold Fields is seeking for a SeniorManager ICT operationto hold end-to-end accountability for the performance, resilience and continuous improvement of ICT services across the company's global, outsourced and internally delivered operating model. The role governs service outcomes across infrastructure, networks, cybersecurity, workplace, business applications and IT/OT environments, ensuring services are reliable, secure and commercially effective for corporate, regional and site operations. It leads service-management maturity, supplier and commercial performance, major incident and operational governance, and service transition and operational readiness for new or materially changed services entering production. About the role: Own end-to-end accountability for the reliability, resilience, security and performance of ICT services across corporate, regional and site operations, and across infrastructure, networks, cybersecurity, workplace, business applications and IT/OT, irrespective of the delivery model. Lead and mature a single global ICT service-management operating model, with one authority for SIAM, ITIL processes, the service desk, service catalogue, service reporting,…",
+      "descriptionSnippet": "Gold Fields is seeking for a SeniorManager ICT operationto hold end-to-end accountability for the performance, resilience and continuous improvement of ICT services across the company's global, outsourced and internally delivered operating…",
       "tags": [
-        "Remote",
-        "Product Management"
+        "Operations"
       ],
-      "postedAt": "2026-11-30T15:31:15.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-01T15:53:19.000Z",
+      "expiresAt": "2027-01-30T15:53:19.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854",
-      "fingerprint": "aaa4568c5d9335e62378976ea52cd2ec0f772523"
+      "url": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
+      "fingerprint": "5033a5149393a07b04d981b4fa9f4888fe6d7703"
     },
     {
-      "id": "arbeitnow:werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-      "title": "Werkstudent E-Commerce Operations & Digital Projects (m/w/d) 100 % Homeoffice, flexible Arbeitszeit",
-      "company": "Nutrition-Plus GmbH",
-      "location": "Berlin",
+      "id": "himalayas:https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager",
+      "title": "Senior Supply Chain & Logistics Manager",
+      "company": "GnO Solutions",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
+      "employmentType": "Full time",
+      "experience": "Senior",
       "salary": "",
-      "description": "Über Nutrition-Plus GmbH Wir bei nutri+ glauben an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern unterstützen aktiv den Tier- und Umweltschutz. Du denkst lösungsorientiert, tüftelst gerne und lässt Themen nicht los, bevor sie wirklich abgeschlossen sind? Du begeisterst Dich für digitale Technologien und möchtest verstehen, wie ein erfolgreiches E-Commerce-Unternehmen hinter den Kulissen funktioniert? Dann bist Du bei uns genau richtig! Als Werkstudent:in im Bereich E-Commerce Operations & Digital Projects arbeitest Du eng mit unserem Head of E-Commerce zusammen. Du unterstützt ihn bei operativen, technischen und strategischen Themen, treibst Projekte eigenständig voran und findest Lösungen für unterschiedlichste Herausforderungen. Dich erwarten viel Abwechslung, echte Verantwortung und tiefe Einblicke in ein wachstumsstarkes E-Commerce-Unternehmen. Deine Aufgaben Du unterstützt unseren Head of E-Commerce bei operativen, technischen und strategischen Projekten Du treibst offene Themen eigenständig voran, findest Lösungen und sorgst dafür, dass Aufgaben konsequent…",
-      "descriptionSnippet": "<h2>Über Nutrition-Plus GmbH</h2><p>Wir bei nutri+ glauben an eine Welt, in der Tiere respektiert werden und niemand zurückgelassen wird. Deshalb setzen wir uns nicht nur für hochwertige vegane Produkte ein, sondern unterstützen aktiv den…",
+      "description": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel. Today the company contains 8 team members which are all working 100% remotely. We are managing the brands ‘Greenzla’ and ‘GnOWellbeing’ which are both international eCommerce brands. Currently, we are selling only on Amazon FBA internationally. Our vision is to grow our brands, becoming a household name with many category-leading products all over the world. We are Hiring people who share a passion for their craft in the eCommerce space Which is also the reason we’re projected to grow more than 5x in the next few years. About the Role This is a great opportunity for a seasoned supply chain professional who's eager to manage and lead the supply chain and logistics department of a growing eCommerce company. Besides taking charge of the day to day operational work, and lead the team members to success, you will have the opportunity to use your skills and experience to improve impactful aspects regarding logistics & transportation, Procurement and inventory planning. The supply chain team currently contains 3 persons. The number is expected to grow in the coming months. You…",
+      "descriptionSnippet": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel.",
       "tags": [
-        "Remote",
-        "Online Marketing"
+        "Operations",
+        "Logistics"
       ],
-      "postedAt": "2026-11-30T15:00:54.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-01T05:46:53.000Z",
+      "expiresAt": "2027-01-30T05:46:53.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nutrition-plus-gmbh/werkstudent-e-commerce-operations-digital-projects-100-homeoffice-flexible-arbeitszeit-berlin-86258",
-      "fingerprint": "22a62ed9dc7c4f468cb9316c4b536086c6ba838d"
+      "url": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
+      "fingerprint": "c3c9423fc8dbd16859c1b3cddaf48b0d78d04634"
     },
     {
-      "id": "arbeitnow:head-of-tech-operations-munich-148480",
-      "title": "Head of Tech & Operations (m/w/d)",
-      "company": "LOTARO",
-      "location": "Munich",
+      "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+      "title": "CPT-11837 Executive & Operations Virtual Assistant",
+      "company": "20four7VA",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
+      "employmentType": "Contract",
+      "experience": "Entry",
       "salary": "",
-      "description": "Remote first · ab 2027 · 80–100 % Du übernimmst bei LOTARO die Verantwortung für unsere Tech und für das Team, das damit unsere Kund:innen und Mitglieder betreut. Das ist keine klassische Operations-Rolle: Den größeren Teil deiner Zeit steckst du in Tools, Integrationen und Automationen. Wer wir sind LOTARO bietet Live-Online-Trainings zu Soft Skills und KI für Mitarbeitende im Mittelstand. Unternehmen buchen LOTARO für ihre Teams, die Mitarbeitenden melden sich selbst zu Trainings an, die freie Trainer:innen live durchführen. Gestartet sind wir im Sommer 2022, heute finden jeden Tag Trainings auf unserer Plattform statt. Vieles, was dahinter läuft, haben wir selbst gebaut: ein Trainer-Tool, ein HR-Dashboard für unsere Kund:innen, Tools für Kundenbetreuung und Onboarding. Dazu kommen viele weitere Tools, verbunden über Automationen. Warum es diese Rolle gibt Bisher laufen Operations, Team und Tools bei den Gründern zusammen. Das hat uns schnell gemacht, aber es macht uns auch abhängig von einer Person. Wir suchen jemanden, der das Tagesgeschäft übernimmt und es so aufstellt, dass LOTARO wachsen kann, ohne dass jede Frage bei den Gründer:innen landet. So sieht Tech bei uns aus - AI…",
-      "descriptionSnippet": "<p><strong>Remote first · ab 2027 · 80–100 %</strong></p><p>Du übernimmst bei LOTARO die Verantwortung für unsere Tech und für das Team, das damit unsere Kund:innen und Mitglieder betreut. Das ist keine klassische Operations-Rolle: Den…",
+      "description": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Log in using your 20four7VA -issued email address to access the portal. If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below. 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen! If you're interested in this opportunity, click APPLY TO POSITION to proceed. ******************************************************************** Title: CPT-11837 Executive & Operations Virtual Assistant Independent Contractor – CPT-11837 Executive & Operations Virtual Assistant /e-Commerce VA or Business Support VA/Junior-Senior Level (Remote). Overview 20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia. A London-based company that designs,…",
+      "descriptionSnippet": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for…",
       "tags": [
-        "Remote",
-        "Software Development"
+        "Human Resources"
       ],
-      "postedAt": "2026-11-30T10:00:48.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-01T01:59:26.000Z",
+      "expiresAt": "2027-01-30T01:59:25.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lotaro/head-of-tech-operations-munich-148480",
-      "fingerprint": "76a5494aff42b1208ca94d4da9800722e673c057"
+      "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "fingerprint": "1771713ac917082981e423d0f0cc5ed13a40b4de"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con",
