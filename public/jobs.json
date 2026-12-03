@@ -1,16 +1,14 @@
 {
-  "generatedAt": "2026-12-02T00:04:18.149Z",
-  "jobCount": 15,
+  "generatedAt": "2026-12-03T05:20:14.533Z",
+  "jobCount": 16,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 156,
-      "relevant": 33,
+      "fetched": 150,
+      "relevant": 30,
       "errors": [
-        "transportation page 2: 429 Too Many Requests",
-        "freight page 1: 429 Too Many Requests",
         "freight page 2: 429 Too Many Requests",
         "supply chain manager page 1: 429 Too Many Requests",
         "supply chain manager page 2: 429 Too Many Requests",
@@ -19,7 +17,6 @@
         "procurement manager page 1: 429 Too Many Requests",
         "procurement manager page 2: 429 Too Many Requests",
         "procurement specialist page 1: 429 Too Many Requests",
-        "procurement specialist page 2: 429 Too Many Requests",
         "customs page 2: 429 Too Many Requests",
         "ecommerce operations page 1: 429 Too Many Requests",
         "ecommerce operations page 2: 429 Too Many Requests",
@@ -33,7 +30,7 @@
         "trade compliance page 2: 429 Too Many Requests",
         "transportation coordinator page 1: 429 Too Many Requests",
         "transportation coordinator page 2: 429 Too Many Requests",
-        "warehouse director page 1: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests",
         "warehouse director page 2: 429 Too Many Requests"
       ]
     },
@@ -42,7 +39,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 4,
       "errors": []
     },
     {
@@ -50,11 +47,176 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 2,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow:remote-senior-java-algorithms-software-engineer-france-369165",
+      "title": "Senior Java & Algorithms Software Engineer",
+      "company": "Searoutes",
+      "location": "France",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Senior",
+      "salary": "",
+      "description": "1. Design and Develop Core Software Solutions Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem. Build, maintain and evolve REST APIs used by our customers and internal systems. Contribute to the architecture and scalability of our emissions calculation engines. Ensure the reliability, performance, maintainability and accuracy of our core software components. 2. Develop Routing and Optimisation Capabilities Contribute to the development and improvement of multimodal routing algorithms across ocean, road and rail transportation networks. Work on optimisation challenges involving large transport networks and real-world operational constraints. Collaborate with domain experts to implement and evolve CO2 calculation methodologies. Explore algorithmic approaches to improve the accuracy and efficiency of our calculation engines. 3. Manage and Improve Data Pipelines Develop and maintain data ingestion pipelines integrating information from multiple external sources, including vessel, port, schedule and transport network data. Analyse, clean and structure large datasets to ensure data quality and consistency. Identify data anomalies…",
+      "descriptionSnippet": "<h3>1. Design and Develop Core Software Solutions</h3><ul><li>Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem.</li><li>Build, maintain and evolve REST APIs used by our customers and…",
+      "tags": [
+        "Logistics and Supply Chain",
+        "Remote"
+      ],
+      "postedAt": "2026-12-02T20:20:13.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165"
+        }
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
+      "fingerprint": "921d0c925831e2391236dc48fb1e7a21f479927c"
+    },
+    {
+      "id": "arbeitnow:remote-senior-java-algorithms-software-engineer-nantes-9824",
+      "title": "Senior Java & Algorithms Software Engineer",
+      "company": "Searoutes",
+      "location": "Nantes, France",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Senior",
+      "salary": "",
+      "description": "1. Design and Develop Core Software Solutions Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem. Build, maintain and evolve REST APIs used by our customers and internal systems. Contribute to the architecture and scalability of our emissions calculation engines. Ensure the reliability, performance, maintainability and accuracy of our core software components. 2. Develop Routing and Optimisation Capabilities Contribute to the development and improvement of multimodal routing algorithms across ocean, road and rail transportation networks. Work on optimisation challenges involving large transport networks and real-world operational constraints. Collaborate with domain experts to implement and evolve CO2 calculation methodologies. Explore algorithmic approaches to improve the accuracy and efficiency of our calculation engines. 3. Manage and Improve Data Pipelines Develop and maintain data ingestion pipelines integrating information from multiple external sources, including vessel, port, schedule and transport network data. Analyse, clean and structure large datasets to ensure data quality and consistency. Identify data anomalies…",
+      "descriptionSnippet": "<h3>1. Design and Develop Core Software Solutions</h3><ul><li>Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem.</li><li>Build, maintain and evolve REST APIs used by our customers and…",
+      "tags": [
+        "Logistics and Supply Chain",
+        "Remote"
+      ],
+      "postedAt": "2026-12-02T20:20:13.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824"
+        }
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
+      "fingerprint": "103b0d7185432ff706826b59504eafa8f598ba50"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/yodo1/jobs/live-operations-manager",
+      "title": "Live Operations Manager",
+      "company": "Yodo1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Mid",
+      "salary": "",
+      "description": "🌍 Work From Anywhere 🌍 You will: Join the live ops team behind Transformers: Earth Wars, a 10M+ downloads build-and-battle mobile game played by millions of players worldwide. You'll help drive revenue and engagement through the ideation and execution of bundles, in-game events, and seasonal campaigns. Must have: 3+ years of live ops experience on free-to-play mobile games with a global audience. WHO WE ARE | WHAT WE DO At Yodo1 , we don't just build and grow games; we turn them into global successes that become household names. With 14+ years in the games space, we've reached 3.5 billion+ players and supported 6,000+ developers worldwide. From games like Transformers: Earth Wars, Rodeo Stampede and Ski Safari, to bringing iconic IPs from Hasbro, AMC, Netflix, Paramount and Sony Pictures to leading studios like Rivergame, Candivore, 37Games and Tencent Studios, we connect creativity with global expertise. Yodo1 Games is raising the bar: transforming great titles into lasting franchises that define gaming for generations. Drawing on experience with successes like Transformers: Earth Wars, Rodeo Stampede, and Ski Safari, we provide the systems, partnerships, and global reach that…",
+      "descriptionSnippet": "🌍 Work From Anywhere 🌍 You will:Join the live ops team behind Transformers: Earth Wars, a 10M+ downloads build-and-battle mobile game played by millions of players worldwide.",
+      "tags": [],
+      "postedAt": "2026-12-02T13:14:31.000Z",
+      "expiresAt": "2027-01-31T13:14:30.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
+      "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
+    },
+    {
+      "id": "remoteok:1138423",
+      "title": "Software Engineer, Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "$89,000–$134,000",
+      "description": "At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses: â¢ Curiosity : We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future. â¢ Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans. â¢ Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and we’re committed to keeping the faith, acting with integrity, and delivering on our promises. Technology is one of the most important parts of our business. Whether it’s signing up new artists; ensuring we…",
+      "descriptionSnippet": "<div><span>At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-01T22:40:30.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
+      "fingerprint": "f3a572ede37a5d8739f63e9043ba0b8794b187df"
+    },
+    {
+      "id": "remoteok:1138421",
+      "title": "Engineering Manager, Financial Operations Engineering",
+      "company": "Warner Music Group",
+      "location": "Canada Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses: â¢ Curiosity : We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future. â¢ Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans. â¢ Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and we’re committed to keeping the faith, acting with integrity, and delivering on our promises. Technology is one of the most important parts of our business. Whether it’s signing up new artists; ensuring we…",
+      "descriptionSnippet": "<div><span>At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-01T22:00:32.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+      "fingerprint": "3c8b4ef8295c947dc46bb2a8ec1177c02a698551"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global",
       "title": "Senior Manager - ICT Operations (All Locations, Global, Global)",
@@ -256,39 +418,6 @@
       "fingerprint": "d5dbc4eb51ebea2d4fe2620d28b68b6489e96c54"
     },
     {
-      "id": "remoteok:1138188",
-      "title": "Support Operations Lead",
-      "company": "Zip",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "",
-      "description": "About Zip Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The world’s most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more. Together they’ve saved over $8 billion and processed over $500 billion in spend. Zip’s team includes product leaders from Apple, Airbnb, and Meta, as well as former procurement leaders from United Health, Sanofi, MGM Resorts, Discover, and NASA. Backed by Adams Street, Alkeon, BOND, CRV, DST, Tiger Global, and Y Combinator, Zip has raised $371 million, most recently at a $2.2 billion valuation and has been recognized by Forbes Fintech 50, Fast Company's Most Innovative Companies, Inc. Best in Business, and LinkedIn Top Startups. Your Role As our Support Operations Lead, you'll build the infrastructure and processes that enable our support team to deliver exceptional service at scale. You'll design standard operating procedures from the ground up, implement and optimize support technologies,…",
-      "descriptionSnippet": "<h1><strong>About Zip</strong></h1><p>Zip is the AI platform for enterprise procurement — built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies…",
-      "tags": [
-        "customer support"
-      ],
-      "postedAt": "2026-11-26T12:40:29.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-      "fingerprint": "397703df086f9812594424e8f4f9e0bd47b8c3aa"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy",
       "title": "Systems, Knowledge Management & Procurement Officer (Consultancy)",
       "company": "Aflatoun International",
@@ -416,101 +545,6 @@
       "url": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent?utm_source=api",
       "fingerprint": "631ae31ee82c72e8d2353bc1e2d8777c2f1cd069"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-4389579138",
-      "title": "Sales Rep -- Logistics",
-      "company": "Spotter Labs",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Mid",
-      "salary": "",
-      "description": "As a Sales Representative , your primary responsibility will be to recruit and onboard owner-operators to join our platform. You will be the face of Spotter, building strong relationships and demonstrating the value of our technology to prospective partners. This is an exciting opportunity for a motivated sales professional who thrives in a fast-paced environment and is passionate about the logistics industry. Key Responsibilities: Prospect & Recruit: Identify and reach out to potential owner-operators through various channels, including cold calls, email campaigns, and networking events. Build Relationships: Develop and maintain strong relationships with owner-operators, understanding their needs and demonstrating how Spotter can help improve their operations. Present Solutions: Effectively communicate the benefits of Spotter's platform to potential partners, tailoring presentations to address specific pain points. Close Deals: Convert leads into onboarded partners by guiding them through the sign-up and onboarding process. Market Research: Stay up-to-date on industry trends and competitor offerings to better position Spotter in the market. Collaboration: Work closely with the…",
-      "descriptionSnippet": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
-      "tags": [
-        "Sales"
-      ],
-      "postedAt": "2026-11-11T20:53:51.000Z",
-      "expiresAt": "2026-12-11T20:39:40.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-4389579138?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-4389579138?utm_source=api",
-      "fingerprint": "c89f27541d755280af9af79067421f14ac0f3ea7"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/recruiting-operations-analyst",
-      "title": "Recruiting Operations Analyst",
-      "company": "Spotter Labs",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Mid",
-      "salary": "",
-      "description": "The Recruiting Operations Analyst will be responsible for keeping our driver recruiting process accurate and on track. This role checks our recruiting system daily, makes sure every applicant is at the right step and that recruiters follow up on time, and prepares simple daily and weekly reports for management. Key Responsibilities Review applicant records every day to make sure they are accurate and up to date Make sure applicants are moving through each step of the hiring process on time Spot applicants who have not moved forward and follow up with the recruiter Catch and report records that were updated incorrectly Message recruiters in Slack about applicants who need attention, and let their manager know if there is no response Reporting Daily report on applicants that need follow up and records that need fixing Weekly report on recruiting progress and hiring numbers Requirements 1+ year in recruiting, operations, data entry or a similar role Experience with a CRM or applicant tracking system, and Google Sheets or Excel Strong attention to detail and clear written communication Bachelor's degree in a related field is preferred Coursework or training in business, data or…",
-      "descriptionSnippet": "The Recruiting Operations Analyst will be responsible for keeping our driver recruiting process accurate and on track.",
-      "tags": [],
-      "postedAt": "2026-11-04T04:51:33.000Z",
-      "expiresAt": "2026-12-04T00:07:37.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/spotter-labs/jobs/recruiting-operations-analyst?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/recruiting-operations-analyst?utm_source=api",
-      "fingerprint": "5c58aec8476e878ddd77c8133a915ded22c40179"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-condition-and-securing-surveyor",
-      "title": "Senior Cargo Condition and Securing Surveyor",
-      "company": "micro1",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Senior",
-      "salary": "",
-      "description": "Role Title: Senior Cargo Condition and Securing Surveyor Role Type: Contractor Location: Global-Remote Job Type: Contractor (~10 hours per week) Schedule: Flexible-you choose the hours and days you work, including weekends if desired micro1 is engaging Senior Cargo Condition and Securing Surveyors to contribute expert analysis and insight to a customer's logistics-focused project. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. Scope of Work Evaluate refrigerated and temperature-controlled cargo documentation, such as reefer temperature logs and condition records, to assess compliance and identify potential issues. Analyze finished-vehicle and food transport evidence, including damage reports and compliance documents, to determine condition, causation, and potential losses. Perform remote assessments of container integrity, cargo securing methods, and lashing arrangements using photographic and written shipment records. Review hatch-cover inspection reports and related…",
-      "descriptionSnippet": "Role Title: Senior Cargo Condition and Securing Surveyor Role Type: Contractor Location: Global-Remote Job Type: Contractor (~10 hours per week) Schedule: Flexible-you choose the hours and days you work, including weekends if desired…",
-      "tags": [],
-      "postedAt": "2026-10-30T10:00:11.000Z",
-      "expiresAt": "2026-12-28T10:24:24.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-cargo-condition-and-securing-surveyor?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/senior-cargo-condition-and-securing-surveyor?utm_source=api",
-      "fingerprint": "c6b59b796fe9dcc02e97d9ea17765c77b63e8d19"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
