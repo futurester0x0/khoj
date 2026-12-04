@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-03T05:20:14.533Z",
-  "jobCount": 16,
+  "generatedAt": "2026-12-04T06:09:26.112Z",
+  "jobCount": 17,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 150,
-      "relevant": 30,
+      "fetched": 187,
+      "relevant": 48,
       "errors": [
-        "freight page 2: 429 Too Many Requests",
         "supply chain manager page 1: 429 Too Many Requests",
         "supply chain manager page 2: 429 Too Many Requests",
         "supply chain analyst page 1: 429 Too Many Requests",
         "supply chain analyst page 2: 429 Too Many Requests",
         "procurement manager page 1: 429 Too Many Requests",
-        "procurement manager page 2: 429 Too Many Requests",
-        "procurement specialist page 1: 429 Too Many Requests",
+        "vendor manager page 2: 429 Too Many Requests",
+        "customs page 1: 429 Too Many Requests",
         "customs page 2: 429 Too Many Requests",
         "ecommerce operations page 1: 429 Too Many Requests",
         "ecommerce operations page 2: 429 Too Many Requests",
@@ -28,9 +27,9 @@
         "procurement operations page 2: 429 Too Many Requests",
         "trade compliance page 1: 429 Too Many Requests",
         "trade compliance page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests",
+        "procurement director page 1: 429 Too Many Requests",
+        "procurement director page 2: 429 Too Many Requests",
+        "warehouse director page 1: 429 Too Many Requests",
         "warehouse director page 2: 429 Too Many Requests"
       ]
     },
@@ -39,7 +38,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 4,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -53,72 +52,238 @@
   ],
   "jobs": [
     {
-      "id": "arbeitnow:remote-senior-java-algorithms-software-engineer-france-369165",
-      "title": "Senior Java & Algorithms Software Engineer",
-      "company": "Searoutes",
-      "location": "France",
+      "id": "arbeitnow:remote-gtm-enablement-onboarding-operations-244705",
+      "title": "GTM Enablement - Onboarding & Operations",
+      "company": "ElevenLabs",
+      "location": "Remote",
       "workMode": "Remote",
       "employmentType": "Full time",
-      "experience": "Senior",
+      "experience": "Not specified",
       "salary": "",
-      "description": "1. Design and Develop Core Software Solutions Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem. Build, maintain and evolve REST APIs used by our customers and internal systems. Contribute to the architecture and scalability of our emissions calculation engines. Ensure the reliability, performance, maintainability and accuracy of our core software components. 2. Develop Routing and Optimisation Capabilities Contribute to the development and improvement of multimodal routing algorithms across ocean, road and rail transportation networks. Work on optimisation challenges involving large transport networks and real-world operational constraints. Collaborate with domain experts to implement and evolve CO2 calculation methodologies. Explore algorithmic approaches to improve the accuracy and efficiency of our calculation engines. 3. Manage and Improve Data Pipelines Develop and maintain data ingestion pipelines integrating information from multiple external sources, including vessel, port, schedule and transport network data. Analyse, clean and structure large datasets to ensure data quality and consistency. Identify data anomalies…",
-      "descriptionSnippet": "<h3>1. Design and Develop Core Software Solutions</h3><ul><li>Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem.</li><li>Build, maintain and evolve REST APIs used by our customers and…",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
+      "descriptionSnippet": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI…",
       "tags": [
-        "Logistics and Supply Chain",
-        "Remote"
+        "Revenue"
       ],
-      "postedAt": "2026-12-02T20:20:13.000Z",
+      "postedAt": "2026-12-04T03:42:58.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
+        "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165"
+          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705"
         }
       ],
-      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-france-369165",
-      "fingerprint": "921d0c925831e2391236dc48fb1e7a21f479927c"
+      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
+      "fingerprint": "379bf24bf931522efa229f94643c57e0a12cf92d"
     },
     {
-      "id": "arbeitnow:remote-senior-java-algorithms-software-engineer-nantes-9824",
-      "title": "Senior Java & Algorithms Software Engineer",
-      "company": "Searoutes",
-      "location": "Nantes, France",
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner",
+      "title": "Freight Damage Claims Examiner",
+      "company": "micro1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Entry",
+      "salary": "USD 40–60 / hourly",
+      "description": "Role Title: Freight Damage Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Freight Damage Claims Examiners to contribute expertise to a specialized customer project focused on adjudicating freight damage claims in the logistics sector. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. Scope of Work Evaluate freight damage claims using Carmack Amendment and OS&D (Over, Short, and Damaged) standards to determine liability and outcome. Thoroughly review bills of lading, freight bills, delivery receipts, and shipment documentation to validate claims. Analyze and interpret palletized load photo evidence and supporting digital files to assess visible and concealed damage. Make well-reasoned written determinations, clearly articulating the rationale for upholding, denying, or writing off claims. Apply industry expertise to identify salvage opportunities or concealed damages in submitted claims. Document findings and determinations in a manner consistent…",
+      "descriptionSnippet": "Role Title: Freight Damage Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Freight Damage Claims Examiners to contribute expertise to a specialized customer project focused on adjudicating freight damage claims in…",
+      "tags": [
+        "Finance"
+      ],
+      "postedAt": "2026-12-03T23:24:31.000Z",
+      "expiresAt": "2027-02-01T23:24:30.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
+      "fingerprint": "bf8696022a28c4de9e0c75d4c6a3f002a6d4429f"
+    },
+    {
+      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-327827",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
       "workMode": "Remote",
       "employmentType": "Full time",
-      "experience": "Senior",
+      "experience": "Not specified",
       "salary": "",
-      "description": "1. Design and Develop Core Software Solutions Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem. Build, maintain and evolve REST APIs used by our customers and internal systems. Contribute to the architecture and scalability of our emissions calculation engines. Ensure the reliability, performance, maintainability and accuracy of our core software components. 2. Develop Routing and Optimisation Capabilities Contribute to the development and improvement of multimodal routing algorithms across ocean, road and rail transportation networks. Work on optimisation challenges involving large transport networks and real-world operational constraints. Collaborate with domain experts to implement and evolve CO2 calculation methodologies. Explore algorithmic approaches to improve the accuracy and efficiency of our calculation engines. 3. Manage and Improve Data Pipelines Develop and maintain data ingestion pipelines integrating information from multiple external sources, including vessel, port, schedule and transport network data. Analyse, clean and structure large datasets to ensure data quality and consistency. Identify data anomalies…",
-      "descriptionSnippet": "<h3>1. Design and Develop Core Software Solutions</h3><ul><li>Design, develop and maintain high-quality, production-grade software using Java and the Spring ecosystem.</li><li>Build, maintain and evolve REST APIs used by our customers and…",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du verbindest fundiertes Know-how in ML Engineering, RAG-Architekturen und MLOps, um KI-Lösungen produktionsreif, skalierbar und sicher umzusetzen. Dabei arbeitest Du eng mit technischen Expert:innen, Fachbereichen und Entscheidungsträgern zusammen und trägst maßgeblich dazu bei, innovative KI-Lösungen erfolgreich zu etablieren. Deine Aufgaben: Entwurf und Weiterentwicklung der KI-/ML-Gesamtarchitektur als Enterprise-KI-Plattform mit Schwerpunkt Microsoft Azure Technische Leitung von ML-Pipeline-Projekten, insbesondere in den Bereichen Training,…",
+      "descriptionSnippet": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer…",
       "tags": [
-        "Logistics and Supply Chain",
+        "Customer Cluster Environment",
+        "Transportation & Energy",
         "Remote"
       ],
-      "postedAt": "2026-12-02T20:20:13.000Z",
+      "postedAt": "2026-12-03T21:51:48.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824"
+          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827"
         }
       ],
-      "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-senior-java-algorithms-software-engineer-nantes-9824",
-      "fingerprint": "103b0d7185432ff706826b59504eafa8f598ba50"
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
+      "fingerprint": "abfb7afcbd653c4ec0f2edc8fb450eb25921ba7b"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006",
+      "title": "Sales Rep -- Logistics",
+      "company": "Spotter Labs",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Mid",
+      "salary": "",
+      "description": "As a Sales Representative , your primary responsibility will be to recruit and onboard owner-operators to join our platform. You will be the face of Spotter, building strong relationships and demonstrating the value of our technology to prospective partners. This is an exciting opportunity for a motivated sales professional who thrives in a fast-paced environment and is passionate about the logistics industry. Key Responsibilities: Prospect & Recruit: Identify and reach out to potential owner-operators through various channels, including cold calls, email campaigns, and networking events. Build Relationships: Develop and maintain strong relationships with owner-operators, understanding their needs and demonstrating how Spotter can help improve their operations. Present Solutions: Effectively communicate the benefits of Spotter's platform to potential partners, tailoring presentations to address specific pain points. Close Deals: Convert leads into onboarded partners by guiding them through the sign-up and onboarding process. Market Research: Stay up-to-date on industry trends and competitor offerings to better position Spotter in the market. Collaboration: Work closely with the…",
+      "descriptionSnippet": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
+      "tags": [
+        "Sales"
+      ],
+      "postedAt": "2026-12-03T01:17:22.000Z",
+      "expiresAt": "2026-12-11T06:00:00.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006?utm_source=api",
+      "fingerprint": "c89f27541d755280af9af79067421f14ac0f3ea7"
+    },
+    {
+      "id": "remoteok:1138479",
+      "title": "Food Operations Analyst",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "$55,000–$60,000",
+      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
+      "descriptionSnippet": "<p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "tags": [
+        "customer support"
+      ],
+      "postedAt": "2026-12-03T00:20:20.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
+      "fingerprint": "8742e138a4def866cc2323924b39a0f7216dc611"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/procurement-clerk",
+      "title": "Procurement Clerk",
+      "company": "micro1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Entry",
+      "salary": "USD 16–44 / hourly",
+      "description": "Role Title: Procurement Clerk Role Type: Contractor Location: Remote micro1 is engaging Procurement Clerks to contribute to a customer's project focused on advancing AI technologies. In this role, you'll use your purchasing and product sourcing experience to help train next-generation AI systems. Your work will help AI models better understand and handle everyday purchasing decisions across electronics, groceries, and travel. Scope of Work Use your purchasing experience to respond to AI-generated questions about products, suppliers, and purchasing options. Research and compare electronics, grocery products, and travel services based on pricing, quality, availability, and customer requirements. Identify suitable products and purchasing options based on specific needs, preferences, and budgets. Evaluate alternatives, compare vendors, and recommend the best purchasing options for different scenarios. Review AI-generated responses and provide feedback to improve their accuracy and usefulness. Complete real-world purchasing scenarios to help train AI to handle everyday shopping, sourcing, and purchasing tasks. Preferred Qualifications At least 2 years of experience in procurement,…",
+      "descriptionSnippet": "Role Title: Procurement Clerk Role Type: Contractor Location: Remote micro1 is engaging Procurement Clerks to contribute to a customer's project focused on advancing AI technologies.",
+      "tags": [
+        "Logistics"
+      ],
+      "postedAt": "2026-12-02T22:32:24.000Z",
+      "expiresAt": "2027-01-31T22:32:24.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/procurement-clerk?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/procurement-clerk?utm_source=api",
+      "fingerprint": "f40174495569eb468dcbd9c84ff4084b84954e7a"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
+      "title": "Loading Supervisor and Cargo Inspector",
+      "company": "micro1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Not specified",
+      "salary": "USD 20–60 / hourly",
+      "description": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers, trailers, or temperature-controlled food freight at a dock, yard, terminal, or cold storage site. Advanced English. Your tasks: Review photos and records from real container, trailer, and reefer loads, decide what went wrong and why, and explain your call. Role Title: Loading Supervisor and Cargo Inspector Role type: Contractor About the project You already make these calls on the dock. Is this load secured well enough? Did the reefer hold its temperature? Was the damage there before loading? This project pays up to $60 an hour for the same judgment. micro1 is working with a client that builds and tests AI models on real logistics documents, photos, and records. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's answer. What you'll do Review photos and records of container and trailer loads and decide if the cargo was packed and secured correctly. Check container or trailer condition and…",
+      "descriptionSnippet": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers,…",
+      "tags": [
+        "Operations",
+        "Logistics"
+      ],
+      "postedAt": "2026-12-02T20:09:20.000Z",
+      "expiresAt": "2027-01-31T20:09:20.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/yodo1/jobs/live-operations-manager",
@@ -352,72 +517,6 @@
       "fingerprint": "8b8eceb5e63f1191aadfddefa302549d800151f4"
     },
     {
-      "id": "remoteok:1138242",
-      "title": "Talent Operations Specialist",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. We’re looking for a Senior Recruiting Coordinator to deliver an exceptional candidate and interviewer experience and help lead the day-to-day work of our global coordination team. You’ll own complex interview scheduling, bring deep Ashby expertise, use metrics to improve performance, and mentor fellow coordinators. You’ll also manage the day-to-day work of the AI agents we’re building to support recruiting coordination. Partnering closely with Talent Operations, you’ll improve how our people, systems, and AI agents work together. This is a hands-on role for someone who communicates proactively, brings solutions, and moves with urgency, with opportunities to grow into people management over time. The impact you will have: Own complex interview scheduling across teams and time zones, delivering a responsive,…",
-      "descriptionSnippet": "<h2>Build a Safer World.</h2><p>TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases,…",
-      "tags": [
-        "exec"
-      ],
-      "postedAt": "2026-11-28T03:00:48.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
-      "fingerprint": "9c86d07fc5ab81a9afb7a449e543a312264da037"
-    },
-    {
-      "id": "remoteok:1138240",
-      "title": "Logistics Analyst",
-      "company": "Vultr",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world’s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10-year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership…",
-      "descriptionSnippet": "<h2>Who We Are</h2><p>Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr…",
-      "tags": [
-        "other"
-      ],
-      "postedAt": "2026-11-28T02:20:38.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
-      "fingerprint": "d5dbc4eb51ebea2d4fe2620d28b68b6489e96c54"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy",
       "title": "Systems, Knowledge Management & Procurement Officer (Consultancy)",
       "company": "Aflatoun International",
@@ -483,68 +582,6 @@
       "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
       "fingerprint": "6022213476db5b05a4e5905ebcb6e45011d2032f"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator",
-      "title": "Investment fund Operations Coordinator",
-      "company": "Kinship Ventures",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Mid",
-      "salary": "USD 4,000–5,500 / monthly",
-      "description": "Full-time · Contractor · Remote · Monthly salary: $4,000 to $5,500 USD Worldwide, with partial overlap with Pacific Time required About the role You coordinate fund operations in the back office of Kinship Ventures , engaged through Trolley. You own the records behind every investor, deal and relationship, so the fund's memory lives in shared systems and not in personal inboxes. You take the admin load off the Fund Principal so he can focus on sourcing, allocations and raising. You prepare and recommend, and a senior person validates statements, updates and anything sent to investors; you never sign, approve payments or give legal or tax answers. You report to the Finance Lead, with a dotted line to the Fund Principal, and work closely with the Managing Partner, the Bookkeeper and the Production and Marketing team. About Moj and Trolley Moj Mahdara is an entrepreneur and investor. She is Co-Founder and Managing Partner of Kinship Ventures , the venture platform she launched alongside Gwyneth Paltrow, and the founder of Trolley. Before Kinship, Moj was CEO of Beautycon Media, the global festival and media company built at the intersection of beauty and pop culture. Trolley is a…",
-      "descriptionSnippet": "Full-time · Contractor · Remote · Monthly salary: $4,000 to $5,500 USD Worldwide, with partial overlap with Pacific Time required About the role You coordinate fund operations in the back office of Kinship Ventures, engaged through Trolley.",
-      "tags": [],
-      "postedAt": "2026-11-21T12:48:27.000Z",
-      "expiresAt": "2027-01-20T12:48:26.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator?utm_source=api",
-      "fingerprint": "5cf74f1a7eea8bfb932d7fbc29d985ec471d7b95"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent",
-      "title": "Experienced Freight Agent",
-      "company": "VAme Ltd",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Mid",
-      "salary": "",
-      "description": "US-Based Applicants Only | 100% Remote About the Role Our logistics client is looking for experienced Freight Agents, Freight Brokers, and Logistics Sales Executives based in the United States who already have an established book of business or active shipper relationships. This is strictly for experienced transportation sales professionals who can bring existing customer relationships and generate freight revenue. This is not an entry-level position. If you have a proven track record in freight brokerage, know how to develop shipper accounts, negotiate rates, and manage freight opportunities, this is an opportunity to grow your business with strong operational and back-office support. What the Client Provides Access to DAT, Truckstop, Carrier411, Highway, TMS, Apollo, and carrier resources Full back-office support for billing, A/P, A/R, collections, claims, and paperwork Carrier onboarding and compliance assistance Quick Pay and fuel advance options Customer setup, credit support, and invoicing assistance Real-time visibility into loads, carrier costs, margins, and commission payouts 100% remote work with a flexible schedule Marketing and prospecting support when needed…",
-      "descriptionSnippet": "US-Based Applicants Only | 100% Remote About the Role Our logistics client is looking for experienced Freight Agents, Freight Brokers, and Logistics Sales Executives based in the United States who already have an established book of…",
-      "tags": [],
-      "postedAt": "2026-11-18T05:48:52.000Z",
-      "expiresAt": "2026-12-03T05:46:20.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent?utm_source=api",
-      "fingerprint": "631ae31ee82c72e8d2353bc1e2d8777c2f1cd069"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
