@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T06:09:26.112Z",
-  "jobCount": 17,
+  "generatedAt": "2026-12-05T14:32:31.335Z",
+  "jobCount": 16,
   "sources": [
     {
       "id": "himalayas",
@@ -9,11 +9,9 @@
       "fetched": 187,
       "relevant": 48,
       "errors": [
-        "supply chain manager page 1: 429 Too Many Requests",
-        "supply chain manager page 2: 429 Too Many Requests",
-        "supply chain analyst page 1: 429 Too Many Requests",
-        "supply chain analyst page 2: 429 Too Many Requests",
-        "procurement manager page 1: 429 Too Many Requests",
+        "demand planner page 1: 429 Too Many Requests",
+        "demand planner page 2: 429 Too Many Requests",
+        "vendor manager page 1: 429 Too Many Requests",
         "vendor manager page 2: 429 Too Many Requests",
         "customs page 1: 429 Too Many Requests",
         "customs page 2: 429 Too Many Requests",
@@ -25,8 +23,8 @@
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
         "procurement operations page 2: 429 Too Many Requests",
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests",
+        "logistics director page 1: 429 Too Many Requests",
+        "logistics director page 2: 429 Too Many Requests",
         "procurement director page 1: 429 Too Many Requests",
         "procurement director page 2: 429 Too Many Requests",
         "warehouse director page 1: 429 Too Many Requests",
@@ -37,7 +35,7 @@
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
-      "fetched": 100,
+      "fetched": 99,
       "relevant": 3,
       "errors": []
     },
@@ -46,43 +44,143 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 2,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:remote-gtm-enablement-onboarding-operations-244705",
-      "title": "GTM Enablement - Onboarding & Operations",
-      "company": "ElevenLabs",
-      "location": "Remote",
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
+      "title": "Loading Supervisor and Cargo Inspector",
+      "company": "micro1",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Full time",
+      "employmentType": "Contract",
       "experience": "Not specified",
-      "salary": "",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
-      "descriptionSnippet": "<h2>About ElevenLabs</h2><p style=\"min-height:1.5em\">ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p style=\"min-height:1.5em\">We launched in January 2023 with the first human-like AI…",
+      "salary": "USD 20–60 / hourly",
+      "description": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers, trailers, or temperature-controlled food freight at a dock, yard, terminal, or cold storage site. Advanced English. Your tasks: Review photos and records from real container, trailer, and reefer loads, decide what went wrong and why, and explain your call. Role Title: Loading Supervisor and Cargo Inspector Role type: Contractor About the project You already make these calls on the dock. Is this load secured well enough? Did the reefer hold its temperature? Was the damage there before loading? This project pays up to $60 an hour for the same judgment. micro1 is working with a client that builds and tests AI models on real logistics documents, photos, and records. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's answer. What you'll do Review photos and records of container and trailer loads and decide if the cargo was packed and secured correctly. Check container or trailer condition and…",
+      "descriptionSnippet": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers,…",
       "tags": [
-        "Revenue"
+        "Operations",
+        "Logistics"
       ],
-      "postedAt": "2026-12-04T03:42:58.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-05T13:00:03.000Z",
+      "expiresAt": "2027-01-31T20:09:20.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-gtm-enablement-onboarding-operations-244705",
-      "fingerprint": "379bf24bf931522efa229f94643c57e0a12cf92d"
+      "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339",
+      "title": "Intelligence Operations & Collection Expert",
+      "company": "micro1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Senior",
+      "salary": "USD 80–170 / hourly",
+      "description": "Role Title: Intelligence Operations & Collection Expert Role Type: Contractor Location: Remote micro1 is seeking experienced Intelligence Operations & Collection Experts to contribute their specialized knowledge to an AI training and evaluation project focused on intelligence operations and national security. We are particularly interested in professionals with current or previous experience within civilian intelligence agencies, such as the CIA, NSA, MI6/SIS, GCHQ, or equivalent organizations. Scope of Work Evaluate AI-generated scenarios involving intelligence collection, operational planning, and national security decision-making. Assess the accuracy, realism, and relevance of intelligence collection methodologies and operational processes. Review and refine intelligence-related case studies, analytical summaries, and scenario-based materials. Identify gaps, inconsistencies, and unrealistic assumptions in AI-generated content. Provide structured feedback to improve AI reasoning and understanding of intelligence operations. Preferred Qualifications Current or previous professional experience within a civilian intelligence agency, particularly in intelligence operations,…",
+      "descriptionSnippet": "Role Title: Intelligence Operations & Collection Expert Role Type: Contractor Location: Remote micro1 is seeking experienced Intelligence Operations & Collection Experts to contribute their specialized knowledge to an AI training and…",
+      "tags": [
+        "Operations"
+      ],
+      "postedAt": "2026-12-04T12:20:41.000Z",
+      "expiresAt": "2027-02-02T12:20:41.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339?utm_source=api",
+      "fingerprint": "f9ee9437bf2146d1b9197f61fcbc57abf0f0c17c"
+    },
+    {
+      "id": "remoteok:1138544",
+      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+      "company": "Rubrik Job Board",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Senior",
+      "salary": "",
+      "description": "We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy & Operations Leader for our Product Incubation team (RubrikX), you'll be the catalyst that propels cutting-edge innovations from concept to commercial success globally. You’ll be the primary sales strategy and operations partner for RubrikX, leading go-to-market activities for every new product launch. You won't just support sales, you'll shape the future of how revolutionary products reach the market. As the right hand to our Chief Business Officer, you'll craft the strategies, unlock the insights, and drive the execution that defines our next chapter of growth. This is your opportunity to leave fingerprints on every major product launch at Rubrik, partnering with the brightest minds in Sales, Marketing, Finance, and Product to create GTM strategies that bring the next chapter of growth for Rubrik. The Impact You'll Create : Architect our growth trajectory by leading bi-annual planning from end to end, setting revenue targets in close collaboration with Product and Finance teams Empower our sales force by driving compensation structures and rolling out quotas in tandem…",
+      "descriptionSnippet": "<p>We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy & Operations Leader for our Product Incubation team (RubrikX), you'll be the catalyst that propels cutting-edge innovations…",
+      "tags": [
+        "sales"
+      ],
+      "postedAt": "2026-12-04T04:00:11.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+      "fingerprint": "bcc822eaddd40cc0d4ad81e96b0d5f9064cc7a6f"
+    },
+    {
+      "id": "remoteok:1138528",
+      "title": "Director, Outbound Operations & Growth Development",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "$120,000–$145,000",
+      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
+      "descriptionSnippet": "<div> <p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "tags": [
+        "marketing"
+      ],
+      "postedAt": "2026-12-04T00:00:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
+      "fingerprint": "76ca98b3462dfc8fab33cd944a59361789b8ae52"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner",
@@ -118,39 +216,37 @@
       "fingerprint": "bf8696022a28c4de9e0c75d4c6a3f002a6d4429f"
     },
     {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
+      "id": "remoteok:1138505",
+      "title": "Partnerships Operations Associate",
+      "company": "TRM Labs",
+      "location": "US Only",
       "workMode": "Remote",
-      "employmentType": "Full time",
+      "employmentType": "Not specified",
       "experience": "Not specified",
       "salary": "",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du verbindest fundiertes Know-how in ML Engineering, RAG-Architekturen und MLOps, um KI-Lösungen produktionsreif, skalierbar und sicher umzusetzen. Dabei arbeitest Du eng mit technischen Expert:innen, Fachbereichen und Entscheidungsträgern zusammen und trägst maßgeblich dazu bei, innovative KI-Lösungen erfolgreich zu etablieren. Deine Aufgaben: Entwurf und Weiterentwicklung der KI-/ML-Gesamtarchitektur als Enterprise-KI-Plattform mit Schwerpunkt Microsoft Azure Technische Leitung von ML-Pipeline-Projekten, insbesondere in den Bereichen Training,…",
-      "descriptionSnippet": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer…",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, you’ll help grow our data partner network and manage relationships with existing partners. You’ll identify and qualify prospective partners, lead outreach and follow-up, and support commercial discussions and contracting. Once an agreement is signed, you’ll work with Legal and Engineering to confirm that the right documentation, access, and approvals are in place before integration begins. You’ll alsoimprove how we onboard and support partners by building repeatable processes, tracking commitments and reporting obligations, and coordinating regular partner reviews. The Impact You’ll Have Here Support signing 5–10 new data partners in the first 90 days through sourcing, qualification, follow-up, contracting coordination and onboarding. Own operational onboarding and technical…",
+      "descriptionSnippet": "<h2>Build a Safer World.</h2><p>TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases,…",
       "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
+        "sales"
       ],
-      "postedAt": "2026-12-03T21:51:48.000Z",
+      "postedAt": "2026-12-03T08:40:06.000Z",
       "expiresAt": null,
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+        "termsUrl": "https://remoteok.com/api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827"
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-327827",
-      "fingerprint": "abfb7afcbd653c4ec0f2edc8fb450eb25921ba7b"
+      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
+      "fingerprint": "0d7adc494d77bbfeb03d5e76eb42c5c904c491eb"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006",
@@ -186,39 +282,6 @@
       "fingerprint": "c89f27541d755280af9af79067421f14ac0f3ea7"
     },
     {
-      "id": "remoteok:1138479",
-      "title": "Food Operations Analyst",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "$55,000–$60,000",
-      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
-      "descriptionSnippet": "<p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
-      "tags": [
-        "customer support"
-      ],
-      "postedAt": "2026-12-03T00:20:20.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-food-operations-analyst-foodsmart-1138479",
-      "fingerprint": "8742e138a4def866cc2323924b39a0f7216dc611"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/procurement-clerk",
       "title": "Procurement Clerk",
       "company": "micro1",
@@ -252,40 +315,6 @@
       "fingerprint": "f40174495569eb468dcbd9c84ff4084b84954e7a"
     },
     {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
-      "title": "Loading Supervisor and Cargo Inspector",
-      "company": "micro1",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Not specified",
-      "salary": "USD 20–60 / hourly",
-      "description": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers, trailers, or temperature-controlled food freight at a dock, yard, terminal, or cold storage site. Advanced English. Your tasks: Review photos and records from real container, trailer, and reefer loads, decide what went wrong and why, and explain your call. Role Title: Loading Supervisor and Cargo Inspector Role type: Contractor About the project You already make these calls on the dock. Is this load secured well enough? Did the reefer hold its temperature? Was the damage there before loading? This project pays up to $60 an hour for the same judgment. micro1 is working with a client that builds and tests AI models on real logistics documents, photos, and records. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's answer. What you'll do Review photos and records of container and trailer loads and decide if the cargo was packed and secured correctly. Check container or trailer condition and…",
-      "descriptionSnippet": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers,…",
-      "tags": [
-        "Operations",
-        "Logistics"
-      ],
-      "postedAt": "2026-12-02T20:09:20.000Z",
-      "expiresAt": "2027-01-31T20:09:20.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
-      "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/yodo1/jobs/live-operations-manager",
       "title": "Live Operations Manager",
       "company": "Yodo1",
@@ -315,72 +344,6 @@
       "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
-    },
-    {
-      "id": "remoteok:1138423",
-      "title": "Software Engineer, Financial Operations Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "$89,000–$134,000",
-      "description": "At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses: â¢ Curiosity : We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future. â¢ Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans. â¢ Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and we’re committed to keeping the faith, acting with integrity, and delivering on our promises. Technology is one of the most important parts of our business. Whether it’s signing up new artists; ensuring we…",
-      "descriptionSnippet": "<div><span>At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-01T22:40:30.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-software-engineer-financial-operations-engineering-warner-music-group-1138423",
-      "fingerprint": "f3a572ede37a5d8739f63e9043ba0b8794b187df"
-    },
-    {
-      "id": "remoteok:1138421",
-      "title": "Engineering Manager, Financial Operations Engineering",
-      "company": "Warner Music Group",
-      "location": "Canada Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by three core values that underpin everything we do across all our diverse businesses: â¢ Curiosity : We do our best work when we’re immersing ourselves in culture and breaking through barriers. Curiosity is the driving force behind creativity and ingenuity. It fuels innovation, and innovation is the key to our future. â¢ Collaboration : Making music and bringing it to the world is all about the power of originality amplified by teamwork. A great idea, like a great song, travels globally. We ignite passions and build connections across our diverse community of artists, songwriters, partners, and fans. â¢ Commitment : We pursue excellence for our team and our talent. Everything in music starts with a leap into the unknown, and we’re committed to keeping the faith, acting with integrity, and delivering on our promises. Technology is one of the most important parts of our business. Whether it’s signing up new artists; ensuring we…",
-      "descriptionSnippet": "<div><span>At Warner Music Group, we’re a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-01T22:00:32.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
-      "fingerprint": "3c8b4ef8295c947dc46bb2a8ec1177c02a698551"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global",
