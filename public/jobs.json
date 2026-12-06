@@ -1,34 +1,38 @@
 {
-  "generatedAt": "2026-12-05T14:32:31.335Z",
-  "jobCount": 16,
+  "generatedAt": "2026-12-06T14:34:07.736Z",
+  "jobCount": 20,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 187,
-      "relevant": 48,
+      "fetched": 174,
+      "relevant": 51,
       "errors": [
-        "demand planner page 1: 429 Too Many Requests",
-        "demand planner page 2: 429 Too Many Requests",
-        "vendor manager page 1: 429 Too Many Requests",
-        "vendor manager page 2: 429 Too Many Requests",
-        "customs page 1: 429 Too Many Requests",
-        "customs page 2: 429 Too Many Requests",
-        "ecommerce operations page 1: 429 Too Many Requests",
-        "ecommerce operations page 2: 429 Too Many Requests",
-        "supply chain management page 1: 429 Too Many Requests",
+        "supply chain analyst page 1: 429 Too Many Requests",
+        "supply chain analyst page 2: 429 Too Many Requests",
+        "procurement manager page 1: 429 Too Many Requests",
+        "procurement manager page 2: 429 Too Many Requests",
+        "procurement specialist page 1: 429 Too Many Requests",
+        "procurement specialist page 2: 429 Too Many Requests",
+        "purchasing manager page 1: 429 Too Many Requests",
+        "purchasing manager page 2: 429 Too Many Requests",
+        "buyer page 1: 429 Too Many Requests",
         "supply chain management page 2: 429 Too Many Requests",
         "logistics management page 1: 429 Too Many Requests",
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
         "procurement operations page 2: 429 Too Many Requests",
-        "logistics director page 1: 429 Too Many Requests",
-        "logistics director page 2: 429 Too Many Requests",
-        "procurement director page 1: 429 Too Many Requests",
-        "procurement director page 2: 429 Too Many Requests",
-        "warehouse director page 1: 429 Too Many Requests",
-        "warehouse director page 2: 429 Too Many Requests"
+        "trade compliance page 1: 429 Too Many Requests",
+        "trade compliance page 2: 429 Too Many Requests",
+        "transportation coordinator page 1: 429 Too Many Requests",
+        "transportation coordinator page 2: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests",
+        "vendor management page 2: 429 Too Many Requests",
+        "order management page 2: 429 Too Many Requests",
+        "3pl page 1: 429 Too Many Requests",
+        "3pl page 2: 429 Too Many Requests",
+        "supply chain specialist page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -36,7 +40,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 99,
-      "relevant": 3,
+      "relevant": 5,
       "errors": []
     },
     {
@@ -44,7 +48,7 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 1,
       "errors": []
     }
   ],
@@ -64,7 +68,7 @@
         "Operations",
         "Logistics"
       ],
-      "postedAt": "2026-12-05T13:00:03.000Z",
+      "postedAt": "2026-12-06T13:00:14.000Z",
       "expiresAt": "2027-01-31T20:09:20.000Z",
       "source": {
         "id": "himalayas",
@@ -82,6 +86,140 @@
       "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
+    },
+    {
+      "id": "arbeitnow:remote-non-operational-nominee-director-chalkhouse-green-212767",
+      "title": "Remote Non-Operational Nominee Director",
+      "company": "Emplyfy",
+      "location": "Remote job",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Lead",
+      "salary": "",
+      "description": "We are seeking a UK-based Nominee Director to support corporate compliance requirements. This is a remote, non-operational position and does not involve the day-to-day management or running of the business. The role requires very little time commitment. Initial onboarding and bank account setup may require approximately 1-2 hours during the first month . Thereafter, involvement is typically limited to occasional document signing and administrative matters as required. Key Responsibilities Act as the appointed UK Nominee Director. Remotely sign company and banking-related documents when required. Assist with occasional compliance and administrative matters. Remain available for infrequent communication regarding company-related requests. Compensation £100 - £125 per month. What We Offer Fully remote position Flexible arrangement with minimal time commitment Long-term appointment Straightforward responsibilities Consistent monthly compensation Requirements Must be a permanent UK resident. Comfortable with remote communication and document signing. Reliable and responsive when occasional assistance is required. Able to complete identity verification and onboarding documentation. Find…",
+      "descriptionSnippet": "<p>We are seeking a <strong>UK-based Nominee Director</strong> to support corporate compliance requirements. This is a <strong>remote, non-operational position</strong> and does not involve the day-to-day management or running of the…",
+      "tags": [
+        "Nominee Director",
+        "Remote"
+      ],
+      "postedAt": "2026-12-06T03:51:38.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767"
+        }
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
+      "fingerprint": "6fb4736659f185772729049b5e81803bb206eb99"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930",
+      "title": "Experienced Freight Agent",
+      "company": "VAme Ltd",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Mid",
+      "salary": "",
+      "description": "US-Based Applicants Only | 100% Remote About the Role Our logistics client is looking for experienced Freight Agents, Freight Brokers, and Logistics Sales Executives based in the United States who already have an established book of business or active shipper relationships. This is strictly for experienced transportation sales professionals who can bring existing customer relationships and generate freight revenue. This is not an entry-level position. If you have a proven track record in freight brokerage, know how to develop shipper accounts, negotiate rates, and manage freight opportunities, this is an opportunity to grow your business with strong operational and back-office support. What the Client Provides Access to DAT, Truckstop, Carrier411, Highway, TMS, Apollo, and carrier resources Full back-office support for billing, A/P, A/R, collections, claims, and paperwork Carrier onboarding and compliance assistance Quick Pay and fuel advance options Customer setup, credit support, and invoicing assistance Real-time visibility into loads, carrier costs, margins, and commission payouts 100% remote work with a flexible schedule Marketing and prospecting support when needed…",
+      "descriptionSnippet": "US-Based Applicants Only | 100% Remote About the Role Our logistics client is looking for experienced Freight Agents, Freight Brokers, and Logistics Sales Executives based in the United States who already have an established book of…",
+      "tags": [
+        "Sales",
+        "Operations"
+      ],
+      "postedAt": "2026-12-05T22:10:58.000Z",
+      "expiresAt": "2027-01-04T13:36:06.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
+      "fingerprint": "631ae31ee82c72e8d2353bc1e2d8777c2f1cd069"
+    },
+    {
+      "id": "remoteok:1138601",
+      "title": "Talent Operations",
+      "company": "ONE",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "$130,000–$160,000",
+      "description": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. We’re fixing it. And we’re moving fast. We’re an all-in-one financial services platform that brings together banking, high-yield savings, credit cards, point-of-sale lending, investing, and crypto in one place. We also partner with employers, HCM providers, gig platforms, and others to deliver embedded financial services to millions of employees and frontline workers. We’re backed by Walmart, the world’s largest retailer, and Ribbit Capital, one of fintech’s most respected investors, giving us rare scale, distribution, and the opportunity to build something truly category-defining. But what really sets OnePay apart is how we move. Our customers don’t have time to wait… and neither do we. This place moves fast, and we’re looking for people who are: Ready to run Hungry and driven by urgency Exceptional at what they do, with low ego Comfortable operating in motion The Role As Talent Operations, you'll own the systems, processes and data that power recruiting at OnePay. You'll make hiring…",
+      "descriptionSnippet": "<h1>About OnePay</h1><p>OnePay is the consumer fintech trusted by millions of Americans to make money better.</p><p>Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. We’re fixing it. And…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-05T06:20:02.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
+      "fingerprint": "dc7fa533b04127a903d75f826887c280460aae0a"
+    },
+    {
+      "id": "remoteok:1138594",
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "company": "ÅURA",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Senior",
+      "salary": "",
+      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work — both in and out of the office. We are seeking a Member Experience, Senior Operations Specialist to improve the end-to-end post-purchase experience, with a primary focus on returns, refunds, and the operational systems and processes that support them. You will map complex member and product journeys across return initiation, authorization, shipment, receipt, inspection, refund decisioning, and resolution. You will identify breakdowns across the forward and reverse logistics lifecycle and turn them into scalable workflows, system requirements, controls,…",
+      "descriptionSnippet": "<div><p>Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-05T04:00:14.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
+      "fingerprint": "dc9a22155707b23036cc29895da528b682b967a7"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339",
