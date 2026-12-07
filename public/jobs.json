@@ -1,45 +1,24 @@
 {
-  "generatedAt": "2026-12-06T14:34:07.736Z",
-  "jobCount": 20,
+  "generatedAt": "2026-12-07T17:18:14.516Z",
+  "jobCount": 19,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 174,
-      "relevant": 51,
+      "fetched": 194,
+      "relevant": 46,
       "errors": [
-        "supply chain analyst page 1: 429 Too Many Requests",
-        "supply chain analyst page 2: 429 Too Many Requests",
-        "procurement manager page 1: 429 Too Many Requests",
-        "procurement manager page 2: 429 Too Many Requests",
-        "procurement specialist page 1: 429 Too Many Requests",
-        "procurement specialist page 2: 429 Too Many Requests",
-        "purchasing manager page 1: 429 Too Many Requests",
-        "purchasing manager page 2: 429 Too Many Requests",
-        "buyer page 1: 429 Too Many Requests",
-        "supply chain management page 2: 429 Too Many Requests",
-        "logistics management page 1: 429 Too Many Requests",
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
-        "procurement operations page 2: 429 Too Many Requests",
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests",
-        "vendor management page 2: 429 Too Many Requests",
-        "order management page 2: 429 Too Many Requests",
-        "3pl page 1: 429 Too Many Requests",
-        "3pl page 2: 429 Too Many Requests",
-        "supply chain specialist page 1: 429 Too Many Requests"
+        "procurement operations page 2: 429 Too Many Requests"
       ]
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
-      "fetched": 99,
+      "fetched": 100,
       "relevant": 5,
       "errors": []
     },
@@ -53,6 +32,40 @@
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow:ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+      "company": "Millibar Technologies",
+      "location": "Berlin",
+      "workMode": "Remote",
+      "employmentType": "Internship",
+      "experience": "Entry",
+      "salary": "",
+      "description": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with research, preparing documents and organizing projects Set up and improve AI workflows and automations for daily operations (CRM, docs, content, research) Keep our workspace in order: Notion knowledge base, task tracking, etc Research and test new AI tools and report what's worth using Help with partnerships and event preparation Who we're looking for Based in Berlin, or able to join us on-site regularly Curious about AI and already working with AI workflows or automation platforms Organized and reliable, and you follow through on what you start Good communication skills in English (German is an advantage) First-hand diving experience is required Plus Diving certifications from any training agency are highly valued; no specific agency or certification level is required. What we offer Guidance: regular one-to-one time with the founder, briefings and feedback on your work Tools: access to the AI and productivity tools we use every day…",
+      "descriptionSnippet": "<h2>About Millibar Technologies</h2><p>Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities.</p><h2>What you'll…",
+      "tags": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "postedAt": "2026-12-07T14:01:01.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+      "fingerprint": "84efc10a967c9215ccc95f06214a670ae1242089"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
       "title": "Loading Supervisor and Cargo Inspector",
@@ -88,38 +101,37 @@
       "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
     },
     {
-      "id": "arbeitnow:remote-non-operational-nominee-director-chalkhouse-green-212767",
-      "title": "Remote Non-Operational Nominee Director",
-      "company": "Emplyfy",
-      "location": "Remote job",
+      "id": "remoteok:1138654",
+      "title": "Director, Credit Service Operations",
+      "company": "Altisource",
+      "location": "US Only",
       "workMode": "Remote",
-      "employmentType": "Contract",
+      "employmentType": "Not specified",
       "experience": "Lead",
       "salary": "",
-      "description": "We are seeking a UK-based Nominee Director to support corporate compliance requirements. This is a remote, non-operational position and does not involve the day-to-day management or running of the business. The role requires very little time commitment. Initial onboarding and bank account setup may require approximately 1-2 hours during the first month . Thereafter, involvement is typically limited to occasional document signing and administrative matters as required. Key Responsibilities Act as the appointed UK Nominee Director. Remotely sign company and banking-related documents when required. Assist with occasional compliance and administrative matters. Remain available for infrequent communication regarding company-related requests. Compensation £100 - £125 per month. What We Offer Fully remote position Flexible arrangement with minimal time commitment Long-term appointment Straightforward responsibilities Consistent monthly compensation Requirements Must be a permanent UK resident. Comfortable with remote communication and document signing. Reliable and responsive when occasional assistance is required. Able to complete identity verification and onboarding documentation. Find…",
-      "descriptionSnippet": "<p>We are seeking a <strong>UK-based Nominee Director</strong> to support corporate compliance requirements. This is a <strong>remote, non-operational position</strong> and does not involve the day-to-day management or running of the…",
+      "description": "Company Description Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic partnerships, innovative technology solutions, and operational services, Lenders One empowers its members to increase profitability, reduce costs, improve operational efficiency, and enhance the borrower experience. Lenders One Credit Lenders One is seeking a Credit Services Manager to join our growing team and lead the delivery of exceptional service to our nationwide network of mortgage lenders, banks, and credit unions. Lenders One is a mortgage cooperative for independent mortgage bankers, banks, and credit unions to access the products and services that create opportunities to earn more revenue, cut costs, and increase operational efficiency. Through Lenders One Credit, we provide members with industry-leading credit reporting, verification, fraud prevention, and supporting services designed to streamline the mortgage origination process. Job Description Lenders One is seeking a highly motivated and experienced Director, Credit Service Operations to…",
+      "descriptionSnippet": "<h3>Company Description</h3><p>Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of…",
       "tags": [
-        "Nominee Director",
-        "Remote"
+        "exec"
       ],
-      "postedAt": "2026-12-06T03:51:38.000Z",
+      "postedAt": "2026-12-06T07:40:04.000Z",
       "expiresAt": null,
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+        "termsUrl": "https://remoteok.com/api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767"
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654"
         }
       ],
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
-      "fingerprint": "6fb4736659f185772729049b5e81803bb206eb99"
+      "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+      "fingerprint": "52967cce496763198fab4ce0c52e4963cf6efbec"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930",
@@ -154,6 +166,39 @@
       "url": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
       "fingerprint": "631ae31ee82c72e8d2353bc1e2d8777c2f1cd069"
+    },
+    {
+      "id": "remoteok:1138628",
+      "title": "Director, Strategy & Operations",
+      "company": "Urrly",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "$155,000–$185,000",
+      "description": "The opportunity Help build the hiring infrastructure that growing companies rely on for their most important hires. You’ll start by working alongside the CEO and COO to learn how the business serves clients and makes money. From there, you’ll build the team and operating practices that allow the company to grow, then help decide where it invests and what it builds next. Healthcare is your first proving ground. You’ll work with growth companies, PE-backed businesses, and their investors on executive and specialist hires across healthcare leadership, finance, go-to-market, operations, product, and engineering. About the company We multiply the impact of expert recruiters so growing companies can hire exceptional people faster and more affordably. We combine proprietary hiring infrastructure with expert judgment, relationships, and accountability for results. Every engagement helps us improve how we assess talent, advise clients, and give recruiters tools they can use on the next search. What you will own Advise executive clients. Understand how the client makes money, what its investors expect, and what the hire needs to accomplish. Turn that into a search strategy and help…",
+      "descriptionSnippet": "<h2>The opportunity</h2> <p>Help build the hiring infrastructure that growing companies rely on for their most important hires. You’ll start by working alongside the CEO and COO to learn how the business serves clients and makes money.…",
+      "tags": [
+        "exec"
+      ],
+      "postedAt": "2026-12-05T15:20:04.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+      "fingerprint": "554e68467614da46128cdb36ab09e466f69af5be"
     },
     {
       "id": "remoteok:1138601",
@@ -288,39 +333,6 @@
       "fingerprint": "bcc822eaddd40cc0d4ad81e96b0d5f9064cc7a6f"
     },
     {
-      "id": "remoteok:1138528",
-      "title": "Director, Outbound Operations & Growth Development",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "$120,000–$145,000",
-      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
-      "descriptionSnippet": "<div> <p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
-      "tags": [
-        "marketing"
-      ],
-      "postedAt": "2026-12-04T00:00:07.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-      "fingerprint": "76ca98b3462dfc8fab33cd944a59361789b8ae52"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner",
       "title": "Freight Damage Claims Examiner",
       "company": "micro1",
@@ -352,39 +364,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
       "fingerprint": "bf8696022a28c4de9e0c75d4c6a3f002a6d4429f"
-    },
-    {
-      "id": "remoteok:1138505",
-      "title": "Partnerships Operations Associate",
-      "company": "TRM Labs",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Data Partnerships Associate, you’ll help grow our data partner network and manage relationships with existing partners. You’ll identify and qualify prospective partners, lead outreach and follow-up, and support commercial discussions and contracting. Once an agreement is signed, you’ll work with Legal and Engineering to confirm that the right documentation, access, and approvals are in place before integration begins. You’ll alsoimprove how we onboard and support partners by building repeatable processes, tracking commitments and reporting obligations, and coordinating regular partner reviews. The Impact You’ll Have Here Support signing 5–10 new data partners in the first 90 days through sourcing, qualification, follow-up, contracting coordination and onboarding. Own operational onboarding and technical…",
-      "descriptionSnippet": "<h2>Build a Safer World.</h2><p>TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases,…",
-      "tags": [
-        "sales"
-      ],
-      "postedAt": "2026-12-03T08:40:06.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-partnerships-operations-associate-trm-labs-1138505",
-      "fingerprint": "0d7adc494d77bbfeb03d5e76eb42c5c904c491eb"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006",
@@ -515,40 +494,6 @@
       "url": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "fingerprint": "5033a5149393a07b04d981b4fa9f4888fe6d7703"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager",
-      "title": "Senior Supply Chain & Logistics Manager",
-      "company": "GnO Solutions",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Senior",
-      "salary": "",
-      "description": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel. Today the company contains 8 team members which are all working 100% remotely. We are managing the brands ‘Greenzla’ and ‘GnOWellbeing’ which are both international eCommerce brands. Currently, we are selling only on Amazon FBA internationally. Our vision is to grow our brands, becoming a household name with many category-leading products all over the world. We are Hiring people who share a passion for their craft in the eCommerce space Which is also the reason we’re projected to grow more than 5x in the next few years. About the Role This is a great opportunity for a seasoned supply chain professional who's eager to manage and lead the supply chain and logistics department of a growing eCommerce company. Besides taking charge of the day to day operational work, and lead the team members to success, you will have the opportunity to use your skills and experience to improve impactful aspects regarding logistics & transportation, Procurement and inventory planning. The supply chain team currently contains 3 persons. The number is expected to grow in the coming months. You…",
-      "descriptionSnippet": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel.",
-      "tags": [
-        "Operations",
-        "Logistics"
-      ],
-      "postedAt": "2026-12-01T05:46:53.000Z",
-      "expiresAt": "2027-01-30T05:46:53.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
-      "fingerprint": "c3c9423fc8dbd16859c1b3cddaf48b0d78d04634"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
