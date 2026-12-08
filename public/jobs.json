@@ -1,25 +1,21 @@
 {
-  "generatedAt": "2026-12-07T17:18:14.516Z",
-  "jobCount": 19,
+  "generatedAt": "2026-12-08T16:55:29.100Z",
+  "jobCount": 20,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 194,
-      "relevant": 46,
-      "errors": [
-        "logistics management page 2: 429 Too Many Requests",
-        "procurement operations page 1: 429 Too Many Requests",
-        "procurement operations page 2: 429 Too Many Requests"
-      ]
+      "fetched": 203,
+      "relevant": 55,
+      "errors": []
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 5,
+      "relevant": 4,
       "errors": []
     },
     {
@@ -27,44 +23,113 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 1,
+      "relevant": 2,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-      "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
-      "company": "Millibar Technologies",
+      "id": "arbeitnow:senior-sap-ewm-berater-berlin-82342",
+      "title": "Senior SAP-EWM-Berater (m/w/d)",
+      "company": "NXT Hero GmbH",
       "location": "Berlin",
       "workMode": "Remote",
-      "employmentType": "Internship",
-      "experience": "Entry",
+      "employmentType": "Not specified",
+      "experience": "Senior",
       "salary": "",
-      "description": "About Millibar Technologies Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities. What you'll do Support the founder & team with research, preparing documents and organizing projects Set up and improve AI workflows and automations for daily operations (CRM, docs, content, research) Keep our workspace in order: Notion knowledge base, task tracking, etc Research and test new AI tools and report what's worth using Help with partnerships and event preparation Who we're looking for Based in Berlin, or able to join us on-site regularly Curious about AI and already working with AI workflows or automation platforms Organized and reliable, and you follow through on what you start Good communication skills in English (German is an advantage) First-hand diving experience is required Plus Diving certifications from any training agency are highly valued; no specific agency or certification level is required. What we offer Guidance: regular one-to-one time with the founder, briefings and feedback on your work Tools: access to the AI and productivity tools we use every day…",
-      "descriptionSnippet": "<h2>About Millibar Technologies</h2><p>Millibar Technologies builds technology solutions for the scuba diving industry, bringing new software and systems to diving agencies, manufacturers, operators, and communities.</p><h2>What you'll…",
+      "description": "Für ein international tätiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und Umsetzung moderner Lagerlogistiklösungen. Deine Mission: Du berätst Kunden bei der Optimierung ihrer Lager- und Geschäftsprozesse im SAP-EWM-Umfeld. Du konzipierst und implementierst SAP-EWM-Lösungen und begleitest Projekte vom ersten Anforderungsworkshop bis zum Go-live und zur Hypercare. Du gestaltest komplexe Lagerstrukturen und verantwortest die Umsetzung von Greenfield-Implementierungen. Du übernimmst Verantwortung als Teilprojektleiter und steuerst Projektteams sowie externe Beteiligte. Du führst Workshops und Präsentationen durch und stimmst Anforderungen mit den Kunden und technischen Teams ab. Deine Superkräfte: Mindestens acht Jahre Beratungserfahrung in SAP-EWM-Projekten für externe Kunden. Reine Inhouse-Erfahrung auf Anwenderseite reicht für diese Position nicht aus. Fundierte Erfahrung über den gesamten Projektlebenszyklus – von der Anforderungsanalyse und Lagerkonzeption bis zu Go-live und Hypercare. Erfahrung in der Teilprojektleitung sowie mit…",
+      "descriptionSnippet": "<p></p><p>Für ein international tätiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und…",
       "tags": [
         "Remote",
-        "Data Scientist"
+        "SAP/ERP Consulting",
+        "Development"
       ],
-      "postedAt": "2026-12-07T14:01:01.000Z",
+      "postedAt": "2026-12-08T12:30:57.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+        "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480"
+          "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
-      "fingerprint": "84efc10a967c9215ccc95f06214a670ae1242089"
+      "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
+      "fingerprint": "6941fb9048b53e14a2ba5b6a00ec508ff5574ce2"
+    },
+    {
+      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "title": "AI Operations Monitor – Digital Operations & Incident Response",
+      "company": "Lightly AG",
+      "location": "Zürich",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re looking for reliable, technically minded freelancers to support an AI operations project involving the monitoring of autonomous digital workflows. You'll oversee day-to-day activity, respond to alerts, troubleshoot issues, and intervene when human oversight or approval is required. This is a remote, four-week freelance contractor opportunity with scheduled shifts across time zones, including nights and weekends. Tasks What you'll be doing Monitor autonomous digital workflows and operational activity through a web-based interface, identifying errors, unusual behavior, and situations requiring human intervention Remain available and responsive throughout scheduled shifts , acknowledging urgent alerts in Slack within 10 minutes Handle routine operational requests and troubleshoot issues using established procedures and escalation guidelines Review and approve or deny certain actions within predefined limits , escalating sensitive…",
+      "descriptionSnippet": "<p>Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and…",
+      "tags": [
+        "Remote",
+        "Applications Administration"
+      ],
+      "postedAt": "2026-12-08T11:01:02.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442"
+        }
+      ],
+      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+      "fingerprint": "f5257982c5895cd5d19c46dfd3419c962503314f"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
+      "title": "Freight Dispatcher | Remote | US Logistics | Immediate Start",
+      "company": "Spotter Labs",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Mid",
+      "salary": "",
+      "description": "We are looking for an experienced Freight Dispatcher to manage daily trucking operations, coordinate drivers, and ensure efficient delivery of loads across the US. This role is ideal for someone with strong experience in dry van and reefer operations who can operate in a fast-paced logistics environment and take ownership of dispatch performance. Key Responsibilities: Dispatch drivers and assign loads in a timely and efficient manner Track shipments from pickup to delivery and provide real-time updates Communicate with drivers to ensure adherence to schedules and resolve issues on the road Coordinate with brokers, carriers, and customers to ensure smooth operations Optimize routes to reduce costs and improve delivery times Maintain accurate records of loads, routes, and driver logs Handle delays, breakdowns, and scheduling changes effectively Requirements: Minimum 3 years of experience in freight dispatching (dry vans and reefers) Strong knowledge of transportation and logistics operations Excellent communication and problem-solving skills Ability to multitask and work in a fast-paced environment Experience working with TMS (Transportation Management Systems) Strong organizational…",
+      "descriptionSnippet": "We are looking for an experienced Freight Dispatcher to manage daily trucking operations, coordinate drivers, and ensure efficient delivery of loads across the US.",
+      "tags": [
+        "Logistics",
+        "Operations"
+      ],
+      "postedAt": "2026-12-08T07:41:22.000Z",
+      "expiresAt": "2027-01-07T07:40:35.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
+      "fingerprint": "aa97a9b83a7e9961832719de25591eb8bb2e41b8"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
@@ -298,39 +363,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339?utm_source=api",
       "fingerprint": "f9ee9437bf2146d1b9197f61fcbc57abf0f0c17c"
-    },
-    {
-      "id": "remoteok:1138544",
-      "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
-      "company": "Rubrik Job Board",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Senior",
-      "salary": "",
-      "description": "We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy & Operations Leader for our Product Incubation team (RubrikX), you'll be the catalyst that propels cutting-edge innovations from concept to commercial success globally. You’ll be the primary sales strategy and operations partner for RubrikX, leading go-to-market activities for every new product launch. You won't just support sales, you'll shape the future of how revolutionary products reach the market. As the right hand to our Chief Business Officer, you'll craft the strategies, unlock the insights, and drive the execution that defines our next chapter of growth. This is your opportunity to leave fingerprints on every major product launch at Rubrik, partnering with the brightest minds in Sales, Marketing, Finance, and Product to create GTM strategies that bring the next chapter of growth for Rubrik. The Impact You'll Create : Architect our growth trajectory by leading bi-annual planning from end to end, setting revenue targets in close collaboration with Product and Finance teams Empower our sales force by driving compensation structures and rolling out quotas in tandem…",
-      "descriptionSnippet": "<p>We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy & Operations Leader for our Product Incubation team (RubrikX), you'll be the catalyst that propels cutting-edge innovations…",
-      "tags": [
-        "sales"
-      ],
-      "postedAt": "2026-12-04T04:00:11.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
-      "fingerprint": "bcc822eaddd40cc0d4ad81e96b0d5f9064cc7a6f"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner",
