@@ -1,21 +1,24 @@
 {
-  "generatedAt": "2026-12-08T16:55:29.100Z",
-  "jobCount": 20,
+  "generatedAt": "2026-12-09T19:09:13.336Z",
+  "jobCount": 18,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 203,
-      "relevant": 55,
-      "errors": []
+      "fetched": 178,
+      "relevant": 49,
+      "errors": [
+        "supply chain specialist page 2: 429 Too Many Requests",
+        "logistics specialist page 1: 429 Too Many Requests"
+      ]
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 4,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -29,73 +32,141 @@
   ],
   "jobs": [
     {
-      "id": "arbeitnow:senior-sap-ewm-berater-berlin-82342",
-      "title": "Senior SAP-EWM-Berater (m/w/d)",
-      "company": "NXT Hero GmbH",
+      "id": "arbeitnow:senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
+      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
+      "company": "Hrmony GmbH",
       "location": "Berlin",
       "workMode": "Remote",
       "employmentType": "Not specified",
       "experience": "Senior",
       "salary": "",
-      "description": "Für ein international tätiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und Umsetzung moderner Lagerlogistiklösungen. Deine Mission: Du berätst Kunden bei der Optimierung ihrer Lager- und Geschäftsprozesse im SAP-EWM-Umfeld. Du konzipierst und implementierst SAP-EWM-Lösungen und begleitest Projekte vom ersten Anforderungsworkshop bis zum Go-live und zur Hypercare. Du gestaltest komplexe Lagerstrukturen und verantwortest die Umsetzung von Greenfield-Implementierungen. Du übernimmst Verantwortung als Teilprojektleiter und steuerst Projektteams sowie externe Beteiligte. Du führst Workshops und Präsentationen durch und stimmst Anforderungen mit den Kunden und technischen Teams ab. Deine Superkräfte: Mindestens acht Jahre Beratungserfahrung in SAP-EWM-Projekten für externe Kunden. Reine Inhouse-Erfahrung auf Anwenderseite reicht für diese Position nicht aus. Fundierte Erfahrung über den gesamten Projektlebenszyklus – von der Anforderungsanalyse und Lagerkonzeption bis zu Go-live und Hypercare. Erfahrung in der Teilprojektleitung sowie mit…",
-      "descriptionSnippet": "<p></p><p>Für ein international tätiges IT-Beratungshaus mit Schwerpunkt auf SAP-Transformationen suchen wir einen erfahrenen SAP-EWM-Berater. Du arbeitest direkt in Kundenprojekten und begleitest Unternehmen bei der Konzeption und…",
+      "description": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum Hörer, klärst die Situation im direkten Gespräch und entscheidest selbst, wie wir den Fall lösen. Danach prüfst du, ob die Sachbezugs-Gutscheine für den nächsten Monat rechtzeitig bestellt, importiert und korrekt beschrieben sind, und priorisierst eine Eskalation an unser Development-Team. Vor dem Monatswechsel stellst du sicher, dass alle Fristen eingehalten werden. Nebenbei hast du eine Idee, wie wir Antwort- und Lösungszeiten im B2B-Support messbar machen können, und bringst sie ins nächste Team-Meeting ein. Klingt nach einem Arbeitstag, nach dem du zufrieden in den Feierabend startest? Dann sollten wir uns kennenlernen! Wenn dein Lebensmittelpunkt in Deutschland ist und du eine remote Stelle aus dem Home Office suchst, bist du bei uns richtig. Wir legen großen Wert auf ein konstruktives Miteinander und das gemeinsame Erreichen von Zielen und suchen Leute, denen eine zielorientierte und kollaborative Unternehmenskultur genauso wichtig ist wie uns. Du magst Berlin? Super, denn hier treffen wir…",
+      "descriptionSnippet": "<h2><strong>Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen:</strong></h2><p>Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum Hörer, klärst die…",
       "tags": [
         "Remote",
-        "SAP/ERP Consulting",
-        "Development"
+        "Customer Service"
       ],
-      "postedAt": "2026-12-08T12:30:57.000Z",
+      "postedAt": "2026-12-09T17:30:48.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
+        "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342"
+          "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nxt-hero-gmbh/senior-sap-ewm-berater-berlin-82342",
-      "fingerprint": "6941fb9048b53e14a2ba5b6a00ec508ff5574ce2"
+      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
+      "fingerprint": "58ce6601ff7894b9765245bbfe79f1941caf94f7"
     },
     {
-      "id": "arbeitnow:ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "title": "AI Operations Monitor – Digital Operations & Incident Response",
-      "company": "Lightly AG",
-      "location": "Zürich",
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
+      "title": "Loading Supervisor and Cargo Inspector",
+      "company": "micro1",
+      "location": "Worldwide",
       "workMode": "Remote",
       "employmentType": "Contract",
       "experience": "Not specified",
-      "salary": "",
-      "description": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We’re looking for reliable, technically minded freelancers to support an AI operations project involving the monitoring of autonomous digital workflows. You'll oversee day-to-day activity, respond to alerts, troubleshoot issues, and intervene when human oversight or approval is required. This is a remote, four-week freelance contractor opportunity with scheduled shifts across time zones, including nights and weekends. Tasks What you'll be doing Monitor autonomous digital workflows and operational activity through a web-based interface, identifying errors, unusual behavior, and situations requiring human intervention Remain available and responsive throughout scheduled shifts , acknowledging urgent alerts in Slack within 10 minutes Handle routine operational requests and troubleshoot issues using established procedures and escalation guidelines Review and approve or deny certain actions within predefined limits , escalating sensitive…",
-      "descriptionSnippet": "<p>Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and…",
+      "salary": "USD 20–60 / hourly",
+      "description": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers, trailers, or temperature-controlled food freight at a dock, yard, terminal, or cold storage site. Advanced English. Your tasks: Review photos and records from real container, trailer, and reefer loads, decide what went wrong and why, and explain your call. Role Title: Loading Supervisor and Cargo Inspector Role type: Contractor About the project You already make these calls on the dock. Is this load secured well enough? Did the reefer hold its temperature? Was the damage there before loading? This project pays up to $60 an hour for the same judgment. micro1 is working with a client that builds and tests AI models on real logistics documents, photos, and records. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's answer. What you'll do Review photos and records of container and trailer loads and decide if the cargo was packed and secured correctly. Check container or trailer condition and…",
+      "descriptionSnippet": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers,…",
       "tags": [
-        "Remote",
-        "Applications Administration"
+        "Operations",
+        "Logistics"
       ],
-      "postedAt": "2026-12-08T11:01:02.000Z",
+      "postedAt": "2026-12-09T13:00:08.000Z",
+      "expiresAt": "2027-01-31T20:09:20.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
+      "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
+    },
+    {
+      "id": "arbeitnow:remote-senior-customer-service-operations-enablement-manager-france-351848",
+      "title": "Senior Customer Service Operations & Enablement Manager (m/f/d)",
+      "company": "Hilobyaktiia",
+      "location": "France",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Senior",
+      "salary": "",
+      "description": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a reality by developing technology that helps people understand and control their blood pressure. We are a venture-backed med-tech scale-up headquartered in Switzerland, combining innovative technology, extensive clinical research and a passion for making a meaningful difference in people's lives. Role Overview We're looking for a hands-on, tech-savvy and proactive Senior Customer Service Operations & Enablement Manager to help us continuously improve how our global customer service organization operates. You'll own AI and automation in customer support, reduce avoidable customer contacts and strengthen the knowledge, quality and processes behind our service across our European and US support teams. You'll work in a regulated med-tech environment (medical device), where quality, documentation and compliance matter. This role combines structured thinking, technical curiosity and practical implementation. We're looking for…",
+      "descriptionSnippet": "<p><u><strong>About Hilo by Aktiia </strong></u></p><p>High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the…",
+      "tags": [
+        "Customer Service",
+        "Medical Devices",
+        "Customer Support",
+        "Remote"
+      ],
+      "postedAt": "2026-12-09T08:20:15.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
+        "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442"
+          "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848"
         }
       ],
-      "url": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "applyUrl": "https://www.arbeitnow.ch/jobs/companies/lightly-ag/ai-operations-monitor-digital-operations-incident-response-zurich-389442",
-      "fingerprint": "f5257982c5895cd5d19c46dfd3419c962503314f"
+      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
+      "fingerprint": "41ff07fb0cc67eb4f4beb56c34e3863d6a42e229"
+    },
+    {
+      "id": "remoteok:1138769",
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
+      "descriptionSnippet": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
+      "tags": [
+        "marketing"
+      ],
+      "postedAt": "2026-12-08T14:20:13.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "fingerprint": "c9117fe1af0bf8a17e1934c230254d8316a82bd2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
@@ -130,40 +201,6 @@
       "url": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
       "fingerprint": "aa97a9b83a7e9961832719de25591eb8bb2e41b8"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
-      "title": "Loading Supervisor and Cargo Inspector",
-      "company": "micro1",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Not specified",
-      "salary": "USD 20–60 / hourly",
-      "description": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers, trailers, or temperature-controlled food freight at a dock, yard, terminal, or cold storage site. Advanced English. Your tasks: Review photos and records from real container, trailer, and reefer loads, decide what went wrong and why, and explain your call. Role Title: Loading Supervisor and Cargo Inspector Role type: Contractor About the project You already make these calls on the dock. Is this load secured well enough? Did the reefer hold its temperature? Was the damage there before loading? This project pays up to $60 an hour for the same judgment. micro1 is working with a client that builds and tests AI models on real logistics documents, photos, and records. Experts do the same task the model is tested on: they work out the correct answer, or they check someone else's answer. What you'll do Review photos and records of container and trailer loads and decide if the cargo was packed and secured correctly. Check container or trailer condition and…",
-      "descriptionSnippet": "Opportunity Snapshot Pay: up to $60 per hour Commitment: 10+ hours per week, flexible schedule, weekends if you want Location: Remote, worldwide You'll need: Recent hands-on work loading, inspecting, or quality-checking containers,…",
-      "tags": [
-        "Operations",
-        "Logistics"
-      ],
-      "postedAt": "2026-12-06T13:00:14.000Z",
-      "expiresAt": "2027-01-31T20:09:20.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
-      "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
     },
     {
       "id": "remoteok:1138654",
@@ -264,72 +301,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
       "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
       "fingerprint": "554e68467614da46128cdb36ab09e466f69af5be"
-    },
-    {
-      "id": "remoteok:1138601",
-      "title": "Talent Operations",
-      "company": "ONE",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "$130,000–$160,000",
-      "description": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. We’re fixing it. And we’re moving fast. We’re an all-in-one financial services platform that brings together banking, high-yield savings, credit cards, point-of-sale lending, investing, and crypto in one place. We also partner with employers, HCM providers, gig platforms, and others to deliver embedded financial services to millions of employees and frontline workers. We’re backed by Walmart, the world’s largest retailer, and Ribbit Capital, one of fintech’s most respected investors, giving us rare scale, distribution, and the opportunity to build something truly category-defining. But what really sets OnePay apart is how we move. Our customers don’t have time to wait… and neither do we. This place moves fast, and we’re looking for people who are: Ready to run Hungry and driven by urgency Exceptional at what they do, with low ego Comfortable operating in motion The Role As Talent Operations, you'll own the systems, processes and data that power recruiting at OnePay. You'll make hiring…",
-      "descriptionSnippet": "<h1>About OnePay</h1><p>OnePay is the consumer fintech trusted by millions of Americans to make money better.</p><p>Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. We’re fixing it. And…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-05T06:20:02.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-talent-operations-one-1138601",
-      "fingerprint": "dc7fa533b04127a903d75f826887c280460aae0a"
-    },
-    {
-      "id": "remoteok:1138594",
-      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
-      "company": "ÅURA",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Senior",
-      "salary": "",
-      "description": "Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work — both in and out of the office. We are seeking a Member Experience, Senior Operations Specialist to improve the end-to-end post-purchase experience, with a primary focus on returns, refunds, and the operational systems and processes that support them. You will map complex member and product journeys across return initiation, authorization, shipment, receipt, inspection, refund decisioning, and resolution. You will identify breakdowns across the forward and reverse logistics lifecycle and turn them into scalable workflows, system requirements, controls,…",
-      "descriptionSnippet": "<div><p>Our mission at ÅURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-05T04:00:14.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-member-experience-senior-operations-specialist-12-month-fixed-term-oura-1138594",
-      "fingerprint": "dc9a22155707b23036cc29895da528b682b967a7"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339",
@@ -593,39 +564,6 @@
       "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
       "fingerprint": "8b8eceb5e63f1191aadfddefa302549d800151f4"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy",
-      "title": "Systems, Knowledge Management & Procurement Officer (Consultancy)",
-      "company": "Aflatoun International",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Senior",
-      "salary": "EUR 2,234–2,444 / monthly",
-      "description": "Position title: Systems, Knowledge Management & Procurement Officer (Consultancy) Organization : Aflatoun International Location : Global (consultancy) Job type : Full time 40 hours Compensation : Between €2234 and € 2444 per month Reports to: Director of Finance &Operations Deadline : 8th December 2026 The Organization Aflatoun International is a non-profit organization, which offers social, financial & entrepreneurship education to children and young people worldwide, empowering them to make a positive change for a more equitable world. Aflatoun creates high-quality curricula for different age groups, which are contextualized to local needs and circumstances, and are implemented by over 300 partner organizations in 101 countries. Aflatoun programmes inspire children to discover their talents and put them to use, to stand up for their rights and those of their communities through active learning and problem solving. They learn how to save, how to budget, and how to set up social and financial enterprises that benefit themselves, their families and their communities. Aflatoun has been recognized globally (Brookings, Harvard, HundrEd, Million Lives Club) for its high-impact,…",
-      "descriptionSnippet": "Position title: Systems, Knowledge Management & Procurement Officer (Consultancy) Organization : Aflatoun International Location : Global (consultancy) Job type : Full time 40 hours Compensation : Between €2234 and € 2444 per month Reports…",
-      "tags": [
-        "Operations"
-      ],
-      "postedAt": "2026-11-25T16:50:53.000Z",
-      "expiresAt": "2027-01-24T16:50:52.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/aflatoun-international/jobs/systems-knowledge-management-procurement-officer-consultancy?utm_source=api",
-      "fingerprint": "1e4cb857c4f9746240cd397e98dc01ea2d9ae220"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/operations-manager",
