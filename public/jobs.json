@@ -1,16 +1,19 @@
 {
-  "generatedAt": "2026-12-09T19:09:13.336Z",
-  "jobCount": 18,
+  "generatedAt": "2026-12-10T21:03:13.119Z",
+  "jobCount": 15,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 178,
-      "relevant": 49,
+      "fetched": 177,
+      "relevant": 53,
       "errors": [
-        "supply chain specialist page 2: 429 Too Many Requests",
-        "logistics specialist page 1: 429 Too Many Requests"
+        "trade compliance page 1: 429 Too Many Requests",
+        "trade compliance page 2: 429 Too Many Requests",
+        "transportation coordinator page 1: 429 Too Many Requests",
+        "transportation coordinator page 2: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -18,7 +21,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 1,
       "errors": []
     },
     {
@@ -26,44 +29,43 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 2,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "title": "Senior Customer Operations Manager (m/w/d) – Vollzeit, deutschlandweit im Home Office",
-      "company": "Hrmony GmbH",
-      "location": "Berlin",
+      "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+      "title": "CPT-11837 Executive & Operations Virtual Assistant",
+      "company": "20four7VA",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Senior",
+      "employmentType": "Contract",
+      "experience": "Entry",
       "salary": "",
-      "description": "Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen: Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum Hörer, klärst die Situation im direkten Gespräch und entscheidest selbst, wie wir den Fall lösen. Danach prüfst du, ob die Sachbezugs-Gutscheine für den nächsten Monat rechtzeitig bestellt, importiert und korrekt beschrieben sind, und priorisierst eine Eskalation an unser Development-Team. Vor dem Monatswechsel stellst du sicher, dass alle Fristen eingehalten werden. Nebenbei hast du eine Idee, wie wir Antwort- und Lösungszeiten im B2B-Support messbar machen können, und bringst sie ins nächste Team-Meeting ein. Klingt nach einem Arbeitstag, nach dem du zufrieden in den Feierabend startest? Dann sollten wir uns kennenlernen! Wenn dein Lebensmittelpunkt in Deutschland ist und du eine remote Stelle aus dem Home Office suchst, bist du bei uns richtig. Wir legen großen Wert auf ein konstruktives Miteinander und das gemeinsame Erreichen von Zielen und suchen Leute, denen eine zielorientierte und kollaborative Unternehmenskultur genauso wichtig ist wie uns. Du magst Berlin? Super, denn hier treffen wir…",
-      "descriptionSnippet": "<h2><strong>Dein typischer Arbeitstag bei Hrmony? Könnte so aussehen:</strong></h2><p>Ein Firmenkunde meldet sich mit einem komplizierten Sonderfall bei der Abrechnung. Statt einer langen Mail-Kette greifst du zum Hörer, klärst die…",
+      "description": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Log in using your 20four7VA -issued email address to access the portal. If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below. 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen! If you're interested in this opportunity, click APPLY TO POSITION to proceed. ******************************************************************** Title: CPT-11837 Executive & Operations Virtual Assistant Independent Contractor – CPT-11837 Executive & Operations Virtual Assistant /e-Commerce VA or Business Support VA/Junior-Senior Level (Remote). Overview 20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia. A London-based company that designs,…",
+      "descriptionSnippet": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for…",
       "tags": [
-        "Remote",
-        "Customer Service"
+        "Human Resources"
       ],
-      "postedAt": "2026-12-09T17:30:48.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-10T19:32:55.000Z",
+      "expiresAt": "2027-02-28T14:28:49.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/hrmony-gmbh/senior-customer-operations-manager-vollzeit-deutschlandweit-im-home-office-berlin-198445",
-      "fingerprint": "58ce6601ff7894b9765245bbfe79f1941caf94f7"
+      "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "fingerprint": "1771713ac917082981e423d0f0cc5ed13a40b4de"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
@@ -80,7 +82,7 @@
         "Operations",
         "Logistics"
       ],
-      "postedAt": "2026-12-09T13:00:08.000Z",
+      "postedAt": "2026-12-10T13:00:06.000Z",
       "expiresAt": "2027-01-31T20:09:20.000Z",
       "source": {
         "id": "himalayas",
@@ -100,40 +102,38 @@
       "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
     },
     {
-      "id": "arbeitnow:remote-senior-customer-service-operations-enablement-manager-france-351848",
-      "title": "Senior Customer Service Operations & Enablement Manager (m/f/d)",
-      "company": "Hilobyaktiia",
-      "location": "France",
+      "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager",
+      "title": "Operations and Finance Manager",
+      "company": "TensorPass",
+      "location": "Worldwide",
       "workMode": "Remote",
       "employmentType": "Full time",
-      "experience": "Senior",
+      "experience": "Mid",
       "salary": "",
-      "description": "About Hilo by Aktiia High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the effects of high blood pressure. Our mission is to make this a reality by developing technology that helps people understand and control their blood pressure. We are a venture-backed med-tech scale-up headquartered in Switzerland, combining innovative technology, extensive clinical research and a passion for making a meaningful difference in people's lives. Role Overview We're looking for a hands-on, tech-savvy and proactive Senior Customer Service Operations & Enablement Manager to help us continuously improve how our global customer service organization operates. You'll own AI and automation in customer support, reduce avoidable customer contacts and strengthen the knowledge, quality and processes behind our service across our European and US support teams. You'll work in a regulated med-tech environment (medical device), where quality, documentation and compliance matter. This role combines structured thinking, technical curiosity and practical implementation. We're looking for…",
-      "descriptionSnippet": "<p><u><strong>About Hilo by Aktiia </strong></u></p><p>High blood pressure is the world's most common disease, causing 18 million deaths each year. At Hilo by Aktiia, our vision is a world where no lives are lost or damaged from the…",
+      "description": "About TensorPass Millions of people pay for ChatGPT, Claude or Gemini. TensorPass lets every website and app answer with the AI its visitor already pays for. The visitor keeps their accounts in AI Wallet, an encrypted vault on their own device, and approves the sites that may use it. The site adds AI features with our SDK, AI Connect, and pays nothing for the answers. AI Wallet is live on the Chrome Web Store, on Firefox add-ons and in the TensorPass app for iPhone and iPad. It works with 14 AI accounts by sign in and 7 kinds of API key. The mission You run the company's finance and administration so the team can build and sell. You own the books, the contracts, the payroll and the hiring logistics. You report to the business developer and work with the founder on every decision that commits the company. What you will do Set up and run the company's finance and administration. Run payroll, VAT and the monthly close with our accountant. Reconcile the revenue from our subscriptions across web payments and the app stores. Manage the supplier accounts and the costs of the AI models our plan uses. Keep our contracts and GDPR records current with our lawyer. Run the hiring logistics:…",
+      "descriptionSnippet": "About TensorPass Millions of people pay for ChatGPT, Claude or Gemini.",
       "tags": [
-        "Customer Service",
-        "Medical Devices",
-        "Customer Support",
-        "Remote"
+        "Finance",
+        "Operations"
       ],
-      "postedAt": "2026-12-09T08:20:15.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-09T23:11:27.000Z",
+      "expiresAt": "2027-01-08T12:08:28.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-customer-service-operations-enablement-manager-france-351848",
-      "fingerprint": "41ff07fb0cc67eb4f4beb56c34e3863d6a42e229"
+      "url": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
+      "fingerprint": "ca33979d40e07109c2b156f84b50937299a677cd"
     },
     {
       "id": "remoteok:1138769",
@@ -203,39 +203,6 @@
       "fingerprint": "aa97a9b83a7e9961832719de25591eb8bb2e41b8"
     },
     {
-      "id": "remoteok:1138654",
-      "title": "Director, Credit Service Operations",
-      "company": "Altisource",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "",
-      "description": "Company Description Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic partnerships, innovative technology solutions, and operational services, Lenders One empowers its members to increase profitability, reduce costs, improve operational efficiency, and enhance the borrower experience. Lenders One Credit Lenders One is seeking a Credit Services Manager to join our growing team and lead the delivery of exceptional service to our nationwide network of mortgage lenders, banks, and credit unions. Lenders One is a mortgage cooperative for independent mortgage bankers, banks, and credit unions to access the products and services that create opportunities to earn more revenue, cut costs, and increase operational efficiency. Through Lenders One Credit, we provide members with industry-leading credit reporting, verification, fraud prevention, and supporting services designed to streamline the mortgage origination process. Job Description Lenders One is seeking a highly motivated and experienced Director, Credit Service Operations to…",
-      "descriptionSnippet": "<h3>Company Description</h3><p>Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of…",
-      "tags": [
-        "exec"
-      ],
-      "postedAt": "2026-12-06T07:40:04.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-      "fingerprint": "52967cce496763198fab4ce0c52e4963cf6efbec"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930",
       "title": "Experienced Freight Agent",
       "company": "VAme Ltd",
@@ -268,39 +235,6 @@
       "url": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930?utm_source=api",
       "fingerprint": "631ae31ee82c72e8d2353bc1e2d8777c2f1cd069"
-    },
-    {
-      "id": "remoteok:1138628",
-      "title": "Director, Strategy & Operations",
-      "company": "Urrly",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "$155,000–$185,000",
-      "description": "The opportunity Help build the hiring infrastructure that growing companies rely on for their most important hires. You’ll start by working alongside the CEO and COO to learn how the business serves clients and makes money. From there, you’ll build the team and operating practices that allow the company to grow, then help decide where it invests and what it builds next. Healthcare is your first proving ground. You’ll work with growth companies, PE-backed businesses, and their investors on executive and specialist hires across healthcare leadership, finance, go-to-market, operations, product, and engineering. About the company We multiply the impact of expert recruiters so growing companies can hire exceptional people faster and more affordably. We combine proprietary hiring infrastructure with expert judgment, relationships, and accountability for results. Every engagement helps us improve how we assess talent, advise clients, and give recruiters tools they can use on the next search. What you will own Advise executive clients. Understand how the client makes money, what its investors expect, and what the hire needs to accomplish. Turn that into a search strategy and help…",
-      "descriptionSnippet": "<h2>The opportunity</h2> <p>Help build the hiring infrastructure that growing companies rely on for their most important hires. You’ll start by working alongside the CEO and COO to learn how the business serves clients and makes money.…",
-      "tags": [
-        "exec"
-      ],
-      "postedAt": "2026-12-05T15:20:04.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
-      "fingerprint": "554e68467614da46128cdb36ab09e466f69af5be"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/intelligence-operations-collection-expert-4982400339",
@@ -497,39 +431,6 @@
       "url": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "fingerprint": "5033a5149393a07b04d981b4fa9f4888fe6d7703"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-      "title": "CPT-11837 Executive & Operations Virtual Assistant",
-      "company": "20four7VA",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Entry",
-      "salary": "",
-      "description": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Log in using your 20four7VA -issued email address to access the portal. If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below. 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen! If you're interested in this opportunity, click APPLY TO POSITION to proceed. ******************************************************************** Title: CPT-11837 Executive & Operations Virtual Assistant Independent Contractor – CPT-11837 Executive & Operations Virtual Assistant /e-Commerce VA or Business Support VA/Junior-Senior Level (Remote). Overview 20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia. A London-based company that designs,…",
-      "descriptionSnippet": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for…",
-      "tags": [
-        "Human Resources"
-      ],
-      "postedAt": "2026-12-01T01:59:26.000Z",
-      "expiresAt": "2027-01-30T01:59:25.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-      "fingerprint": "1771713ac917082981e423d0f0cc5ed13a40b4de"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con",
