@@ -1,27 +1,21 @@
 {
-  "generatedAt": "2026-12-10T21:03:13.119Z",
-  "jobCount": 15,
+  "generatedAt": "2026-12-11T22:09:16.761Z",
+  "jobCount": 14,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 177,
-      "relevant": 53,
-      "errors": [
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests"
-      ]
+      "fetched": 189,
+      "relevant": 49,
+      "errors": []
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 1,
+      "relevant": 2,
       "errors": []
     },
     {
@@ -34,39 +28,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
-      "title": "CPT-11837 Executive & Operations Virtual Assistant",
-      "company": "20four7VA",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Entry",
-      "salary": "",
-      "description": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Log in using your 20four7VA -issued email address to access the portal. If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below. 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen! If you're interested in this opportunity, click APPLY TO POSITION to proceed. ******************************************************************** Title: CPT-11837 Executive & Operations Virtual Assistant Independent Contractor – CPT-11837 Executive & Operations Virtual Assistant /e-Commerce VA or Business Support VA/Junior-Senior Level (Remote). Overview 20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia. A London-based company that designs,…",
-      "descriptionSnippet": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for…",
-      "tags": [
-        "Human Resources"
-      ],
-      "postedAt": "2026-12-10T19:32:55.000Z",
-      "expiresAt": "2027-02-28T14:28:49.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
-      "fingerprint": "1771713ac917082981e423d0f0cc5ed13a40b4de"
-    },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
       "title": "Loading Supervisor and Cargo Inspector",
@@ -100,6 +61,53 @@
       "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
+    },
+    {
+      "id": "remoteok:1138848",
+      "title": "Business Operations & Admin Coordinator",
+      "company": "D2B",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Position : Business Operations & Admin Coordinator Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified organic fresh food production, a signature restaurant and cooking school, and a biodynamic vineyard. With a 20-year legacy and a passionate team of around 20 staff at peak, the group is poised for growth as the Owner shifts focus toward hands-on agricultural operations. As the Business Operations & Administration Coordinator, you will act as the Owner’s trusted \"left hand,\" taking full ownership of finance administration, HR support, product coordination, and digital marketing so the entire business runs seamlessly across every channel. RESPONSIBILITIES: Track supplier bills, invoices, and payments across multiple business entities in Xero, organizing records for external bookkeepers and accountants while chasing missing documentation. Compile clear weekly and monthly summaries of sales, costs, inventory, and outstanding items using Xero, Lightspeed POS, and Restoke. Maintain accurate…",
+      "descriptionSnippet": "<p></p><p>Position : Business Operations & Admin Coordinator </p><p>Salary : PHP 65,000 - PHP 75,000</p><p>Working Hours & Conditions: Observing AU business hours</p><p>Holidays : Observing AU holidays</p><p></p><p>ROLE OVERVIEW:</p><p>Our…",
+      "tags": [
+        "hr",
+        "coordinator",
+        "customer support",
+        "marketing",
+        "accounting",
+        "payroll",
+        "finance",
+        "php",
+        "admin",
+        "exec",
+        "content writing",
+        "ops",
+        "sales",
+        "ecommerce",
+        "shopify"
+      ],
+      "postedAt": "2026-12-10T08:01:04.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
+      "fingerprint": "104cf3c3f515afb7b3e019f23953d4cc9bed5587"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager",
@@ -301,39 +309,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/freight-damage-claims-examiner?utm_source=api",
       "fingerprint": "bf8696022a28c4de9e0c75d4c6a3f002a6d4429f"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006",
-      "title": "Sales Rep -- Logistics",
-      "company": "Spotter Labs",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Mid",
-      "salary": "",
-      "description": "As a Sales Representative , your primary responsibility will be to recruit and onboard owner-operators to join our platform. You will be the face of Spotter, building strong relationships and demonstrating the value of our technology to prospective partners. This is an exciting opportunity for a motivated sales professional who thrives in a fast-paced environment and is passionate about the logistics industry. Key Responsibilities: Prospect & Recruit: Identify and reach out to potential owner-operators through various channels, including cold calls, email campaigns, and networking events. Build Relationships: Develop and maintain strong relationships with owner-operators, understanding their needs and demonstrating how Spotter can help improve their operations. Present Solutions: Effectively communicate the benefits of Spotter's platform to potential partners, tailoring presentations to address specific pain points. Close Deals: Convert leads into onboarded partners by guiding them through the sign-up and onboarding process. Market Research: Stay up-to-date on industry trends and competitor offerings to better position Spotter in the market. Collaboration: Work closely with the…",
-      "descriptionSnippet": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
-      "tags": [
-        "Sales"
-      ],
-      "postedAt": "2026-12-03T01:17:22.000Z",
-      "expiresAt": "2026-12-11T06:00:00.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-7994273006?utm_source=api",
-      "fingerprint": "c89f27541d755280af9af79067421f14ac0f3ea7"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/procurement-clerk",
