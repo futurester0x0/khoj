@@ -1,21 +1,27 @@
 {
-  "generatedAt": "2026-12-11T22:09:16.761Z",
-  "jobCount": 14,
+  "generatedAt": "2026-12-12T20:54:10.133Z",
+  "jobCount": 15,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 189,
+      "fetched": 186,
       "relevant": 49,
-      "errors": []
+      "errors": [
+        "logistics management page 2: 429 Too Many Requests",
+        "procurement operations page 1: 429 Too Many Requests",
+        "procurement operations page 2: 429 Too Many Requests",
+        "trade compliance page 1: 429 Too Many Requests",
+        "trade compliance page 2: 429 Too Many Requests"
+      ]
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 2,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -28,6 +34,47 @@
     }
   ],
   "jobs": [
+    {
+      "id": "remoteok:1138875",
+      "title": "Shipping Receiving and Inventory Clerks",
+      "company": "Turing Enterprise Inc.",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you explore how AI can be used to improve supply chain visibility, process accuracy, and data-driven decision-making across manufacturing and warehouse operations. What does day-to-day look like: Design and solve real-world manufacturing logistics and warehouse management scenarios to test AI reasoning. Write clear, structured explanations covering inventory tracking, material flow, order fulfillment, and shipment scheduling. Evaluate AI responses for accuracy, clarity, and operational understanding. Collaborate with researchers to refine AI comprehension of factory-to-warehouse coordination and raw material control processes. Offer Details: Engagement type: Contractor…",
+      "descriptionSnippet": "<p>Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or…",
+      "tags": [
+        "design",
+        "education",
+        "coordinator",
+        "testing",
+        "web dev",
+        "exec",
+        "ops",
+        "full time",
+        "digital nomad"
+      ],
+      "postedAt": "2026-12-11T16:00:22.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
+      "fingerprint": "50e9b9e9df77ac5f31020662f3518aa8e76b32da"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
       "title": "Loading Supervisor and Cargo Inspector",
