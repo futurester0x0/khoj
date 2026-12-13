@@ -1,19 +1,18 @@
 {
-  "generatedAt": "2026-12-12T20:54:10.133Z",
-  "jobCount": 15,
+  "generatedAt": "2026-12-13T20:05:32.824Z",
+  "jobCount": 14,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 186,
+      "fetched": 183,
       "relevant": 49,
       "errors": [
-        "logistics management page 2: 429 Too Many Requests",
-        "procurement operations page 1: 429 Too Many Requests",
-        "procurement operations page 2: 429 Too Many Requests",
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests"
+        "procurement director page 1: 429 Too Many Requests",
+        "procurement director page 2: 429 Too Many Requests",
+        "warehouse director page 1: 429 Too Many Requests",
+        "warehouse director page 2: 429 Too Many Requests"
       ]
     },
     {
@@ -21,7 +20,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 2,
       "errors": []
     },
     {
@@ -189,39 +188,6 @@
       "url": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "fingerprint": "ca33979d40e07109c2b156f84b50937299a677cd"
-    },
-    {
-      "id": "remoteok:1138769",
-      "title": "Content Operations - Audiobooks",
-      "company": "ElevenLabs",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
-      "descriptionSnippet": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
-      "tags": [
-        "marketing"
-      ],
-      "postedAt": "2026-12-08T14:20:13.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "fingerprint": "c9117fe1af0bf8a17e1934c230254d8316a82bd2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
