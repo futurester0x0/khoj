@@ -1,18 +1,25 @@
 {
-  "generatedAt": "2026-12-13T20:05:32.824Z",
-  "jobCount": 14,
+  "generatedAt": "2026-12-14T22:59:07.924Z",
+  "jobCount": 16,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 183,
-      "relevant": 49,
+      "fetched": 174,
+      "relevant": 42,
       "errors": [
-        "procurement director page 1: 429 Too Many Requests",
-        "procurement director page 2: 429 Too Many Requests",
-        "warehouse director page 1: 429 Too Many Requests",
-        "warehouse director page 2: 429 Too Many Requests"
+        "logistics management page 1: 429 Too Many Requests",
+        "logistics management page 2: 429 Too Many Requests",
+        "procurement operations page 1: 429 Too Many Requests",
+        "procurement operations page 2: 429 Too Many Requests",
+        "trade compliance page 1: 429 Too Many Requests",
+        "trade compliance page 2: 429 Too Many Requests",
+        "transportation coordinator page 1: 429 Too Many Requests",
+        "transportation coordinator page 2: 429 Too Many Requests",
+        "order management page 1: 429 Too Many Requests",
+        "order management page 2: 429 Too Many Requests",
+        "3pl page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -20,7 +27,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 2,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -28,11 +35,80 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 2,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow:head-of-operations-nidderau-471495",
+      "title": "Head of Operations (m/w/d)",
+      "company": "Nature Heart NEM GmbH",
+      "location": "Nidderau",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "",
+      "description": "Head of Operations (m/w/d) – 100 % Remote Vollzeit · Remote · Operations Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Heart ist ein dynamisch wachsendes E-Commerce-Unternehmen für hochwertige Nahrungsergänzungsmittel. Dabei verstehen wir uns nicht nur als Marke, sondern als Gesundheitsbewegung, die Menschen in Deutschland, Europa und weltweit für Gesundheit und Gesundheitsvorsorge begeistern möchte. Mit unserem Wachstum entwickeln sich auch die Anforderungen an unsere internen Strukturen, operativen Abläufe und die Zusammenarbeit unserer Teams kontinuierlich weiter. Dafür suchen wir einen Head of Operations (m/w/d) , der unternehmerisch denkt, Verantwortung übernimmt und gemeinsam mit unserer Geschäftsführung die nächste Wachstumsphase von Nature Heart aktiv gestaltet. Deine Aufgaben Eigenständige Steuerung, Koordination und kontinuierliche Optimierung unseres operativen Tagesgeschäfts Aufbau und Weiterentwicklung effizienter, nachhaltiger und skalierbarer Unternehmensstrukturen Analyse, Optimierung und Automatisierung…",
+      "descriptionSnippet": "<h2>Head of Operations (m/w/d) – 100 % Remote</h2><br><br><strong>Vollzeit · Remote · Operations</strong><br><br>Gemeinsam für natürliche Gesundheit – von Herz zu Herz<br><br>Bei Nature Heart glauben wir an die Kraft der Natur und daran,…",
+      "tags": [
+        "Remote",
+        "Directors",
+        "Chief Executives"
+      ],
+      "postedAt": "2026-12-14T17:30:59.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
+      "fingerprint": "a8bd0a6dd9f25b20bd346911b2917be80650e638"
+    },
+    {
+      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
+      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen…",
+      "descriptionSnippet": "<p>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der…",
+      "tags": [
+        "Customer Cluster Defense & Public Security",
+        "Remote"
+      ],
+      "postedAt": "2026-12-14T15:51:31.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
+      "fingerprint": "efb2e61fbd4f744bd86eed1fbe9c6ded4a81eaac"
+    },
     {
       "id": "remoteok:1138875",
       "title": "Shipping Receiving and Inventory Clerks",
@@ -188,6 +264,39 @@
       "url": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "fingerprint": "ca33979d40e07109c2b156f84b50937299a677cd"
+    },
+    {
+      "id": "remoteok:1138769",
+      "title": "Content Operations - Audiobooks",
+      "company": "ElevenLabs",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
+      "descriptionSnippet": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
+      "tags": [
+        "marketing"
+      ],
+      "postedAt": "2026-12-08T14:20:13.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
+      "fingerprint": "c9117fe1af0bf8a17e1934c230254d8316a82bd2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
@@ -419,40 +528,6 @@
       "url": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
       "fingerprint": "5033a5149393a07b04d981b4fa9f4888fe6d7703"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con",
-      "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
-      "company": "Rise Data Labs",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Mid",
-      "salary": "",
-      "description": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including retail operations, merchandising, and store management. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data. Job Overview As a Retail Operations AI Training Specialist at Rise Data Labs , you will play a crucial role in training and enhancing AI models specifically tailored for the retail domain. This role centers on benchmark task creation and evaluation: you'll author realistic, economically valuable retail tasks and rubrics based on your own professional experience, then grade AI-generated deliverables against them. What You'll Do Create realistic task scenarios based on your professional experience — e.g., writing an operations…",
-      "descriptionSnippet": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
-      "tags": [
-        "Data Science",
-        "Operations"
-      ],
-      "postedAt": "2026-11-30T01:46:28.000Z",
-      "expiresAt": "2027-01-29T01:46:28.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
-      "fingerprint": "8b8eceb5e63f1191aadfddefa302549d800151f4"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/operations-manager",
