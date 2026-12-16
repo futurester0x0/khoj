@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-16T01:24:08.944Z",
+  "generatedAt": "2026-12-16T16:09:09.634Z",
   "jobCount": 14,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 173,
-      "relevant": 42,
+      "fetched": 170,
+      "relevant": 40,
       "errors": [
+        "logistics management page 1: 429 Too Many Requests",
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
         "procurement operations page 2: 429 Too Many Requests",
@@ -16,8 +17,7 @@
         "trade compliance page 2: 429 Too Many Requests",
         "transportation coordinator page 1: 429 Too Many Requests",
         "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests",
-        "3pl page 1: 429 Too Many Requests"
+        "vendor management page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -33,44 +33,44 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 1,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "title": "Customs AI Integration & Automation Engineer (France)",
-      "company": "Customs Support Group",
-      "location": "Remote job",
+      "id": "himalayas:https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations",
+      "title": "General Manager / Head of Operations",
+      "company": "Kinship Ventures",
+      "location": "Worldwide",
       "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experience, all aimed at driving growth and enhancing efficiency. The Role You will take our AI stack and lead its development and customisation for the market. This is a builder and do-er role. You will design, test and implement practical and compliant agentic AI solutions on top of foundation models document understanding, classification support, retrieval over our own procedures and tariff material, and agents that carry multi-step operational work end to end. You are not being asked to train models from scratch. You are being asked to make models that already exist behave reliably enough that operations staff trust them with customs declarations, where being wrong has consequences. Working closely with Operations, Transformation, IT and Group teams, you will turn business needs into…",
-      "descriptionSnippet": "<p><strong><em><span style=\"color:#121317\">About Customs Support Group</span></em></strong></p><p style=\"min-height: 1.7em;\"></p><p><em><span style=\"color:#121317\">Customs Support Group (CSG) is the European market leader in customs…",
+      "employmentType": "Contract",
+      "experience": "Lead",
+      "salary": "USD 6,000–7,500 / monthly",
+      "description": "Full-time · Contractor · Remote · Monthly salary: $6,000 to $7,500 USD Worldwide, with partial overlap with Pacific Time required About the role You lead day-to-day operations at Trolley, covering business operations, financial management and people leadership. You own the operating plan, budgets, hiring approvals, agreements, vendors and internal systems, and you give every team the structure and processes it needs. You work hands-on with department leads, Finance, People Operations and IT. Strategy and reserved executive decisions stay with the CEO, and you decide routine operations within approved limits. You report to the CEO and work closely with the Finance team, People Operations, the IT lead and department leads. About Moj and Trolley Moj Mahdara is an entrepreneur and investor. She is Co-Founder and Managing Partner of Kinship Ventures , the venture platform she launched alongside Gwyneth Paltrow, and the founder of Trolley. Before Kinship, Moj was CEO of Beautycon Media, the global festival and media company built at the intersection of beauty and pop culture. Trolley is a fast-growing creative operations company delivering high-impact digital and marketing solutions. We…",
+      "descriptionSnippet": "Full-time · Contractor · Remote · Monthly salary: $6,000 to $7,500 USD Worldwide, with partial overlap with Pacific Time required About the role You lead day-to-day operations at Trolley, covering business operations, financial management…",
       "tags": [
-        "IT & Tech",
-        "Remote"
+        "Management",
+        "Operations"
       ],
-      "postedAt": "2026-12-15T18:31:30.000Z",
-      "expiresAt": null,
+      "postedAt": "2026-12-16T14:55:52.000Z",
+      "expiresAt": "2027-02-14T14:55:51.000Z",
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556"
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
         }
       ],
-      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
-      "fingerprint": "4ed212250934ac65da171c469fd9cd4c0a252dd1"
+      "url": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
+      "fingerprint": "d817896bda7276e1d566c41c9508e4c251490224"
     },
     {
       "id": "remoteok:1138954",
