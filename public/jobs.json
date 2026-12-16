@@ -1,15 +1,14 @@
 {
-  "generatedAt": "2026-12-14T22:59:07.924Z",
-  "jobCount": 16,
+  "generatedAt": "2026-12-16T01:24:08.944Z",
+  "jobCount": 14,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 174,
+      "fetched": 173,
       "relevant": 42,
       "errors": [
-        "logistics management page 1: 429 Too Many Requests",
         "logistics management page 2: 429 Too Many Requests",
         "procurement operations page 1: 429 Too Many Requests",
         "procurement operations page 2: 429 Too Many Requests",
@@ -17,8 +16,7 @@
         "trade compliance page 2: 429 Too Many Requests",
         "transportation coordinator page 1: 429 Too Many Requests",
         "transportation coordinator page 2: 429 Too Many Requests",
-        "order management page 1: 429 Too Many Requests",
-        "order management page 2: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests",
         "3pl page 1: 429 Too Many Requests"
       ]
     },
@@ -35,79 +33,77 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 2,
+      "relevant": 1,
       "errors": []
     }
   ],
   "jobs": [
     {
-      "id": "arbeitnow:head-of-operations-nidderau-471495",
-      "title": "Head of Operations (m/w/d)",
-      "company": "Nature Heart NEM GmbH",
-      "location": "Nidderau",
+      "id": "arbeitnow:remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "title": "Customs AI Integration & Automation Engineer (France)",
+      "company": "Customs Support Group",
+      "location": "Remote job",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic growth and strategic acquisitions. Its key priorities include digital transformation, operational excellence and customer experience, all aimed at driving growth and enhancing efficiency. The Role You will take our AI stack and lead its development and customisation for the market. This is a builder and do-er role. You will design, test and implement practical and compliant agentic AI solutions on top of foundation models document understanding, classification support, retrieval over our own procedures and tariff material, and agents that carry multi-step operational work end to end. You are not being asked to train models from scratch. You are being asked to make models that already exist behave reliably enough that operations staff trust them with customs declarations, where being wrong has consequences. Working closely with Operations, Transformation, IT and Group teams, you will turn business needs into…",
+      "descriptionSnippet": "<p><strong><em><span style=\"color:#121317\">About Customs Support Group</span></em></strong></p><p style=\"min-height: 1.7em;\"></p><p><em><span style=\"color:#121317\">Customs Support Group (CSG) is the European market leader in customs…",
+      "tags": [
+        "IT & Tech",
+        "Remote"
+      ],
+      "postedAt": "2026-12-15T18:31:30.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556"
+        }
+      ],
+      "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+      "fingerprint": "4ed212250934ac65da171c469fd9cd4c0a252dd1"
+    },
+    {
+      "id": "remoteok:1138954",
+      "title": "Media Operations Associate Director",
+      "company": "EVERSANA",
+      "location": "US Only",
       "workMode": "Remote",
       "employmentType": "Not specified",
       "experience": "Lead",
-      "salary": "",
-      "description": "Head of Operations (m/w/d) – 100 % Remote Vollzeit · Remote · Operations Gemeinsam für natürliche Gesundheit – von Herz zu Herz Bei Nature Heart glauben wir an die Kraft der Natur und daran, dass Qualität bei Nahrungsergänzung keine Kompromisse zulässt. Nature Heart ist ein dynamisch wachsendes E-Commerce-Unternehmen für hochwertige Nahrungsergänzungsmittel. Dabei verstehen wir uns nicht nur als Marke, sondern als Gesundheitsbewegung, die Menschen in Deutschland, Europa und weltweit für Gesundheit und Gesundheitsvorsorge begeistern möchte. Mit unserem Wachstum entwickeln sich auch die Anforderungen an unsere internen Strukturen, operativen Abläufe und die Zusammenarbeit unserer Teams kontinuierlich weiter. Dafür suchen wir einen Head of Operations (m/w/d) , der unternehmerisch denkt, Verantwortung übernimmt und gemeinsam mit unserer Geschäftsführung die nächste Wachstumsphase von Nature Heart aktiv gestaltet. Deine Aufgaben Eigenständige Steuerung, Koordination und kontinuierliche Optimierung unseres operativen Tagesgeschäfts Aufbau und Weiterentwicklung effizienter, nachhaltiger und skalierbarer Unternehmensstrukturen Analyse, Optimierung und Automatisierung…",
-      "descriptionSnippet": "<h2>Head of Operations (m/w/d) – 100 % Remote</h2><br><br><strong>Vollzeit · Remote · Operations</strong><br><br>Gemeinsam für natürliche Gesundheit – von Herz zu Herz<br><br>Bei Nature Heart glauben wir an die Kraft der Natur und daran,…",
+      "salary": "$110,000–$145,000",
+      "description": "Company Description EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated commercialization platform through EVERSANAÂ®. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients. We get fired up when people talk about getting—and staying—healthy. That’s where we find our inspiration: in the very human experiences of patients, doctors, and even each other. Then, we collaborate on ways to make caring for one’s health more achievable, connecting patients and physicians with the information and tools they need. We embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs.â¯ Job Description This role leads project management efforts across the media team, overseeing workflows, coordinating with agency…",
+      "descriptionSnippet": "<h3>Company Description</h3><p>EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated commercialization…",
       "tags": [
-        "Remote",
-        "Directors",
-        "Chief Executives"
+        "exec"
       ],
-      "postedAt": "2026-12-14T17:30:59.000Z",
+      "postedAt": "2026-12-14T20:20:21.000Z",
       "expiresAt": null,
       "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
+        "termsUrl": "https://remoteok.com/api"
       },
       "sources": [
         {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495"
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954"
         }
       ],
-      "url": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/nature-heart-nem-gmbh/head-of-operations-nidderau-471495",
-      "fingerprint": "a8bd0a6dd9f25b20bd346911b2917be80650e638"
-    },
-    {
-      "id": "arbeitnow:remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
-      "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden eine:n Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d). Projektstandort: Bonn Zeitraum: 8.Februar 2027 bis 30. Juni 2027 Arbeitsmix: 82 Tage Remote/ 8 Tage vor Ort Wichtig: Remote Arbeit nur im Bundesgebiet möglich Wichtig: Erfüllung der Kriterien zur SÜ2 nach § 9 SÜG Geheim/Sabotageschutz DEINE MISSION Im Projekt geht es darum, eine sichere Software Supply Chain für eine hochsichere, physisch isolierte Multi-Cloud-Plattform (Air-gapped) im öffentlichen Sektor weiterzuentwickeln. Ziel des Projekts ist es, den automatisierten, sicheren und nachvollziehbaren Transfer von Software-Artefakten aus externen Quellen in isolierte Cloud-Umgebungen zu ermöglichen. Die Aufgaben im Detail: Konzeption und Weiterentwicklung einer flexiblen Secure Software Supply Chain für unterschiedliche Cloud-Technologie-Stacks Automatisierter Bezug von Software-Artefakten aus externen…",
-      "descriptionSnippet": "<p>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der…",
-      "tags": [
-        "Customer Cluster Defense & Public Security",
-        "Remote"
-      ],
-      "postedAt": "2026-12-14T15:51:31.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
-      },
-      "sources": [
-        {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176"
-        }
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-498176",
-      "fingerprint": "efb2e61fbd4f744bd86eed1fbe9c6ded4a81eaac"
+      "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
+      "fingerprint": "393e5edbe48bff8789fba2c1f9a519c1db868379"
     },
     {
       "id": "remoteok:1138875",
@@ -264,39 +260,6 @@
       "url": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "fingerprint": "ca33979d40e07109c2b156f84b50937299a677cd"
-    },
-    {
-      "id": "remoteok:1138769",
-      "title": "Content Operations - Audiobooks",
-      "company": "ElevenLabs",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to…",
-      "descriptionSnippet": "<h2>About ElevenLabs</h2><p>ElevenLabs is an AI research and product company transforming how we interact with technology.</p><p>We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and…",
-      "tags": [
-        "marketing"
-      ],
-      "postedAt": "2026-12-08T14:20:13.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-      "fingerprint": "c9117fe1af0bf8a17e1934c230254d8316a82bd2"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
@@ -495,39 +458,6 @@
       "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global",
-      "title": "Senior Manager - ICT Operations (All Locations, Global, Global)",
-      "company": "GOLD FIELDS",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Senior",
-      "salary": "",
-      "description": "Gold Fields is seeking for a SeniorManager ICT operationto hold end-to-end accountability for the performance, resilience and continuous improvement of ICT services across the company's global, outsourced and internally delivered operating model. The role governs service outcomes across infrastructure, networks, cybersecurity, workplace, business applications and IT/OT environments, ensuring services are reliable, secure and commercially effective for corporate, regional and site operations. It leads service-management maturity, supplier and commercial performance, major incident and operational governance, and service transition and operational readiness for new or materially changed services entering production. About the role: Own end-to-end accountability for the reliability, resilience, security and performance of ICT services across corporate, regional and site operations, and across infrastructure, networks, cybersecurity, workplace, business applications and IT/OT, irrespective of the delivery model. Lead and mature a single global ICT service-management operating model, with one authority for SIAM, ITIL processes, the service desk, service catalogue, service reporting,…",
-      "descriptionSnippet": "Gold Fields is seeking for a SeniorManager ICT operationto hold end-to-end accountability for the performance, resilience and continuous improvement of ICT services across the company's global, outsourced and internally delivered operating…",
-      "tags": [
-        "Operations"
-      ],
-      "postedAt": "2026-12-01T15:53:19.000Z",
-      "expiresAt": "2027-01-30T15:53:19.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/gold-fields/jobs/senior-manager-ict-operations-all-locations-global-global?utm_source=api",
-      "fingerprint": "5033a5149393a07b04d981b4fa9f4888fe6d7703"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/operations-manager",
