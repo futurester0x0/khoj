@@ -1,31 +1,21 @@
 {
-  "generatedAt": "2026-12-16T16:09:09.634Z",
-  "jobCount": 14,
+  "generatedAt": "2026-12-17T11:48:11.509Z",
+  "jobCount": 18,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 170,
-      "relevant": 40,
-      "errors": [
-        "logistics management page 1: 429 Too Many Requests",
-        "logistics management page 2: 429 Too Many Requests",
-        "procurement operations page 1: 429 Too Many Requests",
-        "procurement operations page 2: 429 Too Many Requests",
-        "trade compliance page 1: 429 Too Many Requests",
-        "trade compliance page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests"
-      ]
+      "fetched": 194,
+      "relevant": 50,
+      "errors": []
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 4,
       "errors": []
     },
     {
@@ -33,11 +23,114 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 2,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/clera/jobs/founding-head-of-operations",
+      "title": "Founding Head of Operations",
+      "company": "Clera",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Lead",
+      "salary": "USD 60,000–60,000 / annual",
+      "description": "About the Role A founding operations leader is needed at an early-stage AI company to build its operating backbone alongside the founder. You will help the team scale customer operations and hiring while keeping internal processes efficient. What You'll Do Own day-to-day operations, including finance, billing, vendor management, contracts, compliance, and internal processes. Onboard customer teams, track adoption, and turn recurring issues into scalable processes. Build and manage people operations for a distributed team, including contractor or EOR setup, payroll, and onboarding. Set up reporting and metrics to give leadership visibility into business performance. Identify manual work and automate it using suitable tools, including AI tools. Partner closely with the founder on the company's most important operational needs. What We're Looking For At least 3 years of operations, BizOps, or Chief of Staff experience, including early-stage startup experience as one of the first operators. Hands-on experience managing finance and billing, vendors, administration, and legal processes independently. Experience running people operations for remote teams, including contractors or EOR,…",
+      "descriptionSnippet": "About the Role A founding operations leader is needed at an early-stage AI company to build its operating backbone alongside the founder.",
+      "tags": [
+        "Operations"
+      ],
+      "postedAt": "2026-12-17T03:33:25.000Z",
+      "expiresAt": "2027-02-15T03:33:23.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
+      "fingerprint": "aa8d28aa71b8ead1fc37cd7ee8442a35d37fa96e"
+    },
+    {
+      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+      "title": "AI Solution Architect (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du verbindest fundiertes Know-how in ML Engineering, RAG-Architekturen und MLOps, um KI-Lösungen produktionsreif, skalierbar und sicher umzusetzen. Dabei arbeitest Du eng mit technischen Expert:innen, Fachbereichen und Entscheidungsträgern zusammen und trägst maßgeblich dazu bei, innovative KI-Lösungen erfolgreich zu etablieren. Deine Aufgaben: Entwurf und Weiterentwicklung der KI-/ML-Gesamtarchitektur als Enterprise-KI-Plattform mit Schwerpunkt Microsoft Azure Technische Leitung von ML-Pipeline-Projekten, insbesondere in den Bereichen Training,…",
+      "descriptionSnippet": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer…",
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "postedAt": "2026-12-17T03:31:32.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
+      "fingerprint": "abfb7afcbd653c4ec0f2edc8fb450eb25921ba7b"
+    },
+    {
+      "id": "arbeitnow:remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+      "title": "Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Senior",
+      "salary": "",
+      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d. Projektstandort: Mainz Zeitraum: 2. Januar 2027 bis 31. Dezember 2027 Arbeitsmix: 50 Tage Remote/ 50 Tage vor Ort Wichtig: Projektsprache ist deutsch Wichtig: Verlängerungsoption für 2028 DEINE MISSION Bei unserem Kunden werden die Systemlandschaften weiterentwickelt und zukunftsorientiert aufgestellt. Bestehende Prozesse sollen vereinfacht werden. Dazu verschiedene Komponenten automatisiert. Die Aufgaben im Detail: Aufnahme, Analyse und strukturierte Dokumentation bestehender Geschäftsprozesse und Anforderungen Erhebung und Konsolidierung fachlicher Anforderungen gemeinsam mit den beteiligten Fachbereichen und Stakeholdern Modellierung und Beschreibung von Soll-Prozessen Übersetzung fachlicher Anforderungen in strukturierte Anforderungen, Feature, EPICs für IT, Architektur und Umsetzungsteams Erstellung und…",
+      "descriptionSnippet": "<p>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der…",
+      "tags": [
+        "Customer Cluster Environment",
+        "Transportation & Energy",
+        "Remote"
+      ],
+      "postedAt": "2026-12-17T03:31:32.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029"
+        }
+      ],
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
+      "fingerprint": "80a5bae78e88ce8c16df1d4466c8881d16dfe6f3"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations",
       "title": "General Manager / Head of Operations",
@@ -71,6 +164,72 @@
       "url": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
       "fingerprint": "d817896bda7276e1d566c41c9508e4c251490224"
+    },
+    {
+      "id": "remoteok:1139043",
+      "title": "Data Ctr Operations Support",
+      "company": "Unisys",
+      "location": "Latin America",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2years’ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status,…",
+      "descriptionSnippet": "<p></p><p><b><span>What success looks like in this role: </span></b></p><p></p>â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of…",
+      "tags": [
+        "customer support"
+      ],
+      "postedAt": "2026-12-16T08:40:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+      "fingerprint": "b4a93d01aebd90c5be59d6f6fb4f971746786ba0"
+    },
+    {
+      "id": "remoteok:1139017",
+      "title": "Referral Operations Representative (Bilingual - Spanish)",
+      "company": "Foodsmart",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "$48,006–$48,006",
+      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
+      "descriptionSnippet": "<p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
+      "tags": [
+        "other"
+      ],
+      "postedAt": "2026-12-16T00:00:09.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
+      "fingerprint": "4e6cd8664fc864b937f4b0ff95192a08742719f1"
     },
     {
       "id": "remoteok:1138954",
@@ -179,53 +338,6 @@
       "url": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector?utm_source=api",
       "fingerprint": "4a25ec2d6e5a846fb09abf798babe0ddb3785628"
-    },
-    {
-      "id": "remoteok:1138848",
-      "title": "Business Operations & Admin Coordinator",
-      "company": "D2B",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Position : Business Operations & Admin Coordinator Salary : PHP 65,000 - PHP 75,000 Working Hours & Conditions: Observing AU business hours Holidays : Observing AU holidays ROLE OVERVIEW: Our Client is a well-established, artisanal group of food, wine, and hospitality businesses spanning certified organic fresh food production, a signature restaurant and cooking school, and a biodynamic vineyard. With a 20-year legacy and a passionate team of around 20 staff at peak, the group is poised for growth as the Owner shifts focus toward hands-on agricultural operations. As the Business Operations & Administration Coordinator, you will act as the Owner’s trusted \"left hand,\" taking full ownership of finance administration, HR support, product coordination, and digital marketing so the entire business runs seamlessly across every channel. RESPONSIBILITIES: Track supplier bills, invoices, and payments across multiple business entities in Xero, organizing records for external bookkeepers and accountants while chasing missing documentation. Compile clear weekly and monthly summaries of sales, costs, inventory, and outstanding items using Xero, Lightspeed POS, and Restoke. Maintain accurate…",
-      "descriptionSnippet": "<p></p><p>Position : Business Operations & Admin Coordinator </p><p>Salary : PHP 65,000 - PHP 75,000</p><p>Working Hours & Conditions: Observing AU business hours</p><p>Holidays : Observing AU holidays</p><p></p><p>ROLE OVERVIEW:</p><p>Our…",
-      "tags": [
-        "hr",
-        "coordinator",
-        "customer support",
-        "marketing",
-        "accounting",
-        "payroll",
-        "finance",
-        "php",
-        "admin",
-        "exec",
-        "content writing",
-        "ops",
-        "sales",
-        "ecommerce",
-        "shopify"
-      ],
-      "postedAt": "2026-12-10T08:01:04.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-business-operations-admin-coordinator-d2b-1138848",
-      "fingerprint": "104cf3c3f515afb7b3e019f23953d4cc9bed5587"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager",
