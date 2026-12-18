@@ -1,14 +1,19 @@
 {
-  "generatedAt": "2026-12-17T11:48:11.509Z",
-  "jobCount": 18,
+  "generatedAt": "2026-12-18T11:29:10.102Z",
+  "jobCount": 16,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 194,
-      "relevant": 50,
-      "errors": []
+      "fetched": 186,
+      "relevant": 49,
+      "errors": [
+        "vendor management page 2: 429 Too Many Requests",
+        "order management page 1: 429 Too Many Requests",
+        "order management page 2: 429 Too Many Requests",
+        "3pl page 1: 429 Too Many Requests"
+      ]
     },
     {
       "id": "remoteok",
@@ -23,11 +28,44 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 2,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "remoteok:1139083",
+      "title": "Service Operations Lead",
+      "company": "Valsoft Corporation",
+      "location": "Canada Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "",
+      "description": "About Vocantas Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects organizations with the right people when timing matters, supporting the staffing and safety communications they rely on every day. Vocantas is part of Fluent Software Group (a Valsoft Corporation operating group), a global acquirer and operator of vertical market software businesses. We focus on specialized industries where expertise creates lasting advantages. The Opportunity You will lead the Service Operations team. You are hands-on in Level 2-3 Application Support, working tickets and handling escalations alongside the team, and you manage our Network Operations and Database Administration specialists. You will own the operational tooling that supports all of this: Jira Service Management, the status page, and our support AI. You will also own incident and change management at Vocantas. When something breaks, you lead the response: you coordinate the right people, keep customers and stakeholders informed, and drive the review that prevents it from happening again. When something changes, you…",
+      "descriptionSnippet": "<h3>About Vocantas </h3><p>Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects organizations with the right people when…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-17T05:40:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+      "fingerprint": "6304f420b93cfb4f65fdb10716a02443b26ba21a"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/founding-head-of-operations",
       "title": "Founding Head of Operations",
@@ -60,76 +98,6 @@
       "url": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
       "fingerprint": "aa8d28aa71b8ead1fc37cd7ee8442a35d37fa96e"
-    },
-    {
-      "id": "arbeitnow:remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "title": "AI Solution Architect (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer wieder neue Kolleg:innen, die mit ihren Ideen, ihrem Können und Engagement etwas bewegen wollen. Fühlst du dich angesprochen? Dann gestalte Deine Welt zum Besseren und werde Teil unseres Customer Cluster Environment, Transportation & Energy. DEINE MISSION Als AI Solution Architect (m/w/d) gestaltest Du die KI-/ML-Gesamtarchitektur für komplexe Enterprise-Umgebungen in der Cloud mit Schwerpunkt Microsoft Azure. Du verbindest fundiertes Know-how in ML Engineering, RAG-Architekturen und MLOps, um KI-Lösungen produktionsreif, skalierbar und sicher umzusetzen. Dabei arbeitest Du eng mit technischen Expert:innen, Fachbereichen und Entscheidungsträgern zusammen und trägst maßgeblich dazu bei, innovative KI-Lösungen erfolgreich zu etablieren. Deine Aufgaben: Entwurf und Weiterentwicklung der KI-/ML-Gesamtarchitektur als Enterprise-KI-Plattform mit Schwerpunkt Microsoft Azure Technische Leitung von ML-Pipeline-Projekten, insbesondere in den Bereichen Training,…",
-      "descriptionSnippet": "<p>Als IT-Dienstleister treiben wir die Digitalisierung des öffentlichen Sektors voran und schaffen echten Mehrwert für Millionen Menschen in Deutschland. Wir können vieles richtig gut, aber eben noch nicht alles. Darum suchen wir immer…",
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "postedAt": "2026-12-17T03:31:32.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
-      },
-      "sources": [
-        {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212"
-        }
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-188212",
-      "fingerprint": "abfb7afcbd653c4ec0f2edc8fb450eb25921ba7b"
-    },
-    {
-      "id": "arbeitnow:remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-      "title": "Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Senior",
-      "salary": "",
-      "description": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für einen unserer Kunden einen Senior Business Analyst mit Transport/Logistik Erfahrung m/w/d. Projektstandort: Mainz Zeitraum: 2. Januar 2027 bis 31. Dezember 2027 Arbeitsmix: 50 Tage Remote/ 50 Tage vor Ort Wichtig: Projektsprache ist deutsch Wichtig: Verlängerungsoption für 2028 DEINE MISSION Bei unserem Kunden werden die Systemlandschaften weiterentwickelt und zukunftsorientiert aufgestellt. Bestehende Prozesse sollen vereinfacht werden. Dazu verschiedene Komponenten automatisiert. Die Aufgaben im Detail: Aufnahme, Analyse und strukturierte Dokumentation bestehender Geschäftsprozesse und Anforderungen Erhebung und Konsolidierung fachlicher Anforderungen gemeinsam mit den beteiligten Fachbereichen und Stakeholdern Modellierung und Beschreibung von Soll-Prozessen Übersetzung fachlicher Anforderungen in strukturierte Anforderungen, Feature, EPICs für IT, Architektur und Umsetzungsteams Erstellung und…",
-      "descriptionSnippet": "<p>Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der…",
-      "tags": [
-        "Customer Cluster Environment",
-        "Transportation & Energy",
-        "Remote"
-      ],
-      "postedAt": "2026-12-17T03:31:32.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
-      },
-      "sources": [
-        {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029"
-        }
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-business-analyst-mit-transport-logistik-erfahrung-mainz-439029",
-      "fingerprint": "80a5bae78e88ce8c16df1d4466c8881d16dfe6f3"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations",
@@ -263,47 +231,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
       "applyUrl": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
       "fingerprint": "393e5edbe48bff8789fba2c1f9a519c1db868379"
-    },
-    {
-      "id": "remoteok:1138875",
-      "title": "Shipping Receiving and Inventory Clerks",
-      "company": "Turing Enterprise Inc.",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your supply chain and production coordination expertise. No prior AI experience is required. These projects will help you explore how AI can be used to improve supply chain visibility, process accuracy, and data-driven decision-making across manufacturing and warehouse operations. What does day-to-day look like: Design and solve real-world manufacturing logistics and warehouse management scenarios to test AI reasoning. Write clear, structured explanations covering inventory tracking, material flow, order fulfillment, and shipment scheduling. Evaluate AI responses for accuracy, clarity, and operational understanding. Collaborate with researchers to refine AI comprehension of factory-to-warehouse coordination and raw material control processes. Offer Details: Engagement type: Contractor…",
-      "descriptionSnippet": "<p>Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or…",
-      "tags": [
-        "design",
-        "education",
-        "coordinator",
-        "testing",
-        "web dev",
-        "exec",
-        "ops",
-        "full time",
-        "digital nomad"
-      ],
-      "postedAt": "2026-12-11T16:00:22.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
-      "fingerprint": "50e9b9e9df77ac5f31020662f3518aa8e76b32da"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
