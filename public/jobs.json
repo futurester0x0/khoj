@@ -1,26 +1,21 @@
 {
-  "generatedAt": "2026-12-18T11:29:10.102Z",
-  "jobCount": 16,
+  "generatedAt": "2026-12-19T10:54:13.389Z",
+  "jobCount": 20,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 186,
-      "relevant": 49,
-      "errors": [
-        "vendor management page 2: 429 Too Many Requests",
-        "order management page 1: 429 Too Many Requests",
-        "order management page 2: 429 Too Many Requests",
-        "3pl page 1: 429 Too Many Requests"
-      ]
+      "fetched": 205,
+      "relevant": 54,
+      "errors": []
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
-      "fetched": 100,
-      "relevant": 4,
+      "fetched": 99,
+      "relevant": 7,
       "errors": []
     },
     {
@@ -33,6 +28,139 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote",
+      "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
+      "company": "Keepgo",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Senior",
+      "salary": "",
+      "description": "Location: Remote, European time zone (UTC-1 to UTC+3) Employment: Full-time (170 hours/month), long-term Language: English – professional (C1+) Experience: 3+ years in telecom business development, carrier relations, wholesale or roaming About Keepgo Keepgo is a global connectivity platform that gives people, devices and robots mobile data, phone numbers and SMS around the world. Founded in 2010, Keepgo runs on its own network of local breakout points, giving phones, IoT devices and robots low-latency connectivity: mobile data in 150+ countries and real mobile phone numbers with SMS in selected countries. The Role We are now looking for a Carrier Relations Manager – Telecom Procurement (Remote) to grow our operator network. Our network is our product: you will decide which operators we work with and at what price. Every partner you sign widens our coverage, and every rate you negotiate goes straight into our margin. Responsibilities: Grow Keepgo's global network: build partnerships with mobile operators, MVNOs, roaming hubs and aggregators worldwide, from first contact to a signed agreement for data, voice and SMS. Negotiate and regularly renegotiate rates with all our operator…",
+      "descriptionSnippet": "Location: Remote, European time zone (UTC-1 to UTC+3) Employment: Full-time (170 hours/month), long-term Language: English – professional (C1+) Experience: 3+ years in telecom business development, carrier relations, wholesale or roaming…",
+      "tags": [
+        "Logistics",
+        "Marketing"
+      ],
+      "postedAt": "2026-12-18T21:41:02.000Z",
+      "expiresAt": "2027-01-17T21:41:02.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
+      "fingerprint": "01506c7e9d312b195147ed8d9525a3e17360d344"
+    },
+    {
+      "id": "remoteok:1139215",
+      "title": "Director of AI Operations",
+      "company": "AppGate Cybersecurity, Inc.",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "",
+      "description": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com. About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGate’s enterprise framework for the governance, engineering, validation, and operational management of AI-generated and AI-assisted software solutions. This position will establish the organizational capabilities, technical standards, engineering practices and governance processes necessary to transform employee-generated software innovations into secure, reliable, scalable and maintainable solutions This position will drive internal business transformation through operational efficiency, employee productivity, automation and cost effectiveness This position will give the company a standard secure manner to take employee initiatives from AI advancements and put those into production Key Responsibilities Strategy and…",
+      "descriptionSnippet": "<p><strong>About AppGate</strong></p><p>AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak…",
+      "tags": [
+        "devops"
+      ],
+      "postedAt": "2026-12-18T07:40:06.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+      "fingerprint": "688d7d2dc4bb869b43a4ae385b126a53854e2686"
+    },
+    {
+      "id": "remoteok:1139157",
+      "title": "Senior Manager, AI-Enabled Operations",
+      "company": "Tilt",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Senior",
+      "salary": "$160,000–$190,000",
+      "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support and risk operations. Today an AI agent (Sierra, with our assistant Vera) answers chat, voice and email for Tilt and Petal members, and it resolves most member contacts without a person. You will own that program end to end: what the agent can do, how well it does it, what it costs and how it fails. This role sits in the middle of Customer Operations and works with nearly every function at Tilt, including Support, Risk Operations, Product, Engineering and Compliance. You will lead a small, autonomous global team, acting more as a thought partner than a day-to-day manager, and stay hands-on where it helps the…",
+      "descriptionSnippet": "<h1>Join the Tilt team</h1><p>At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-18T05:00:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+      "fingerprint": "9ff450751e591fd00445851f8826522e7989252f"
+    },
+    {
+      "id": "remoteok:1139122",
+      "title": "IT Procurement Specialist",
+      "company": "Xsolla",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com. ABOUT YOU We are looking for a Procurement Specialist who is analytical, organized and a confident negotiator to join our Corporate IT team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to help build a scalable procurement function and bring every software purchase into one transparent process. Strong…",
+      "descriptionSnippet": "<div> <h3><strong><span>ABOUT US</span></strong></h3> <p><span>Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies…",
+      "tags": [
+        "other"
+      ],
+      "postedAt": "2026-12-18T01:00:16.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
+      "fingerprint": "2a9e55bf3f66c6171cb2dc803f5193b8614dc430"
+    },
     {
       "id": "remoteok:1139083",
       "title": "Service Operations Lead",
