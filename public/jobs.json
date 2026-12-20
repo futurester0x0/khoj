@@ -1,21 +1,26 @@
 {
-  "generatedAt": "2026-12-19T10:54:13.389Z",
-  "jobCount": 20,
+  "generatedAt": "2026-12-20T10:57:08.911Z",
+  "jobCount": 25,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 205,
-      "relevant": 54,
-      "errors": []
+      "fetched": 211,
+      "relevant": 78,
+      "errors": [
+        "procurement operations page 2: 429 Too Many Requests",
+        "transportation coordinator page 1: 429 Too Many Requests",
+        "transportation coordinator page 2: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests"
+      ]
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 99,
-      "relevant": 7,
+      "relevant": 8,
       "errors": []
     },
     {
@@ -23,11 +28,211 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 0,
+      "relevant": 1,
       "errors": []
     }
   ],
   "jobs": [
+    {
+      "id": "arbeitnow:remote-engineering-manager-sscs-supply-chain-296672",
+      "title": "Engineering Manager, SSCS: Supply Chain",
+      "company": "gitlab",
+      "location": "Remote",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP…",
+      "descriptionSnippet": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "tags": [
+        "Sec Engineering"
+      ],
+      "postedAt": "2026-12-20T06:55:20.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "arbeitnow",
+        "name": "Arbeitnow",
+        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
+      },
+      "sources": [
+        {
+          "id": "arbeitnow",
+          "name": "Arbeitnow",
+          "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672"
+        }
+      ],
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+      "fingerprint": "2b7f38e8bb922e11fde65056f58ab6f402f701cf"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
+      "title": "CPT-11837 Executive & Operations Virtual Assistant",
+      "company": "20four7VA",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Entry",
+      "salary": "",
+      "description": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for faster processing. Log in using your 20four7VA -issued email address to access the portal. If you’ve just logged in to the Team Portal, please proceed to review the Independent Contractor Opportunity outlined below. 💡 Quick Tip: Upload your resume first—this will automatically populate most of the fields in the application form. Let the magic happen! If you're interested in this opportunity, click APPLY TO POSITION to proceed. ******************************************************************** Title: CPT-11837 Executive & Operations Virtual Assistant Independent Contractor – CPT-11837 Executive & Operations Virtual Assistant /e-Commerce VA or Business Support VA/Junior-Senior Level (Remote). Overview 20four7VA is seeking offshore independent contractors to deliver remote services to clients worldwide, with a primary focus on developed markets such as the United States, the United Kingdom, Canada, and Australia. A London-based company that designs,…",
+      "descriptionSnippet": "APPLICATION INSTRUCTIONS: If you’ve already completed the 20four7VA Recruiting Process—including the Final Interview—or have previously been contracted by a 20four7VA Client, please make sure to apply via the 20four7VA Team Portal for…",
+      "tags": [
+        "Human Resources"
+      ],
+      "postedAt": "2026-12-20T02:12:30.000Z",
+      "expiresAt": "2027-02-18T02:12:26.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant?utm_source=api",
+      "fingerprint": "1771713ac917082981e423d0f0cc5ed13a40b4de"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager",
+      "title": "Senior Supply Chain & Logistics Manager",
+      "company": "GnO Solutions",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Senior",
+      "salary": "",
+      "description": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel. Today the company contains 8 team members which are all working 100% remotely. We are managing the brands ‘Greenzla’ and ‘GnOWellbeing’ which are both international eCommerce brands. Currently, we are selling only on Amazon FBA internationally. Our vision is to grow our brands, becoming a household name with many category-leading products all over the world. We are Hiring people who share a passion for their craft in the eCommerce space Which is also the reason we’re projected to grow more than 5x in the next few years. About the Role This is a great opportunity for a seasoned supply chain professional who's eager to manage and lead the supply chain and logistics department of a growing eCommerce company. Besides taking charge of the day to day operational work, and lead the team members to success, you will have the opportunity to use your skills and experience to improve impactful aspects regarding logistics & transportation, Procurement and inventory planning. The supply chain team currently contains 3 persons. The number is expected to grow in the coming months. You…",
+      "descriptionSnippet": "About Us GnO Solutions is an Amazon private label eCommerce company that Was founded in 2018 by Gal and Ouriel.",
+      "tags": [
+        "Operations",
+        "Logistics"
+      ],
+      "postedAt": "2026-12-20T02:12:30.000Z",
+      "expiresAt": "2027-02-18T02:12:26.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/gno-solutions/jobs/senior-supply-chain-logistics-manager?utm_source=api",
+      "fingerprint": "c3c9423fc8dbd16859c1b3cddaf48b0d78d04634"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development",
+      "title": "Buyer – Product Discovery & Development",
+      "company": "Snackathon Foods",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Entry",
+      "salary": "USD 20,000–50,000 / annual",
+      "description": "About Us We are a growing consumer food company developing and selling products across multiple platforms. Our portfolio spans a wide range of food categories, from everyday pantry staples to specialty ingredients and confectionery. We are looking for someone who shares our interest in discovering products, understanding customers and building a better product assortment over time. Who You Are We are looking for a buyer who is naturally curious about products and the people who use them. You enjoy researching products, discovering opportunities and understanding what makes a customer choose one product over another. You instinctively put yourself in the customer’s shoes and ask how the products we bring to market can improve their lives, solve a problem or bring them joy. You are a proactive communicator who initiates conversations, follows through on commitments and raises concerns early. You are dependable and take personal responsibility for the outcomes of your decisions. You exercise sound commercial judgment, continuously challenge your own assumptions and learn from both successes and failures. You take satisfaction in becoming a better buyer over time. What You Will Do…",
+      "descriptionSnippet": "About Us We are a growing consumer food company developing and selling products across multiple platforms.",
+      "tags": [
+        "Logistics",
+        "Product"
+      ],
+      "postedAt": "2026-12-19T23:07:44.000Z",
+      "expiresAt": "2026-12-31T08:00:00.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development?utm_source=api",
+      "fingerprint": "aee8b319d458f7804627ba23ca8aebd5db0378c8"
+    },
+    {
+      "id": "remoteok:1139274",
+      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+      "company": "CrowdStrike",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Senior",
+      "salary": "",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each…",
+      "descriptionSnippet": "<p>As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security…",
+      "tags": [
+        "product"
+      ],
+      "postedAt": "2026-12-19T09:20:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+      "fingerprint": "96b73e43120a34bf1f402cd33f2f55579eab6a84"
+    },
+    {
+      "id": "remoteok:1139252",
+      "title": "IT & Compliance Operations Lead",
+      "company": "Ethena",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "$90,000–$120,000",
+      "description": "Who we are We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together to drive smarter, faster, human-led decision-making. Hotline and training data rolls up into fully customizable, board-ready risk reports. Our AI call taker synthesizes data to recommend improvements to company policies and training. Every signal lands in one place, so Compliance leaders can spot risk early and fix it before it becomes a problem. The agents do the legwork, and people make every judgment call. More than 2,000 organizations, from Pinterest and Zendesk to the Salvation Army, run their programs on Ethena. That covers millions of employees, from the warehouse floor to desktop workers. Learners give our training a 93% approval rating, 96% of customers renew, and our business is growing quickly with 50%+ YoY revenue growth. Lots of companies call themselves AI-forward. We’ve actually built the tools to prove it. Come help us build what’s next. How we work We’re a team that…",
+      "descriptionSnippet": "<div><span><strong>Who we are</strong></span></div> <div> <p>We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-19T02:20:08.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+      "fingerprint": "3dc54801f6268965a26f61ee0db8d6d2d9c57ad4"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote",
       "title": "Carrier Relations Manager – Telecom Procurement (Remote)",
@@ -326,39 +531,6 @@
       "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
       "applyUrl": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
       "fingerprint": "4e6cd8664fc864b937f4b0ff95192a08742719f1"
-    },
-    {
-      "id": "remoteok:1138954",
-      "title": "Media Operations Associate Director",
-      "company": "EVERSANA",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "$110,000–$145,000",
-      "description": "Company Description EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated commercialization platform through EVERSANAÂ®. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients. We get fired up when people talk about getting—and staying—healthy. That’s where we find our inspiration: in the very human experiences of patients, doctors, and even each other. Then, we collaborate on ways to make caring for one’s health more achievable, connecting patients and physicians with the information and tools they need. We embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs.â¯ Job Description This role leads project management efforts across the media team, overseeing workflows, coordinating with agency…",
-      "descriptionSnippet": "<h3>Company Description</h3><p>EVERSANA INTOUCHÂ®â¯is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated commercialization…",
-      "tags": [
-        "exec"
-      ],
-      "postedAt": "2026-12-14T20:20:21.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-media-operations-associate-director-eversana-1138954",
-      "fingerprint": "393e5edbe48bff8789fba2c1f9a519c1db868379"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
