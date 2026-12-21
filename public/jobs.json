@@ -1,18 +1,17 @@
 {
-  "generatedAt": "2026-12-20T10:57:08.911Z",
-  "jobCount": 25,
+  "generatedAt": "2026-12-21T13:17:15.512Z",
+  "jobCount": 23,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 211,
-      "relevant": 78,
+      "fetched": 216,
+      "relevant": 77,
       "errors": [
-        "procurement operations page 2: 429 Too Many Requests",
-        "transportation coordinator page 1: 429 Too Many Requests",
-        "transportation coordinator page 2: 429 Too Many Requests",
-        "vendor management page 1: 429 Too Many Requests"
+        "vendor manager page 2: 429 Too Many Requests",
+        "customs page 1: 429 Too Many Requests",
+        "customs page 2: 429 Too Many Requests"
       ]
     },
     {
@@ -20,7 +19,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 99,
-      "relevant": 8,
+      "relevant": 7,
       "errors": []
     },
     {
@@ -34,37 +33,71 @@
   ],
   "jobs": [
     {
-      "id": "arbeitnow:remote-engineering-manager-sscs-supply-chain-296672",
-      "title": "Engineering Manager, SSCS: Supply Chain",
-      "company": "gitlab",
-      "location": "Remote",
+      "id": "arbeitnow:working-student-finance-operations-remote-in-dach-berlin-351603",
+      "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
+      "company": "Weflow",
+      "location": "Berlin",
       "workMode": "Remote",
       "employmentType": "Not specified",
-      "experience": "Not specified",
+      "experience": "Entry",
       "salary": "",
-      "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p> <p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p> <p>*<em>Fortune 500® is a registered trademark of Fortune Media IP…",
-      "descriptionSnippet": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and…",
+      "description": "Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible About Weflow Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into deal, pipeline, and forecast health. Over 320+ fast-growing companies such as BenchSci, IDnow, Blacklane use the platform to improve team productivity, deal execution, and revenue predictability. The team operates fully remotely across Germany and is backed by Gradient Ventures and Cherry Ventures. Your responsibilities As our Working Student in Finance & Ops, you’ll help run the numbers and the machinery behind a fast-growing AI software company, and you’ll see how real investor reports, board decisions and cash-flow calls are made. This is a hands-on role with real ownership. You’ll work on all areas of Finance and Operations, side by side with our Head of Finance and the Weflow founders: Financial planning & analysis: Build and update budgets, forecasts, cash-flow and runway models. Analyze burn, ARR, net revenue retention and unit economics, and tell us what the numbers mean. Monthly and quarterly reporting: Prepare management reports and KPI dashboards, and keep our books…",
+      "descriptionSnippet": "<p><strong>Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible</strong></p><h2>About Weflow</h2><p>Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into…",
       "tags": [
-        "Sec Engineering"
+        "Remote",
+        "Controlling"
       ],
-      "postedAt": "2026-12-20T06:55:20.000Z",
+      "postedAt": "2026-12-21T09:32:01.000Z",
       "expiresAt": null,
       "source": {
         "id": "arbeitnow",
         "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+        "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
         "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
       },
       "sources": [
         {
           "id": "arbeitnow",
           "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672"
+          "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603"
         }
       ],
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
-      "fingerprint": "2b7f38e8bb922e11fde65056f58ab6f402f701cf"
+      "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
+      "fingerprint": "74ca3bfec9c21f32f7e005b06b21bb7726a78060"
+    },
+    {
+      "id": "remoteok:1139321",
+      "title": "Procurement Excellence and AI Lead",
+      "company": "Zoom",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Lead",
+      "salary": "",
+      "description": "What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) that connects sourcing processes, policies, technology, and performance measurement into a scalable operating model. AI is central to this role: you will translate procurement knowledge into working solutions, from guided intake and policy assistance to contract intelligence, autonomous negotiation capabilities, and renewal alerts, using approved generative AI tools and configurable workflows. The role calls for hands-on experience building procurement solutions and redesigning processes, along with sound judgment to establish clear accountability. It offers meaningful scope to shape how a global technology company operates at scale through cross-functional collaboration and accountable execution. About the Team The Strategic Sourcing and Procurement team at Zoom is responsible for delivering commercial value, operational simplicity, and reliable controls across the company’s global…",
+      "descriptionSnippet": "<p><span><b>What You Can Expect</b></span></p><p>As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery…",
+      "tags": [
+        "product"
+      ],
+      "postedAt": "2026-12-20T09:00:09.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
+      "fingerprint": "b71191e0ea820df63e22507a896e6741c07ad7af"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
@@ -431,106 +464,6 @@
       "url": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/clera/jobs/founding-head-of-operations?utm_source=api",
       "fingerprint": "aa8d28aa71b8ead1fc37cd7ee8442a35d37fa96e"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations",
-      "title": "General Manager / Head of Operations",
-      "company": "Kinship Ventures",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Lead",
-      "salary": "USD 6,000–7,500 / monthly",
-      "description": "Full-time · Contractor · Remote · Monthly salary: $6,000 to $7,500 USD Worldwide, with partial overlap with Pacific Time required About the role You lead day-to-day operations at Trolley, covering business operations, financial management and people leadership. You own the operating plan, budgets, hiring approvals, agreements, vendors and internal systems, and you give every team the structure and processes it needs. You work hands-on with department leads, Finance, People Operations and IT. Strategy and reserved executive decisions stay with the CEO, and you decide routine operations within approved limits. You report to the CEO and work closely with the Finance team, People Operations, the IT lead and department leads. About Moj and Trolley Moj Mahdara is an entrepreneur and investor. She is Co-Founder and Managing Partner of Kinship Ventures , the venture platform she launched alongside Gwyneth Paltrow, and the founder of Trolley. Before Kinship, Moj was CEO of Beautycon Media, the global festival and media company built at the intersection of beauty and pop culture. Trolley is a fast-growing creative operations company delivering high-impact digital and marketing solutions. We…",
-      "descriptionSnippet": "Full-time · Contractor · Remote · Monthly salary: $6,000 to $7,500 USD Worldwide, with partial overlap with Pacific Time required About the role You lead day-to-day operations at Trolley, covering business operations, financial management…",
-      "tags": [
-        "Management",
-        "Operations"
-      ],
-      "postedAt": "2026-12-16T14:55:52.000Z",
-      "expiresAt": "2027-02-14T14:55:51.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/kinship-ventures/jobs/general-manager-head-of-operations?utm_source=api",
-      "fingerprint": "d817896bda7276e1d566c41c9508e4c251490224"
-    },
-    {
-      "id": "remoteok:1139043",
-      "title": "Data Ctr Operations Support",
-      "company": "Unisys",
-      "location": "Latin America",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "What success looks like in this role: â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner. â¢ Performs standard maintenance and repair. â¢ Interfaces with clients and appropriate support groups to escalate issues for resolution. â¢ Reassigns job priorities according to precedent, policy, and procedures. â¢ Participates in on-call rotation; responds to alerts and systems issues. â¢ Updates systems and applications. â¢ Partners with vendors and component suppliers to replace or repair failed equipment. You will be successful in this role if you have: High School Diploma or GED required May require technical certification or Associate Degree Generally, 1-2years’ experience in area of responsibility Unisys is proud to be an equal opportunity employer that considers all qualified applicants without regard to age, caste, citizenship, color, disability, family medical history, family status, ethnicity, gender, gender expression, gender identity, genetic information, marital status,…",
-      "descriptionSnippet": "<p></p><p><b><span>What success looks like in this role: </span></b></p><p></p>â¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment. â¢ Monitors performance of…",
-      "tags": [
-        "customer support"
-      ],
-      "postedAt": "2026-12-16T08:40:07.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-      "fingerprint": "b4a93d01aebd90c5be59d6f6fb4f971746786ba0"
-    },
-    {
-      "id": "remoteok:1139017",
-      "title": "Referral Operations Representative (Bilingual - Spanish)",
-      "company": "Foodsmart",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "$48,006–$48,006",
-      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change tools, and food benefits to improve member health outcomes while lowering healthcare costs. Our platform is designed to foster healthier food choices, drive lasting behavior change, and deliver sustainable health outcomes. Through our highly personalized, digital platform, we guide more than 3 million members—including those in employer-sponsored health plans, regional and national Medicaid managed care organizations, Medicare Advantage plans, and commercial insurers—on a tailored journey to eating well while saving time and money. Foodsmart seamlessly integrates dietary assessments and nutrition counseling with online food ordering and cost-effective meal planning for the entire family, optimizing ingredients both at home and on the go. We partner with national and regional retailers across the U.S., many of whom accept SNAP/EBT, making healthier food more accessible. Additionally, we assist members with SNAP enrollment and…",
-      "descriptionSnippet": "<p><strong>About Foodsmart:</strong><br />Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines…",
-      "tags": [
-        "other"
-      ],
-      "postedAt": "2026-12-16T00:00:09.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-referral-operations-representative-bilingual-spanish-foodsmart-1139017",
-      "fingerprint": "4e6cd8664fc864b937f4b0ff95192a08742719f1"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/loading-supervisor-and-cargo-inspector",
