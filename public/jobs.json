@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T13:17:15.512Z",
-  "jobCount": 23,
+  "generatedAt": "2026-12-22T12:51:11.788Z",
+  "jobCount": 19,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 216,
-      "relevant": 77,
+      "fetched": 203,
+      "relevant": 67,
       "errors": [
-        "vendor manager page 2: 429 Too Many Requests",
-        "customs page 1: 429 Too Many Requests",
-        "customs page 2: 429 Too Many Requests"
+        "supply chain management page 1: 429 Too Many Requests",
+        "supply chain management page 2: 429 Too Many Requests",
+        "logistics management page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -19,7 +19,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 99,
-      "relevant": 7,
+      "relevant": 5,
       "errors": []
     },
     {
@@ -27,78 +27,11 @@
       "name": "Arbeitnow",
       "termsUrl": "https://www.arbeitnow.com/blog/job-board-api",
       "fetched": 300,
-      "relevant": 1,
+      "relevant": 0,
       "errors": []
     }
   ],
   "jobs": [
-    {
-      "id": "arbeitnow:working-student-finance-operations-remote-in-dach-berlin-351603",
-      "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
-      "company": "Weflow",
-      "location": "Berlin",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Entry",
-      "salary": "",
-      "description": "Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible About Weflow Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into deal, pipeline, and forecast health. Over 320+ fast-growing companies such as BenchSci, IDnow, Blacklane use the platform to improve team productivity, deal execution, and revenue predictability. The team operates fully remotely across Germany and is backed by Gradient Ventures and Cherry Ventures. Your responsibilities As our Working Student in Finance & Ops, you’ll help run the numbers and the machinery behind a fast-growing AI software company, and you’ll see how real investor reports, board decisions and cash-flow calls are made. This is a hands-on role with real ownership. You’ll work on all areas of Finance and Operations, side by side with our Head of Finance and the Weflow founders: Financial planning & analysis: Build and update budgets, forecasts, cash-flow and runway models. Analyze burn, ARR, net revenue retention and unit economics, and tell us what the numbers mean. Monthly and quarterly reporting: Prepare management reports and KPI dashboards, and keep our books…",
-      "descriptionSnippet": "<p><strong>Remote in Germany · Working student · 15-20 hours/week · Start: as soon as possible</strong></p><h2>About Weflow</h2><p>Weflow builds a Revenue AI Platform that automates Salesforce data capture and provides full visibility into…",
-      "tags": [
-        "Remote",
-        "Controlling"
-      ],
-      "postedAt": "2026-12-21T09:32:01.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "arbeitnow",
-        "name": "Arbeitnow",
-        "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
-        "termsUrl": "https://www.arbeitnow.com/blog/job-board-api"
-      },
-      "sources": [
-        {
-          "id": "arbeitnow",
-          "name": "Arbeitnow",
-          "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603"
-        }
-      ],
-      "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
-      "fingerprint": "74ca3bfec9c21f32f7e005b06b21bb7726a78060"
-    },
-    {
-      "id": "remoteok:1139321",
-      "title": "Procurement Excellence and AI Lead",
-      "company": "Zoom",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "",
-      "description": "What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery of the department's transformation roadmap and establish the Center of Excellence (COE) that connects sourcing processes, policies, technology, and performance measurement into a scalable operating model. AI is central to this role: you will translate procurement knowledge into working solutions, from guided intake and policy assistance to contract intelligence, autonomous negotiation capabilities, and renewal alerts, using approved generative AI tools and configurable workflows. The role calls for hands-on experience building procurement solutions and redesigning processes, along with sound judgment to establish clear accountability. It offers meaningful scope to shape how a global technology company operates at scale through cross-functional collaboration and accountable execution. About the Team The Strategic Sourcing and Procurement team at Zoom is responsible for delivering commercial value, operational simplicity, and reliable controls across the company’s global…",
-      "descriptionSnippet": "<p><span><b>What You Can Expect</b></span></p><p>As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and Procurement, you will own the design and delivery…",
-      "tags": [
-        "product"
-      ],
-      "postedAt": "2026-12-20T09:00:09.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-      "fingerprint": "b71191e0ea820df63e22507a896e6741c07ad7af"
-    },
     {
       "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
       "title": "CPT-11837 Executive & Operations Virtual Assistant",
@@ -400,39 +333,6 @@
       "fingerprint": "2a9e55bf3f66c6171cb2dc803f5193b8614dc430"
     },
     {
-      "id": "remoteok:1139083",
-      "title": "Service Operations Lead",
-      "company": "Valsoft Corporation",
-      "location": "Canada Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "",
-      "description": "About Vocantas Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects organizations with the right people when timing matters, supporting the staffing and safety communications they rely on every day. Vocantas is part of Fluent Software Group (a Valsoft Corporation operating group), a global acquirer and operator of vertical market software businesses. We focus on specialized industries where expertise creates lasting advantages. The Opportunity You will lead the Service Operations team. You are hands-on in Level 2-3 Application Support, working tickets and handling escalations alongside the team, and you manage our Network Operations and Database Administration specialists. You will own the operational tooling that supports all of this: Jira Service Management, the status page, and our support AI. You will also own incident and change management at Vocantas. When something breaks, you lead the response: you coordinate the right people, keep customers and stakeholders informed, and drive the review that prevents it from happening again. When something changes, you…",
-      "descriptionSnippet": "<h3>About Vocantas </h3><p>Vocantas helps healthcare and manufacturing organizations across Canada and the US fill critical shifts and keep their teams informed. Our Communicateâ¢ platform connects organizations with the right people when…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-17T05:40:07.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
-      "fingerprint": "6304f420b93cfb4f65fdb10716a02443b26ba21a"
-    },
-    {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/founding-head-of-operations",
       "title": "Founding Head of Operations",
       "company": "Clera",
@@ -730,40 +630,6 @@
       "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/syd-life-ai/jobs/operations-manager",
-      "title": "Operations Manager",
-      "company": "Syd Life AI",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Mid",
-      "salary": "USD 30,000–70,000 / annual",
-      "description": "About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living . Syd , our companion , draws on 2.7 million+ peer-reviewed studies and 14.3 billion+ person-years of longitudinal data , and turns that evidence into action across nine dimensions of life quality . Every recommendation traces back to its evidence . Syd is available in 30 languages and deployed in 26 countries . Privacy and security sit at the centre of how we build : SOC 2 , ISO 27001 , ISO 42001 , GDPR and HIPAA . Our goal is to give people their agency back . We hire people who already act that way : you choose the problem , test the idea against the evidence and measure the impact . Small remote team , real ownership from your first week , consulting agreements with equity . The role Syd is looking for an Operations Manager , reporting to the CEO , to make sure every client delivery and company project is planned , tracked and delivered on time . You will set one consistent project management standard across the company and turn direction into plans , owners and dates . The path to Head of Operations is earned through delivery , with a review at 12 months .…",
-      "descriptionSnippet": "About Syd Life AI We build life quality infrastructure that compounds validated research and action into better living .",
-      "tags": [
-        "Operations",
-        "Human Resources"
-      ],
-      "postedAt": "2026-11-23T00:20:29.000Z",
-      "expiresAt": "2026-12-22T09:18:59.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/syd-life-ai/jobs/operations-manager?utm_source=api",
-      "fingerprint": "6022213476db5b05a4e5905ebcb6e45011d2032f"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
