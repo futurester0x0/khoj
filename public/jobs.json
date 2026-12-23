@@ -1,25 +1,21 @@
 {
-  "generatedAt": "2026-12-22T12:51:11.788Z",
-  "jobCount": 19,
+  "generatedAt": "2026-12-23T12:30:06.207Z",
+  "jobCount": 18,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 203,
-      "relevant": 67,
-      "errors": [
-        "supply chain management page 1: 429 Too Many Requests",
-        "supply chain management page 2: 429 Too Many Requests",
-        "logistics management page 1: 429 Too Many Requests"
-      ]
+      "fetched": 212,
+      "relevant": 74,
+      "errors": []
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
-      "fetched": 99,
-      "relevant": 5,
+      "fetched": 100,
+      "relevant": 3,
       "errors": []
     },
     {
@@ -32,6 +28,103 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
+      "title": "Senior Cargo and Parcel Claims Examiner",
+      "company": "micro1",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Senior",
+      "salary": "",
+      "description": "Role Title: Senior Cargo and Parcel Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Senior Cargo and Parcel Claims Examiners to contribute their expertise to a specialized customer project focused on air cargo and parcel delivery claims analysis. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This is a unique opportunity for experienced air cargo and parcel claims professionals to review and analyze real shipment evidence from anywhere. Typical assignments include examining origin and destination cargo photos, scrutinizing air waybills, and assessing delivery photo disputes. Your responsibilities will also involve drafting clear, well-reasoned custody and liability determinations. Professionals with backgrounds in airline, ground handling, and parcel carrier claims are particularly encouraged to participate. All activities are fully remote, offering maximum flexibility. Scope of Work Review and analyze documentation related to cargo and parcel…",
+      "descriptionSnippet": "Role Title: Senior Cargo and Parcel Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Senior Cargo and Parcel Claims Examiners to contribute their expertise to a specialized customer project focused on air cargo and…",
+      "tags": [],
+      "postedAt": "2026-12-22T23:20:19.000Z",
+      "expiresAt": "2027-02-20T23:20:19.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner?utm_source=api",
+      "fingerprint": "c02f9de1408da87968f6fd598ee1c2b78825255d"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-5799349199",
+      "title": "Sales Rep -- Logistics",
+      "company": "Spotter Labs",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Full time",
+      "experience": "Mid",
+      "salary": "",
+      "description": "As a Sales Representative , your primary responsibility will be to recruit and onboard owner-operators to join our platform. You will be the face of Spotter, building strong relationships and demonstrating the value of our technology to prospective partners. This is an exciting opportunity for a motivated sales professional who thrives in a fast-paced environment and is passionate about the logistics industry. Key Responsibilities: Prospect & Recruit: Identify and reach out to potential owner-operators through various channels, including cold calls, email campaigns, and networking events. Build Relationships: Develop and maintain strong relationships with owner-operators, understanding their needs and demonstrating how Spotter can help improve their operations. Present Solutions: Effectively communicate the benefits of Spotter's platform to potential partners, tailoring presentations to address specific pain points. Close Deals: Convert leads into onboarded partners by guiding them through the sign-up and onboarding process. Market Research: Stay up-to-date on industry trends and competitor offerings to better position Spotter in the market. Collaboration: Work closely with the…",
+      "descriptionSnippet": "As a Sales Representative, your primary responsibility will be to recruit and onboard owner-operators to join our platform.",
+      "tags": [
+        "Sales"
+      ],
+      "postedAt": "2026-12-22T13:12:00.000Z",
+      "expiresAt": "2027-01-21T13:11:05.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-5799349199?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/sales-rep-logistics-5799349199?utm_source=api",
+      "fingerprint": "c89f27541d755280af9af79067421f14ac0f3ea7"
+    },
+    {
+      "id": "remoteok:1139391",
+      "title": "Staff Software Engineer - Procurement Integrations",
+      "company": "agiloft",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloft’s certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle. Top analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new customers are satisfied with their initial implementations, and some 97% of customers renew every year. Ours is a growing, vibrant, successful company that is at the forefront of a market that is becoming a…",
+      "descriptionSnippet": "<div>As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible…",
+      "tags": [
+        "product"
+      ],
+      "postedAt": "2026-12-22T01:00:07.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+      "fingerprint": "e2f7f42b669c3f43b84f9cf4e04b53e874fcb65c"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/20four7va/jobs/cpt-11837-executive-operations-virtual-assistant",
       "title": "CPT-11837 Executive & Operations Virtual Assistant",
@@ -232,105 +325,6 @@
       "url": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote?utm_source=api",
       "fingerprint": "01506c7e9d312b195147ed8d9525a3e17360d344"
-    },
-    {
-      "id": "remoteok:1139215",
-      "title": "Director of AI Operations",
-      "company": "AppGate Cybersecurity, Inc.",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "",
-      "description": "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability. AppGate safeguards Fortune 500 enterprises worldwide. Learn more at appgate.com. About the Role The Director of AI Operations is responsible for establishing, leading and continuously evolving AppGate’s enterprise framework for the governance, engineering, validation, and operational management of AI-generated and AI-assisted software solutions. This position will establish the organizational capabilities, technical standards, engineering practices and governance processes necessary to transform employee-generated software innovations into secure, reliable, scalable and maintainable solutions This position will drive internal business transformation through operational efficiency, employee productivity, automation and cost effectiveness This position will give the company a standard secure manner to take employee initiatives from AI advancements and put those into production Key Responsibilities Strategy and…",
-      "descriptionSnippet": "<p><strong>About AppGate</strong></p><p>AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak…",
-      "tags": [
-        "devops"
-      ],
-      "postedAt": "2026-12-18T07:40:06.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
-      "fingerprint": "688d7d2dc4bb869b43a4ae385b126a53854e2686"
-    },
-    {
-      "id": "remoteok:1139157",
-      "title": "Senior Manager, AI-Enabled Operations",
-      "company": "Tilt",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Senior",
-      "salary": "$160,000–$190,000",
-      "description": "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide , we're not just changing how people access financial products — we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity Tilt is seeking a Senior Manager, AI-Enabled Operations to lead the AI agent and automation work behind our member support and risk operations. Today an AI agent (Sierra, with our assistant Vera) answers chat, voice and email for Tilt and Petal members, and it resolves most member contacts without a person. You will own that program end to end: what the agent can do, how well it does it, what it costs and how it fails. This role sits in the middle of Customer Operations and works with nearly every function at Tilt, including Support, Risk Operations, Product, Engineering and Compliance. You will lead a small, autonomous global team, acting more as a thought partner than a day-to-day manager, and stay hands-on where it helps the…",
-      "descriptionSnippet": "<h1>Join the Tilt team</h1><p>At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-18T05:00:07.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
-      "fingerprint": "9ff450751e591fd00445851f8826522e7989252f"
-    },
-    {
-      "id": "remoteok:1139122",
-      "title": "IT Procurement Specialist",
-      "company": "Xsolla",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Not specified",
-      "salary": "",
-      "description": "ABOUT US Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies partner with Xsolla to help them fund, distribute, market, and monetize their games. Grounded in the belief in the future of video games, Xsolla is resolute in the mission to bring opportunities together, and continually make new resources available to creators. Headquartered and incorporated in Los Angeles, California, Xsolla operates as the merchant of record and has helped over 1,500+ game developers to reach more players and grow their businesses around the world. With more paths to profits and ways to win, developers have all the things needed to enjoy the game. For more information, visit xsolla.com. ABOUT YOU We are looking for a Procurement Specialist who is analytical, organized and a confident negotiator to join our Corporate IT team. The best candidate will be someone who thrives in a fast-paced, highly collaborative, and exceptionally dynamic setting and is excited to help build a scalable procurement function and bring every software purchase into one transparent process. Strong…",
-      "descriptionSnippet": "<div> <h3><strong><span>ABOUT US</span></strong></h3> <p><span>Xsolla is a global commerce company with robust tools and services to help developers solve the inherent challenges of the video game industry. From indie to AAA, companies…",
-      "tags": [
-        "other"
-      ],
-      "postedAt": "2026-12-18T01:00:16.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-procurement-specialist-xsolla-1139122",
-      "fingerprint": "2a9e55bf3f66c6171cb2dc803f5193b8614dc430"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/clera/jobs/founding-head-of-operations",
@@ -630,37 +624,6 @@
       "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
-      "title": "Senior Cargo and Parcel Claims Examiner",
-      "company": "micro1",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Contract",
-      "experience": "Senior",
-      "salary": "",
-      "description": "Role Title: Senior Cargo and Parcel Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Senior Cargo and Parcel Claims Examiners to contribute their expertise to a specialized customer project focused on air cargo and parcel delivery claims analysis. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is required — your domain knowledge is what matters. This is a unique opportunity for experienced air cargo and parcel claims professionals to review and analyze real shipment evidence from anywhere. Typical assignments include examining origin and destination cargo photos, scrutinizing air waybills, and assessing delivery photo disputes. Your responsibilities will also involve drafting clear, well-reasoned custody and liability determinations. Professionals with backgrounds in airline, ground handling, and parcel carrier claims are particularly encouraged to participate. All activities are fully remote, offering maximum flexibility. Scope of Work Review and analyze documentation related to cargo and parcel…",
-      "descriptionSnippet": "Role Title: Senior Cargo and Parcel Claims Examiner Role Type: Contractor Location: Remote micro1 is engaging Senior Cargo and Parcel Claims Examiners to contribute their expertise to a specialized customer project focused on air cargo and…",
-      "tags": [],
-      "postedAt": "2026-10-23T22:52:57.000Z",
-      "expiresAt": "2026-12-22T22:52:56.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner?utm_source=api",
-      "fingerprint": "c02f9de1408da87968f6fd598ee1c2b78825255d"
     }
   ]
 }
