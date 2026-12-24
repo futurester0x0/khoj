@@ -1,21 +1,27 @@
 {
-  "generatedAt": "2026-12-23T12:30:06.207Z",
-  "jobCount": 18,
+  "generatedAt": "2026-12-24T12:39:04.463Z",
+  "jobCount": 16,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 212,
-      "relevant": 74,
-      "errors": []
+      "fetched": 206,
+      "relevant": 70,
+      "errors": [
+        "strategic sourcing page 1: 429 Too Many Requests",
+        "strategic sourcing page 2: 429 Too Many Requests",
+        "supply chain director page 1: 429 Too Many Requests",
+        "supply chain director page 2: 429 Too Many Requests",
+        "head of supply chain page 1: 429 Too Many Requests"
+      ]
     },
     {
       "id": "remoteok",
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 3,
+      "relevant": 1,
       "errors": []
     },
     {
@@ -225,72 +231,6 @@
       "url": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/snackathon-foods/jobs/buyer-product-discovery-development?utm_source=api",
       "fingerprint": "aee8b319d458f7804627ba23ca8aebd5db0378c8"
-    },
-    {
-      "id": "remoteok:1139274",
-      "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Senior",
-      "salary": "",
-      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each…",
-      "descriptionSnippet": "<p>As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security…",
-      "tags": [
-        "product"
-      ],
-      "postedAt": "2026-12-19T09:20:07.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-      "fingerprint": "96b73e43120a34bf1f402cd33f2f55579eab6a84"
-    },
-    {
-      "id": "remoteok:1139252",
-      "title": "IT & Compliance Operations Lead",
-      "company": "Ethena",
-      "location": "US Only",
-      "workMode": "Remote",
-      "employmentType": "Not specified",
-      "experience": "Lead",
-      "salary": "$90,000–$120,000",
-      "description": "Who we are We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together to drive smarter, faster, human-led decision-making. Hotline and training data rolls up into fully customizable, board-ready risk reports. Our AI call taker synthesizes data to recommend improvements to company policies and training. Every signal lands in one place, so Compliance leaders can spot risk early and fix it before it becomes a problem. The agents do the legwork, and people make every judgment call. More than 2,000 organizations, from Pinterest and Zendesk to the Salvation Army, run their programs on Ethena. That covers millions of employees, from the warehouse floor to desktop workers. Learners give our training a 93% approval rating, 96% of customers renew, and our business is growing quickly with 50%+ YoY revenue growth. Lots of companies call themselves AI-forward. We’ve actually built the tools to prove it. Come help us build what’s next. How we work We’re a team that…",
-      "descriptionSnippet": "<div><span><strong>Who we are</strong></span></div> <div> <p>We’re Ethena, an AI platform that’s revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real…",
-      "tags": [
-        "programming"
-      ],
-      "postedAt": "2026-12-19T02:20:08.000Z",
-      "expiresAt": null,
-      "source": {
-        "id": "remoteok",
-        "name": "Remote OK",
-        "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-        "termsUrl": "https://remoteok.com/api"
-      },
-      "sources": [
-        {
-          "id": "remoteok",
-          "name": "Remote OK",
-          "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252"
-        }
-      ],
-      "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "applyUrl": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-      "fingerprint": "3dc54801f6268965a26f61ee0db8d6d2d9c57ad4"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/keepgo/jobs/carrier-relations-manager-telecom-procurement-remote",
