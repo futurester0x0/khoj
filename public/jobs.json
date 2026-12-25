@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-24T12:39:04.463Z",
-  "jobCount": 16,
+  "generatedAt": "2026-12-25T12:25:06.151Z",
+  "jobCount": 19,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 206,
-      "relevant": 70,
+      "fetched": 200,
+      "relevant": 66,
       "errors": [
-        "strategic sourcing page 1: 429 Too Many Requests",
-        "strategic sourcing page 2: 429 Too Many Requests",
-        "supply chain director page 1: 429 Too Many Requests",
-        "supply chain director page 2: 429 Too Many Requests",
-        "head of supply chain page 1: 429 Too Many Requests"
+        "3pl page 1: 429 Too Many Requests",
+        "3pl page 2: 429 Too Many Requests",
+        "supply chain specialist page 1: 429 Too Many Requests",
+        "supply chain specialist page 2: 429 Too Many Requests",
+        "logistics specialist page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -21,7 +21,7 @@
       "name": "Remote OK",
       "termsUrl": "https://remoteok.com/api",
       "fetched": 100,
-      "relevant": 1,
+      "relevant": 4,
       "errors": []
     },
     {
@@ -34,6 +34,138 @@
     }
   ],
   "jobs": [
+    {
+      "id": "himalayas:https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach",
+      "title": "Executive Assistant to the Founder – Operations & Outreach",
+      "company": "Luudo LLC",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Part time",
+      "experience": "Lead",
+      "salary": "USD 4–6 / hourly",
+      "description": "Luudo LLC | Remote from Latin America or the Philippines | USD $4–$6 per hour | 20–40 hours per week | Monday–Friday I’m Nazeer, founder of Luudo, a Florida software and marketing company. I’m looking for a resourceful generalist to work directly with me across multiple businesses and projects. I’ll give you the goal. You’ll figure out the steps, bring in the right people and follow through without waiting for reminders. In a single week, you might coordinate interviews, call brokers about a new gym and help launch a marketing campaign. Some assignments will be new to both of us. What you’ll handle Manage inboxes, calendars, travel and last-minute changes. Build rapport with business contacts, follow up with leads and get answers from vendors by phone. Verify details, compare options and recommend a next step. Flag what you couldn’t confirm. Learn new tools, coordinate people and take assignments from planning through completion. Track deadlines across businesses. Send a short daily update on results, blockers and decisions I need to make. Use your judgment, verify anything you get from AI and flag problems early. Get my approval before making commitments or sharing sensitive…",
+      "descriptionSnippet": "Luudo LLC | Remote from Latin America or the Philippines | USD $4–$6 per hour | 20–40 hours per week | Monday–Friday I’m Nazeer, founder of Luudo, a Florida software and marketing company.",
+      "tags": [
+        "Human Resources"
+      ],
+      "postedAt": "2026-12-24T21:38:11.000Z",
+      "expiresAt": "2027-01-22T06:44:58.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/luudo-llc/jobs/executive-assistant-to-the-founder-operations-outreach?utm_source=api",
+      "fingerprint": "5612f3cc1b56d292eb9a8c86f87efb8f9d99858e"
+    },
+    {
+      "id": "remoteok:1139501",
+      "title": "Order Operations Analyst",
+      "company": "Juniper Square",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We’re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we’ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we’re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we’re building a company designed to shape the future of private markets for decades to come. Our culture is built for people who want to do ambitious, meaningful work alongside exceptionally talented teammates. We think like owners, move with urgency, and take pride in solving hard problems that truly matter to our clients and the future of private markets. We believe the best ideas come from open debate, deep collaboration, and diverse perspectives, which…",
+      "descriptionSnippet": "<h2><strong>About Juniper Square</strong></h2><p>Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We’re the Operations…",
+      "tags": [
+        "other"
+      ],
+      "postedAt": "2026-12-24T04:20:21.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-order-operations-analyst-juniper-square-1139501",
+      "fingerprint": "fa36c03399a9af2e6895969f147f2299f1b8b662"
+    },
+    {
+      "id": "remoteok:1139499",
+      "title": "Outdoor Data Operations Contractor",
+      "company": "AllTrails",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "$41,600–$52,000",
+      "description": "About AllTrails AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the world’s largest outdoor community, with members and trails around the globe, and supports inclusive access to nature. Every day, we solve incredibly hard problems to get more people outside, for their wellbeing and the collective care of the natural world. Join us! About the role AllTrails is looking for a U.S.-based Outdoor Data Operations Contractor to help build the next generation of high-value outdoor data. This role is focused less on routine trail maintenance and more on creating new, bespoke, hard-to-replicate outdoor data sets that deepen the AllTrails experience. You will help source, structure, validate, and operationalize new types of outdoor content across points, lines, polygons, trail systems, activity networks, and recreational regions. The ideal candidate has strong outdoor judgment, geospatial curiosity, operational independence, and the ability to help create new processes where the playbook does not yet exist. What you'll be doing You will help AllTrails expand beyond traditional trail…",
+      "descriptionSnippet": "<div> <h3>About AllTrails </h3> <p>AllTrails is the app for exploring the outdoors. We help people spend more time outside by connecting them to their next adventure. AllTrails is home to the world’s largest outdoor community, with members…",
+      "tags": [
+        "other"
+      ],
+      "postedAt": "2026-12-24T03:40:21.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-outdoor-data-operations-contractor-alltrails-1139499",
+      "fingerprint": "77a2c5268711369d484725a6727eebde1212fabf"
+    },
+    {
+      "id": "remoteok:1139467",
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "company": "Hugging Face",
+      "location": "US Only",
+      "workMode": "Remote",
+      "employmentType": "Not specified",
+      "experience": "Not specified",
+      "salary": "",
+      "description": "At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets & 1.5 million apps. Our open-source libraries have more than 750,000 stars on GitHub. About the Role Hugging Face is the open platform where the ML community hosts and collaborates on models, datasets, and Spaces. Because we sit at the center of open-source AI, we regularly receive DMCA takedowns, trademark and licensing disputes, subpoenas, civil legal demands, and regulatory notices. We’re looking for a hands-on Trust & Safety Legal Operations Specialist to own this queue end-to-end . This is not a rubber-stamp intake seat, and it is not a traditional risk-averse corporate legal role. We want someone who cares deeply about open source and free expression, can spot weak or overbroad claims, and pushes back firmly within legal boundaries. You’ll take over a queue that several people share today. Some of the process exists, some of it lives in Slack threads, and some of it you’ll have to figure out as you go. What you’ll do: Own DMCA and content-legal notices: Review…",
+      "descriptionSnippet": "<p></p><p>At Hugging Face, we're on a journey to democratize good AI. We are building the fastest growing platform for AI builders with over 20 million users who collectively shared over 3 million models, 1 million datasets & 1.5 million…",
+      "tags": [
+        "programming"
+      ],
+      "postedAt": "2026-12-23T16:00:32.000Z",
+      "expiresAt": null,
+      "source": {
+        "id": "remoteok",
+        "name": "Remote OK",
+        "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+        "termsUrl": "https://remoteok.com/api"
+      },
+      "sources": [
+        {
+          "id": "remoteok",
+          "name": "Remote OK",
+          "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467"
+        }
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+      "fingerprint": "ba98d7a6a9a8db6f05994b8e5d6da354f47bf002"
+    },
     {
       "id": "himalayas:https://himalayas.app/companies/micro1/jobs/senior-cargo-and-parcel-claims-examiner",
       "title": "Senior Cargo and Parcel Claims Examiner",
@@ -366,40 +498,6 @@
       "url": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/tensorpass/jobs/operations-and-finance-manager?utm_source=api",
       "fingerprint": "ca33979d40e07109c2b156f84b50937299a677cd"
-    },
-    {
-      "id": "himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
-      "title": "Freight Dispatcher | Remote | US Logistics | Immediate Start",
-      "company": "Spotter Labs",
-      "location": "Worldwide",
-      "workMode": "Remote",
-      "employmentType": "Full time",
-      "experience": "Mid",
-      "salary": "",
-      "description": "We are looking for an experienced Freight Dispatcher to manage daily trucking operations, coordinate drivers, and ensure efficient delivery of loads across the US. This role is ideal for someone with strong experience in dry van and reefer operations who can operate in a fast-paced logistics environment and take ownership of dispatch performance. Key Responsibilities: Dispatch drivers and assign loads in a timely and efficient manner Track shipments from pickup to delivery and provide real-time updates Communicate with drivers to ensure adherence to schedules and resolve issues on the road Coordinate with brokers, carriers, and customers to ensure smooth operations Optimize routes to reduce costs and improve delivery times Maintain accurate records of loads, routes, and driver logs Handle delays, breakdowns, and scheduling changes effectively Requirements: Minimum 3 years of experience in freight dispatching (dry vans and reefers) Strong knowledge of transportation and logistics operations Excellent communication and problem-solving skills Ability to multitask and work in a fast-paced environment Experience working with TMS (Transportation Management Systems) Strong organizational…",
-      "descriptionSnippet": "We are looking for an experienced Freight Dispatcher to manage daily trucking operations, coordinate drivers, and ensure efficient delivery of loads across the US.",
-      "tags": [
-        "Logistics",
-        "Operations"
-      ],
-      "postedAt": "2026-12-08T07:41:22.000Z",
-      "expiresAt": "2027-01-07T07:40:35.000Z",
-      "source": {
-        "id": "himalayas",
-        "name": "Himalayas",
-        "url": "https://himalayas.app/",
-        "termsUrl": "https://himalayas.app/terms#api"
-      },
-      "sources": [
-        {
-          "id": "himalayas",
-          "name": "Himalayas",
-          "url": "https://himalayas.app/"
-        }
-      ],
-      "url": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
-      "applyUrl": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334?utm_source=api",
-      "fingerprint": "aa97a9b83a7e9961832719de25591eb8bb2e41b8"
     },
     {
       "id": "himalayas:https://himalayas.app/companies/vame-ltd/jobs/experienced-freight-agent-8595828930",
