@@ -1,19 +1,22 @@
 {
-  "generatedAt": "2026-12-25T12:25:06.151Z",
-  "jobCount": 19,
+  "generatedAt": "2026-12-26T11:49:08.049Z",
+  "jobCount": 20,
   "sources": [
     {
       "id": "himalayas",
       "name": "Himalayas",
       "termsUrl": "https://himalayas.app/terms#api",
-      "fetched": 200,
-      "relevant": 66,
+      "fetched": 193,
+      "relevant": 67,
       "errors": [
+        "transportation coordinator page 2: 429 Too Many Requests",
+        "vendor management page 1: 429 Too Many Requests",
+        "vendor management page 2: 429 Too Many Requests",
+        "order management page 1: 429 Too Many Requests",
+        "order management page 2: 429 Too Many Requests",
         "3pl page 1: 429 Too Many Requests",
         "3pl page 2: 429 Too Many Requests",
-        "supply chain specialist page 1: 429 Too Many Requests",
-        "supply chain specialist page 2: 429 Too Many Requests",
-        "logistics specialist page 1: 429 Too Many Requests"
+        "supply chain specialist page 1: 429 Too Many Requests"
       ]
     },
     {
@@ -662,6 +665,40 @@
       "url": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "applyUrl": "https://himalayas.app/companies/yodo1/jobs/live-operations-manager?utm_source=api",
       "fingerprint": "ea8879d500e6ee02ebfdd1580ecea60915baacb7"
+    },
+    {
+      "id": "himalayas:https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con",
+      "title": "Retail Operations AI Training Specialist — Task Creation & Model Evaluation (Con",
+      "company": "Rise Data Labs",
+      "location": "Worldwide",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experience": "Mid",
+      "salary": "",
+      "description": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including retail operations, merchandising, and store management. We pride ourselves on our attention to detail, domain expertise, and commitment to delivering accurate, high-quality training data. Job Overview As a Retail Operations AI Training Specialist at Rise Data Labs , you will play a crucial role in training and enhancing AI models specifically tailored for the retail domain. This role centers on benchmark task creation and evaluation: you'll author realistic, economically valuable retail tasks and rubrics based on your own professional experience, then grade AI-generated deliverables against them. What You'll Do Create realistic task scenarios based on your professional experience — e.g., writing an operations…",
+      "descriptionSnippet": "About this opportunity. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems.",
+      "tags": [
+        "Data Science",
+        "Operations"
+      ],
+      "postedAt": "2026-11-30T01:46:28.000Z",
+      "expiresAt": "2027-01-29T01:46:28.000Z",
+      "source": {
+        "id": "himalayas",
+        "name": "Himalayas",
+        "url": "https://himalayas.app/",
+        "termsUrl": "https://himalayas.app/terms#api"
+      },
+      "sources": [
+        {
+          "id": "himalayas",
+          "name": "Himalayas",
+          "url": "https://himalayas.app/"
+        }
+      ],
+      "url": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
+      "applyUrl": "https://himalayas.app/companies/rise-data-labs/jobs/retail-operations-ai-training-specialist-task-creation-model-evaluation-con?utm_source=api",
+      "fingerprint": "8b8eceb5e63f1191aadfddefa302549d800151f4"
     }
   ]
 }
